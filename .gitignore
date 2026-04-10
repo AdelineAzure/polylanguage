@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+.DS_Store
+src/.DS_Store
+.poly-language/.DS_Store
+
+.poly-language/accounts.json
+.poly-language/history.json
+.poly-language/state.json
+.poly-language/working/
+.poly-language/exports/
+
+prd.md

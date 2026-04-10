@@ -1,0 +1,27 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate-image",
+      "key": "生成图片",
+      "src": "/images/home/gen-image-zh.webp",
+      "status": "品质检查进行中"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "key": "挑战",
+      "src": "/images/home/challenge.webp",
+      "status": ""
+    },
+    {
+      "href": "/workspace/generate",
+      "key": "低多边形",
+      "src": "/images/home/low-poly.webp",
+      "status": "准备发布"
+    }
+  ],
+  "workspace": {
+    "generate": "生成",
+    "generate_image": "生成图片",
+    "low_poly": "低多边形"
+  }
+}

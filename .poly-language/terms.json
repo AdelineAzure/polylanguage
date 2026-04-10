@@ -1,0 +1,146 @@
+[
+  {
+    "id": "term-generate-image",
+    "source": "Generate Image",
+    "targets": {
+      "en": "Generate Image",
+      "zh": "生成图片",
+      "es": "Generar imagen"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-low-poly",
+    "source": "Low Poly",
+    "targets": {
+      "en": "Low Poly",
+      "zh": "低多边形",
+      "es": "Low poly"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-challenge",
+    "source": "Challenge",
+    "targets": {
+      "en": "Challenge",
+      "zh": "挑战",
+      "es": "Desafio"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-quality-check",
+    "source": "Quality assurance in progress",
+    "targets": {
+      "en": "Quality assurance in progress",
+      "zh": "品质检查进行中",
+      "es": "Control de calidad en curso"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-pending-human-review",
+    "source": "Pending human review",
+    "targets": {
+      "en": "Pending human review",
+      "zh": "等待人工复核",
+      "es": "Pendiente de revision humana"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-ready-for-launch",
+    "source": "Ready for launch",
+    "targets": {
+      "en": "Ready for launch",
+      "zh": "准备发布",
+      "es": "Listo para publicar"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-generate-now",
+    "source": "Generate now",
+    "targets": {
+      "en": "Generate now",
+      "zh": "立即生成",
+      "es": "Generar ahora"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-learn-more",
+    "source": "Learn more",
+    "targets": {
+      "en": "Learn more",
+      "zh": "了解更多",
+      "es": "Saber mas"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-shared-glossary",
+    "source": "Shared glossary",
+    "targets": {
+      "en": "Shared glossary",
+      "zh": "共享术语库",
+      "es": "Glosario compartido"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-file-history",
+    "source": "File history",
+    "targets": {
+      "en": "File history",
+      "zh": "文件历史记录",
+      "es": "Historial de archivos"
+    },
+    "note": "整篇翻译测试术语",
+    "updatedAt": "2026-04-10T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-smart-topology-mesh",
+    "source": "Smart Topology Mesh",
+    "targets": {
+      "en": "Smart Topology Mesh",
+      "zh": "智能拓扑网格",
+      "es": "Malla de topologia inteligente"
+    },
+    "note": "产品标准术语",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "usageCount": 0
+  },
+  {
+    "id": "term-high-detail-model",
+    "source": "High Detail Model",
+    "targets": {
+      "en": "High Detail Model",
+      "zh": "高精度模型",
+      "es": "Modelo de alto detalle"
+    },
+    "note": "产品标准术语",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "usageCount": 0
+  }
+]

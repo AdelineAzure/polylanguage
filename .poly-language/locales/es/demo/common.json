@@ -1,0 +1,27 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate-image",
+      "key": "generar_imagen",
+      "src": "/images/home/gen-image-es.webp",
+      "status": "Control de calidad en curso"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "key": "desafio",
+      "src": "/images/home/challenge.webp",
+      "status": ""
+    },
+    {
+      "href": "/workspace/generate",
+      "key": "",
+      "src": "/images/home/low-poly.webp",
+      "status": ""
+    }
+  ],
+  "workspace": {
+    "generate": "Generar",
+    "generate_image": "",
+    "low_poly": "Low poly"
+  }
+}
