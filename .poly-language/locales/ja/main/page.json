@@ -1,0 +1,167 @@
+{
+  "banner": {
+    "new": "アップグレードして Ultra メッシュ、多視点、無制限モデルダウンロードなどを解放。最大 <highlight>50</highlight>% オフ",
+    "normal": "アップグレードして Ultra メッシュ品質、多視点、無制限モデルダウンロードなどを解放"
+  },
+  "confirm": {
+    "credit_limit": {
+      "description": "プランをアップグレードすると、毎月のクレジットが増えて引き続きご利用いただけます。",
+      "title": "クレジットが不足しています"
+    },
+    "export_limit": {
+      "description": "今月のダウンロード上限に達しました。プランをアップグレードすると無制限で利用できます。"
+    }
+  },
+  "dcc_bridge": {
+    "error": "ローカルの {platform} アドオンが有効であることを確認してください。"
+  },
+  "header": {
+    "login": "登録/ログイン",
+    "message": {
+      "tips": "通知は 30 日間のみ保持されます."
+    }
+  },
+  "label": {
+    "export_limit_text": "残り {count} 回",
+    "export_multi_color_printable_file": "マルチカラー印刷用ファイルをエクスポート",
+    "history_save": "新しいモデルとして保存"
+  },
+  "random_tips": [
+    "テクスチャモジュール内のマジックブラシを使うと、テクスチャを瞬時に修復できます",
+    "二足歩行キャラクターはTポーズで生成すると、より良いリギングとアニメーション結果が得られます",
+    "友達をTripo Studioに招待して、1ヶ月間のProメンバーシップを獲得しましょう！",
+    "顔の詳細だけを保持したいですか？Tripo Studioは選択したパーツのみのリトポロジーに対応しています！",
+    "背景がシンプルな画像ほど、一般的に良い結果が得られます",
+    "セグメンテーションを使用してモデルを編集可能なパーツに分割しましょう。軸ハンドルをドラッグして各セグメントを個別に移動できます。",
+    "クレジットが不足していますか？モデルをギャラリーに出展して、追加クレジットを獲得しましょう！",
+    "ご意見・ご要望がありますか？Tripoチームとチャットして無料クレジットをゲットしましょう！",
+    "「プリント＆配送」機能で、あなたのモデルを実体化できます。",
+    "セグメンテーション後のパーツ結合：Ctrlキーを押しながら結合したいパーツをクリックします。",
+    "最適化されたトポロジーを持つクリーンな四角形または三角形メッシュにリトポロジーすることで、モデルの動作がよりスムーズになります。",
+    "テクスチャアップスケーラーは、Tripoモデルと自作モデルの両方でテクスチャ解像度を向上させることができます"
+  ],
+  "share": {
+    "invite_desc": "招待された友達があなたのリンクから登録して最初のモデルを作成すると、あなたと友達の両方に300クレジットが付与されます",
+    "invite_desc2": "招待された友達があなたのリンクから登録して支払いを完了すると、あなたに1000クレジットが付与されます",
+    "one_click_share_desc": "「ワンクリック共有」で1日1回10クレジットを獲得できます（今月末で期限切れ）"
+  },
+  "signup_float": {
+    "rewards": {
+      "credits": "テキストや画像から数秒で3Dモデルを生成",
+      "discount": "ワンクリックでのテクスチャ作成とスマート編集",
+      "features": "毎月無料クレジットを付与"
+    },
+    "title": [
+      {
+        "text": "3D制作を、もっとシンプルに"
+      }
+    ]
+  },
+  "step_guide": {
+    "list": {
+      "basic": "基本操作",
+      "segmentation": "どうやって分割する？",
+      "shortcut": "ショートカット",
+      "texture": "テクスチャを改善するには？",
+      "workspace": "Tripo Studio の仕組み"
+    },
+    "model-operations": {
+      "pan-mouse-left": "Shift + クリック\n& ドラッグ",
+      "pan-mouse-right": "右クリック\n& ドラッグ",
+      "pan-touch": "2 本指\n押す & ドラッグ",
+      "rotate-mouse": "左クリック\n& ドラッグ",
+      "zoom": "ズームイン / ズームアウト",
+      "zoom-mouse": "スクロールホイール\nでズーム",
+      "zoom-touch": "2 本指\n前に押す"
+    },
+    "operations": {
+      "step1": {
+        "content": "",
+        "title": ""
+      },
+      "step2": {
+        "content": "<highlight>単一選択:</highlight> ビューアーまたは右側パネルでモデル／パーツをクリックします。\n<highlight>複数選択:</highlight> <highlight>Ctrl</highlight> を押しながらクリックします。\n<highlight>デフォルト:</highlight> 何も選択されていない場合、すべての操作は <highlight>モデル全体</highlight> に適用されます。"
+      },
+      "step3": {
+        "content": "モデルまたはパーツを選択し、<highlight>コントロールハンドル</highlight>をドラッグします。"
+      },
+      "step4": {
+        "content": "<highlight>プロパティパネル</highlight> を使用して、正確な数値を入力します。"
+      }
+    },
+    "segmentation": {
+      "step1": {
+        "content": "モデルを自動分割します。\n会員ではありませんか？サンプルモデルでお試しください。"
+      },
+      "step2": {
+        "content": "<highlight>Ctrl + クリック </highlight>で複数のパーツを選択し、<highlight>結合</highlight>をクリックします。"
+      },
+      "step3": {
+        "content": "<highlight>ブラシ</highlight>をクリックし、<highlight>パーツを追加</highlight>を選択して、追加したい部分を塗ります。"
+      },
+      "step4": {
+        "content": "1. 対象パーツの色をスポイトで取得します。\n2. 次にブラシを使って、修正したい領域を塗ります。\nヒント:\n元に戻す／やり直すには <highlight>Ctrl+z/Ctrl+Shift+z</highlight> を使用します。\n<highlight>Command/Alt</highlight>＋目のアイコンをクリックすると、パーツを分離して塗りやすくなります。"
+      },
+      "step5": {
+        "content": "ヒント：履歴から以前のバージョンを確認できます。"
+      },
+      "step6": {
+        "content": "<highlight>プロパティパネル</highlight>に切り替えます。パーツを<highlight>ダブルクリック</highlight>して名前を変更します。\n<highlight>「…」</highlight>をクリックすると削除できます。"
+      },
+      "step7": {
+        "content": "ボタンをクリックして、パーツを閉じたメッシュにします。\n結果が正しくない場合でも、簡単に修正できます：\n1. <highlight>新しいパーツを追加</highlight>し、誤っている部分を塗ります。\n2. 変更を<highlight>保存</highlight>します。\n3. 追加したパーツを<highlight>削除</highlight>します。"
+      }
+    },
+    "shortcut": {
+      "step1": {
+        "content": "<highlight>元に戻す：</highlight> Ctrl + Z\n<highlight>やり直す：</highlight> Ctrl + Shift + Z\n<highlight>複数選択：</highlight> Ctrl + クリック\n<highlight>パーツを分離：</highlight> Alt/Command を押しながら目のアイコンをクリック。"
+      }
+    },
+    "texture": {
+      "step1": {
+        "content": "<highlight>ヒント</highlight>：現在のテクスチャに満足している場合、再生成する必要はありません。\n<highlight>マジックブラシ</highlight>でテクスチャを変更した後は、完全な効果を得るために再度 <highlight>PBR を生成</highlight>する必要があります。"
+      },
+      "step2": {
+        "content": "1. ビューを調整し、問題のある箇所にフォーカスします。\n2. <highlight>プレビューを生成</highlight> をクリックし、<highlight>Brush</highlight> でモデルを塗ります。\n3. ビューを回転して継ぎ目を修正：<highlight>再生成</highlight> するか、<highlight>ペイントモード</highlight> に切り替えて色を拾って修復します。\nヒント：元に戻す／やり直すには <highlight>Ctrl+z/ Ctrl+Shift+z</highlight> を使用します。"
+      },
+      "step3": {
+        "content": "ブラシの硬さと強さを調整すると、より自然でなじみやすい仕上がりになります。\n<highlight>Command/Alt</highlight> ＋ 目のアイコンをクリックしてパーツを分離すると、塗りやすくなります。"
+      },
+      "step4": {
+        "content": "",
+        "title": "完了したらテクスチャを保存してください。"
+      }
+    },
+    "workspace": {
+      "step1": {
+        "content": "3D ワークフロー：モデルを作成 → 好きなように編集。"
+      },
+      "step2": {
+        "content": "コントロール＆設定：ここで入力内容を指定し、モデルの生成や編集の設定を調整します。"
+      },
+      "step3": {
+        "content": "モデルプレビューエリア：あらゆる角度や表示モードでモデルを確認できます。"
+      },
+      "step4": {
+        "content": "アセット＆履歴：ここで、生成または編集したすべてのモデルを確認できます。"
+      },
+      "step5": {
+        "content": "エクスポート・共有・モデル操作。"
+      }
+    }
+  },
+  "upgrade": {
+    "free": {
+      "new": "アップグレードして無制限モデルダウンロード、Ultra メッシュ品質などのプレミアム機能を解放。最大 <highlight>50</highlight>% オフ",
+      "normal": "アップグレードして無制限モデルダウンロード、Ultra メッシュ品質などのプレミアム機能を解放"
+    },
+    "history": {
+      "new_user_desc": "記録は1日間保存。アップグレードで延長。新規最大<highlight>50</highlight>%OFF。",
+      "normal_user_desc": "記録は{days}日間保存。アップグレードで延長。"
+    },
+    "usage": {
+      "new": "保存容量が上限に達しました。アップグレードで拡張！最大<highlight>50</highlight>%OFF。",
+      "normal": "保存容量が上限に達しました。アップグレードで拡張！"
+    }
+  }
+}

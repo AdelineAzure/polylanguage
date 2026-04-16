@@ -177,3 +177,15 @@ export async function requestAiChat(options: {
 }) {
   return requestAiCompletion(options);
 }
+
+export async function requestAiConnectionTest(options: { account: AiAccount }) {
+  const content = await requestAiCompletion({
+    account: options.account,
+    systemPrompt:
+      'You are a connectivity check endpoint. Reply with plain text OK only.',
+    userPrompt: 'Connection test.',
+    temperature: 0,
+  });
+
+  return content.trim();
+}

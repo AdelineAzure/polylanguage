@@ -1,0 +1,1161 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate",
+      "jump": "false",
+      "key": "generate_image",
+      "src": "/images/home/gen-image-es.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "jump": "true",
+      "src": "/images/home/blade-runner.webp"
+    },
+    {
+      "href": "https://www.instagram.com/reel/DWokftTjcy_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "jump": "true",
+      "key": "challange",
+      "src": "/images/home/challenge.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": "false",
+      "key": "low_poly",
+      "src": "/images/home/en.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": "false",
+      "src": "/images/home/version3-1.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/blog/introducing-hd-model-v3-1",
+      "jump": "true",
+      "src": "/images/home/tutorial.webp"
+    },
+    {
+      "href": "http://tripo3d.myshopify.com/",
+      "jump": "true",
+      "src": "/images/home/shop.webp"
+    },
+    {
+      "href": "https://gamehub.tripo3d.ai/home",
+      "jump": "true",
+      "src": "/images/home/game-hub.webp"
+    },
+    {
+      "href": "https://store.steampowered.com/app/4132610/DeGen_Rivals/",
+      "jump": "true",
+      "src": "/images/home/demo-game.webp"
+    }
+  ],
+  "pricing": {
+    "discount": {
+      "annual": "Oferta limitada: Ahorra un {percent}%",
+      "annual2": "Un regalo para todos: Ahorra {percent}%",
+      "monthly": "Ahorra {unit}{amount} en el primer mes"
+    },
+    "faq": [
+      {
+        "answer": "Los créditos son la moneda interna de Tripo. Cada vez que genera o edita un modelo, el sistema consumirá los créditos correspondientes según la complejidad del modelo y las funciones seleccionadas (consulte la tabla de precios de créditos a continuación para conocer las reglas específicas). Todos los planes de suscripción incluyen una cantidad fija de créditos mensuales. Si tiene necesidades adicionales, también puede comprar créditos extra en cualquier momento según sus requerimientos.",
+        "question": "¿Cómo funcionan los créditos de Tripo AI?"
+      },
+      {
+        "answer": "Sí. Ofrecemos un plan gratuito en el que los nuevos usuarios recibirán créditos gratuitos para experimentar la generación de IA en 3D a costo cero. Después de probarlo, puede actualizar a un plan pago para utilizar más funciones.",
+        "question": "¿Puedo usar Tripo AI gratis?"
+      },
+      {
+        "answer": "Puede actualizar su suscripción a Tripo AI en cualquier momento en la configuración de su cuenta, y el nuevo plan entrará en vigencia de inmediato.",
+        "question": "¿Cómo actualizo mi plan de suscripción?"
+      },
+      {
+        "answer": "Después de iniciar sesión, haga clic en su saldo de créditos en la esquina superior derecha. Cambie a la pestaña \"Membresía\" (Membership) para encontrar \"Mi plan\" (My Plan). Haga clic en el menú \"...\" para administrar o cancelar su suscripción. Para obtener más ayuda, comuníquese con support@tripo3d.ai.",
+        "question": "¿Cómo cancelo mi suscripción?"
+      },
+      {
+        "answer": "Reglas de reembolso:\n\n1. Situaciones en las que puede solicitar un reembolso (deben cumplirse todas las siguientes condiciones):\n· Compra por error;\n· La solicitud se envía dentro de las 24 horas posteriores a la compra;\n· No se han consumido créditos (credits) ni se han utilizado los servicios.\n\n2. Otras situaciones de reembolso:\nSi nuestros productos o servicios no cumplen con los Términos y Políticas (Terms & Policy) publicados en el sitio web oficial, también puede solicitar un reembolso.\n\n3. Cómo solicitar un reembolso:\nSi necesita solicitar un reembolso, contáctenos a través del correo electrónico de atención al cliente: 📧 support@tripo3d.ai y proporcione la siguiente información. Le responderemos lo antes posible después de la revisión:\n· Correo electrónico de la cuenta;\n· Número de pedido / Número de factura (se puede encontrar en el correo electrónico de confirmación de pago);\n· Explique brevemente el motivo de su reembolso (por ejemplo, compra por error o el servicio no cumple con los términos relevantes).\n\n4. Notas importantes:\nLas solicitudes de reembolso se revisarán de acuerdo con las leyes y regulaciones aplicables y las reglas de la plataforma de pago de terceros. En algunos casos, es posible que no se admitan los reembolsos. Una vez procesado el reembolso, no se podrá deshacer ni recuperar.",
+        "question": "¿Puedo solicitar un reembolso?"
+      },
+      {
+        "answer": "Tripo AI acepta las principales tarjetas de crédito y débito (Visa, Mastercard, American Express, etc.). Las opciones disponibles se mostrarán al momento de pagar.",
+        "question": "¿Qué métodos de pago acepta Tripo AI?"
+      },
+      {
+        "answer": "Tripo AI procesa todos los pagos a través de proveedores de pago confiables y compatibles con PCI, y nunca almacenamos los detalles completos de su tarjeta de crédito en nuestros servidores.",
+        "question": "¿Cómo garantiza Tripo AI la seguridad de la información de pago?"
+      },
+      {
+        "answer": "Puede ver y descargar facturas y recibos en la página de facturación. Si necesita un recibo personalizado, comuníquese con support@tripo3d.ai.",
+        "question": "¿Cómo obtengo un recibo?"
+      },
+      {
+        "answer": "Si está explorando el modelado 3D con IA por primera vez, puede comenzar con el plan gratuito. Si necesita uso comercial, activos privados y resultados de mayor calidad, actualice a Profesional (Professional), Avanzado (Advanced) o Premium según su volumen de uso y necesidades de producción.\n1. Profesional (Professional) — Ideal para creadores 3D individuales\nAdecuado para creadores individuales, como introducción a la generación 3D con IA para proyectos y experimentos personales.\n2. Avanzado (Advanced) — Ideal para usuarios avanzados de 3D\nDiseñado para usuarios intensivos que confían en la generación 3D con IA como parte de su flujo de trabajo creativo diario.\n3. Premium — Ideal para profesionales y equipos 3D\nCreado para creadores profesionales, estudios, agencias y equipos que producen contenido 3D a gran escala.",
+        "question": "¿Qué plan de Tripo AI es adecuado para mí?"
+      },
+      {
+        "answer": "Si necesita generación a gran escala o acceso para un equipo, nuestro plan empresarial puede satisfacer sus necesidades. Comuníquese con business@tripo3d.ai para obtener más información sobre nuestras opciones escalables.",
+        "question": "¿Desea escalar con nuestra API o plan empresarial?"
+      }
+    ],
+    "plans": {
+      "plan-adv": {
+        "detail1": "<highlight>15</highlight> tareas simultáneas",
+        "detail2": "Generación multivista y por lotes",
+        "detail3": "Generación de modelos de piezas con un clic",
+        "detail4": "Segmentación y finalización de piezas",
+        "detail5": "Low-poly inteligente",
+        "detail6": "<highlight>10</highlight> reintentos gratuitos por modelo",
+        "detail7": "Prioridad de cola superior",
+        "detail8": "Modelos privados, uso comercial disponible",
+        "detail9": "Precisión geométrica ultraalta",
+        "exclusive1": "<highlight>1</highlight> refinamiento pro gratuito",
+        "exclusive2": "Historial guardado por <highlight>30 días</highlight>",
+        "exclusive3": "<highlight>ilimitados</highlight> modelos almacenados",
+        "exclusive4": "Descargas de modelos <highlight>ilimitadas</highlight>",
+        "exclusive5": "Exportación masiva de modelos",
+        "exclusive6": "Exportar modelos con esqueleto",
+        "exclusive7": "Desbloquea todos los modelos de generación de imágenes. Obtén descuentos en créditos en todas las generaciones de imágenes",
+        "exclusive8": "Más funciones exclusivas disponibles pronto",
+        "exclusive9": "Desbloquea todos los modelos de generación de imágenes y disfruta de un 50 % de descuento en la generación",
+        "type": "Avanzado"
+      },
+      "plan-basic": {
+        "detail_image_gen": "Desbloquea modelos seleccionados de generación de imágenes",
+        "detail1": "<highlight>1</highlight> tarea simultánea",
+        "detail2": "Generación multivista y por lotes",
+        "detail3": "Generación de modelos de piezas con un clic",
+        "detail4": "Segmentación y finalización de piezas",
+        "detail5": "Low-poly inteligente",
+        "detail6": "Reintento gratuito por modelo",
+        "detail7": "Prioridad de cola limitada",
+        "detail8": "Modelos públicos, bajo licencia CC BY 4.0",
+        "detail9": "<highlight>1</highlight> generación de prueba con Tripo v3.0 Ultra",
+        "exclusive1": "Refinamiento pro gratuito",
+        "exclusive2": "Historial guardado por <highlight>1 día</highlight>",
+        "exclusive3": "<highlight>20</highlight> modelos almacenados",
+        "exclusive4": "Descargas de modelos <highlight>limitadas</highlight> (hasta 15 modelos v2.5 al mes)",
+        "exclusive5": "Exportación masiva de modelos",
+        "exclusive6": "Exportar modelos con esqueleto",
+        "exclusive7": "Desbloquea todos los modelos de generación de imágenes. Obtén descuentos en créditos en todas las generaciones de imágenes",
+        "exclusive8": "Más funciones exclusivas disponibles pronto",
+        "type": "Básico"
+      },
+      "plan-pre": {
+        "detail1": "<highlight>20</highlight> tareas simultáneas",
+        "detail2": "Generación multivista y por lotes",
+        "detail3": "Generación de modelos de piezas con un clic",
+        "detail4": "Segmentación y finalización de piezas",
+        "detail5": "Low-poly inteligente",
+        "detail6": "Reintentos gratuitos <highlight>ilimitados</highlight> por modelo",
+        "detail7": "Prioridad de cola superior",
+        "detail8": "Modelos privados, uso comercial disponible",
+        "detail9": "Precisión geométrica ultraalta",
+        "exclusive1": "<highlight>3</highlight> refinamientos pro gratuitos",
+        "exclusive2": "Historial guardado <highlight>permanentemente</highlight>",
+        "exclusive3": "Modelos almacenados <highlight>ilimitados</highlight>",
+        "exclusive4": "Descargas de modelos <highlight>ilimitadas</highlight>",
+        "exclusive5": "Exportación masiva de modelos",
+        "exclusive6": "Exportar modelos con esqueleto",
+        "exclusive7": "Desbloquea todos los modelos de generación de imágenes. Obtén descuentos en créditos en todas las generaciones de imágenes",
+        "exclusive8": "Más funciones exclusivas disponibles pronto",
+        "exclusive9": "Desbloquea todos los modelos de generación de imágenes, disfruta de un 80 % de descuento en la generación y obtén las primeras 20 imágenes gratis cada día",
+        "type": "Premium"
+      },
+      "plan-pro": {
+        "detail1": "<highlight>10</highlight> tareas simultáneas",
+        "detail2": "Generación multivista y por lotes",
+        "detail3": "Generación de modelos de piezas con un clic",
+        "detail4": "Segmentación y finalización de piezas",
+        "detail5": "Low-poly inteligente",
+        "detail6": "<highlight>3</highlight> reintentos gratuitos por modelo",
+        "detail7": "Prioridad de cola superior",
+        "detail8": "Modelos privados, uso comercial disponible",
+        "detail9": "Precisión geométrica ultraalta",
+        "exclusive1": "Refinamiento pro gratuito",
+        "exclusive2": "Historial guardado por <highlight>7 días</highlight>",
+        "exclusive3": "<highlight>ilimitados</highlight> modelos almacenados",
+        "exclusive4": "Descargas de modelos <highlight>ilimitadas</highlight>",
+        "exclusive5": "Exportación masiva de modelos",
+        "exclusive6": "Exportar modelos con esqueleto",
+        "exclusive7": "Desbloquea todos los modelos de generación de imágenes",
+        "exclusive8": "Más funciones exclusivas disponibles pronto",
+        "exclusive9": "Desbloquea todos los modelos de generación de imágenes",
+        "type": "Profesional"
+      },
+      "plan-starter": {
+        "detail1": "<highlight>3</highlight> tareas simultáneas",
+        "detail2": "Generación multivista y por lotes",
+        "detail3": "Generación de modelos de piezas con un clic",
+        "detail4": "Segmentación y finalización de piezas",
+        "detail5": "Low-poly inteligente",
+        "detail6": "<highlight>1</highlight> reintento gratuito por modelo",
+        "detail7": "Prioridad de cola media",
+        "detail8": "Modelos privados, uso comercial disponible",
+        "detail9": "Precisión geométrica ultraalta",
+        "exclusive1": "Refinamiento pro gratuito",
+        "exclusive2": "Historial guardado por <highlight>3 días</highlight>",
+        "exclusive3": "<highlight>ilimitados</highlight> modelos almacenados",
+        "exclusive4": "<highlight>45</highlight> descargas de modelos",
+        "exclusive5": "Exportación masiva de modelos",
+        "exclusive6": "Exportar modelos con esqueleto",
+        "exclusive7": "Desbloquea todos los modelos de generación de imágenes",
+        "exclusive8": "Más funciones exclusivas disponibles pronto",
+        "exclusive9": "Desbloquea todos los modelos de generación de imágenes",
+        "type": "Starter"
+      }
+    }
+  },
+  "retarget": {
+    "animation": {
+      "aquatic": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/aquatic/march.webp",
+          "label": "Marcha",
+          "tag": [
+            "Básico"
+          ],
+          "type": ""
+        }
+      ],
+      "biped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/afraid.avif",
+          "label": "asustado",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/agree.avif",
+          "label": "acuerdo",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_01.avif",
+          "label": "enojado_01",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_02.avif",
+          "label": "enojado_02",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_03.avif",
+          "label": "enojado_03",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/basketball_shot.avif",
+          "label": "tiro_baloncesto",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/bow.avif",
+          "label": "reverencia",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_01.avif",
+          "label": "boxeo_01",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_02.avif",
+          "label": "boxeo_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_03.avif",
+          "label": "boxeo_03",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cast_a_spell.avif",
+          "label": "lanzar_hechizo",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cheer.avif",
+          "label": "animar",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/chop.avif",
+          "label": "talar",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/clap.avif",
+          "label": "aplaudir",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/climb.avif",
+          "label": "escalar",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_01.avif",
+          "label": "quejarse_01",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_02.avif",
+          "label": "quejarse_02",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/crossover_dribble.avif",
+          "label": "regate_crossover",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cry.avif",
+          "label": "llorar",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_01.avif",
+          "label": "baile_01",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_02.avif",
+          "label": "baile_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_03.avif",
+          "label": "baile_03",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_04.avif",
+          "label": "baile_04",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_05.avif",
+          "label": "baile_05",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_06.avif",
+          "label": "baile_06",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_02.avif",
+          "label": "derrota",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_03.avif",
+          "label": "derrota_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/depressed.avif",
+          "label": "deprimido",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dig.avif",
+          "label": "cavar",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dive.avif",
+          "label": "bucear",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dribble.avif",
+          "label": "regate",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fall.avif",
+          "label": "caer",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fire.avif",
+          "label": "fuego",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_01.avif",
+          "label": "huir_01",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_02.avif",
+          "label": "huir_02",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flip.avif",
+          "label": "voltereta",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fold_arms.avif",
+          "label": "cruzar_brazos",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_catch.avif",
+          "label": "atrapar_futbol",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_save.avif",
+          "label": "parada_futbol",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_pass.avif",
+          "label": "pase_futbol",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/freaky.avif",
+          "label": "raro",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frightened.avif",
+          "label": "asustadizo",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_01.avif",
+          "label": "patada_frontal_01",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_02.avif",
+          "label": "patada_frontal_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_01.avif",
+          "label": "frustrado_01",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_02.avif",
+          "label": "frustrado_02",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_01.avif",
+          "label": "saludar_01",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_02.avif",
+          "label": "saludar_02",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_03.avif",
+          "label": "saludar_03",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_04.avif",
+          "label": "saludar_04",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/heart_pose.avif",
+          "label": "pose_corazon",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_01.avif",
+          "label": "golpe_al_cuerpo_01",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_02.avif",
+          "label": "golpe_al_cuerpo_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_head.avif",
+          "label": "golpe_a_la_cabeza",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_side.avif",
+          "label": "golpe_al_costado",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_stomach.avif",
+          "label": "golpe_al_estomago",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hug.avif",
+          "label": "abrazo",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/idle.avif",
+          "label": "reposo",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_down.avif",
+          "label": "saltar_abajo",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump.avif",
+          "label": "saltar",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_01.avif",
+          "label": "saltar_cuerda_01",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_02.avif",
+          "label": "saltar_cuerda_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_01.avif",
+          "label": "reir_01",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_02.avif",
+          "label": "reir_02",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/lift_heavy.avif",
+          "label": "levantar_pesado",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/look_around.avif",
+          "label": "mirar_alrededor",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_01.avif",
+          "label": "hacer_llamada_01",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_02.avif",
+          "label": "hacer_llamada_02",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/pitch_baseball.avif",
+          "label": "lanzar_beisbol",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_mobile_game.avif",
+          "label": "jugar_movil",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_video_game.avif",
+          "label": "jugar_videojuego",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/press-up.avif",
+          "label": "flexion",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run_upstairs.avif",
+          "label": "subir_escaleras_corriendo",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run.avif",
+          "label": "correr",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_01.avif",
+          "label": "asustado_01",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_02.avif",
+          "label": "asustado_02",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scratch.avif",
+          "label": "rascarse",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shoot.avif",
+          "label": "disparar",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shovel.avif",
+          "label": "palear",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_01.avif",
+          "label": "cantar_01",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_02.avif",
+          "label": "cantar_02",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_03.avif",
+          "label": "cantar_03",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_04.avif",
+          "label": "cantar_04",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sit.avif",
+          "label": "sentarse",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/slash.avif",
+          "label": "acuchillar",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sob.avif",
+          "label": "sollozar",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/standing_relax.avif",
+          "label": "parado_relajado",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/surf.avif",
+          "label": "surfear",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swagger.avif",
+          "label": "contoneo",
+          "tag": [
+            "Todos",
+            "Emocional"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swim.avif",
+          "label": "nadar",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/turn.avif",
+          "label": "girar",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/volleyball.avif",
+          "label": "voleibol",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wait.avif",
+          "label": "esperar",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/walk.avif",
+          "label": "caminar",
+          "tag": [
+            "Todos",
+            "Básico"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/warm_up.avif",
+          "label": "calentar",
+          "tag": [
+            "Todos",
+            "específico_escena"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_01.avif",
+          "label": "despedirse_01",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_02.avif",
+          "label": "despedirse_02",
+          "tag": [
+            "Todos",
+            "Interactivo"
+          ],
+          "type": ""
+        }
+      ],
+      "hexapod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/hexapod/walk.webp",
+          "label": "Caminar",
+          "tag": [
+            "Básico"
+          ],
+          "type": ""
+        }
+      ],
+      "octopod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/octopod/walk.webp",
+          "label": "Caminar",
+          "tag": [
+            "Básico"
+          ],
+          "type": ""
+        }
+      ],
+      "quadruped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/quadruped/walk.webp",
+          "label": "Caminar",
+          "tag": [
+            "Básico"
+          ],
+          "type": ""
+        }
+      ],
+      "serpentine": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/serpentine/march.webp",
+          "label": "Marcha",
+          "tag": [
+            "Básico"
+          ],
+          "type": ""
+        }
+      ]
+    },
+    "tag": {
+      "aquatic": [
+        "Básico"
+      ],
+      "biped": [
+        "Todos",
+        "Básico",
+        "Interactivo",
+        "específico_escena",
+        "Emocional"
+      ],
+      "hexapod": [
+        "Básico"
+      ],
+      "octopod": [
+        "Básico"
+      ],
+      "quadruped": [
+        "Básico"
+      ],
+      "serpentine": [
+        "Básico"
+      ]
+    }
+  }
+}

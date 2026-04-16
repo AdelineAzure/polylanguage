@@ -1,0 +1,11 @@
+{
+  "label": {
+    "version": "Tripo 버전",
+    "viewer_next": "정보 생성 ↓",
+    "viewer_prev": "↑ 정보 생성"
+  },
+  "tdk": {
+    "keywords": "tripo, ai 3d 모델 생성기, 모델 검사, 메시 상세 정보, 텍스처 미리보기, 3D 자산 메타데이터",
+    "title": "Tripo Studio | 개요: 3D 모델의 상세 정보 탐색"
+  }
+}

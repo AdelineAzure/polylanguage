@@ -1,0 +1,292 @@
+{
+  "collection": {
+    "empty_primary": "まだ投稿がありません...",
+    "empty_secondary": "一番乗りで今すぐ投稿しましょう"
+  },
+  "concurrent": {
+    "benefit": {
+      "concurrent": {
+        "desc": "同時タスク \n 枠を追加"
+      },
+      "premium": {
+        "desc": "プレミアム機能 \n 解放"
+      },
+      "priority": {
+        "desc": "優先順位 \n 最優先"
+      }
+    },
+    "discount": "最大<highlight>50%</highlight>OFF",
+    "upgrade": "今すぐアップグレードして特典GET"
+  },
+  "contact": {
+    "ceo_title": "CEO (Chief Evolution Officer) ?",
+    "form": {
+      "placeholder": {
+        "description": "モデルのリンクを貼り付けるか、スクリーンショットをアップロードして、どのようにお手伝いできるか教えてください..."
+      }
+    },
+    "invitation_message": "あなたが「Tripo」キャンプという\n大きな家族の一員になってくれることを\n心から願っています。",
+    "invitation_question": "私たちの〜になっていただけませんか？"
+  },
+  "feature_trial": {
+    "smart_mesh": {
+      "ended": {
+        "benefit_download": "無制限\nダウンロード",
+        "benefit_multiview": "マルチビュー\n生成",
+        "benefit_smart_mesh": "スマメッシュ\n解放",
+        "cta_label": "アップグレードしてスマメッシュを解放",
+        "description": "アップグレードすると、スマメッシュを無制限に生成できます",
+        "discount": "最大<highlight>50%</highlight>OFF",
+        "secondary_label": "今はしない",
+        "title": "24時間トライアルは終了しました"
+      },
+      "intro": {
+        "cta_label": "スマメッシュを試す",
+        "description": "2秒でゲーム向けのきれいなメッシュを生成",
+        "secondary_label": "あとで",
+        "title": "新機能 24時間トライアル"
+      }
+    }
+  },
+  "direction": {
+    "desc": "モデルの特徴的な情報が十分に含まれる角度にビューを調整してください",
+    "original_uv_tip": "テクスチャ作成にモデル本来のUVマップを使用します。",
+    "tips": "インポート時に、すべてのカスタムマテリアルおよび多階層ノードは削除されますのでご注意ください"
+  },
+  "edit_image": {
+    "confirm": {
+      "description": "現在の画像を適用しますか？"
+    },
+    "flux_1_pro": {
+      "description": "スピーディー, 約10秒"
+    },
+    "gpt_4o": {
+      "description": "クリエイティブ, プロンプトの一貫性, 約40秒",
+      "guide": "プロンプトの一貫性、クリエイティブ"
+    },
+    "gpt_image_1_5": {
+      "description": "高精度リドロー、文字も高再現、約40秒"
+    },
+    "nano_banana": {
+      "description": "高速生成、高い一貫性、約20秒",
+      "guide": "強力な画像編集で被写体の一貫性を維持"
+    },
+    "nano_banana_2": {
+      "description": "発想重視、バランス良好、約20秒"
+    },
+    "nano_banana_pro": {
+      "description": "高い理解力、上質な質感、約40秒",
+      "label": "Nano Banana Pro"
+    },
+    "midjourney": {
+      "description": "芸術性が高く、テキスト依存、約45秒",
+      "label": "Midjourney v7"
+    },
+    "placeholder": "画像をどのように編集したいか説明してください..."
+  },
+  "invite": {
+    "enter_code": "招待コードを入力して 3D モデルを生成すると、<highlight>クレジット報酬</highlight>がもらえます",
+    "expires_in": "有効期限：",
+    "float": {
+      "enter_code": "招待コードを入力してクレジットを獲得",
+      "successfully": "招待コードが適用されました。モデルを生成して追加クレジットを獲得できます。"
+    },
+    "successfully": "招待コードが適用されました。モデルを生成して追加クレジットを獲得できます。",
+    "title": "おめでとうございます！"
+  },
+  "login": {
+    "error": {
+      "agree": "利用規約に同意してください。",
+      "code": "無効なコードです。",
+      "confirm_password": "パスワードが一致しません。",
+      "email": "有効なメールアドレスを入力してください。",
+      "password": "有効なパスワードを入力してください：8〜16文字、大文字、小文字、数字をそれぞれ1文字以上含める必要があります。"
+    },
+    "text": {
+      "agree": "Tripoの以下を読み、同意します：",
+      "have_no_account": "アカウントをお持ちでないですか？",
+      "marketing": "Tripoからの通知および時折配信されるマーケティングメールの受信に同意します。",
+      "policy_notice": "続行することで、以下に同意したものとみなされます："
+    },
+    "title": {
+      "subtitle": "ログインまたは新規登録するには、メールアドレスを入力してください"
+    }
+  },
+  "nsfw": {
+    "basic_description": "NSFWコンテンツが検出されました。これはプライベートモードでのみ生成可能です。今すぐサブスクリプションに登録して、プライベートモードでモデルを生成しましょう！",
+    "subscribe_cancel": "いいえ、終了します",
+    "subscribe_confirm": "はい、18歳以上です",
+    "subscribe_description": "センシティブまたは露骨な表現を含む可能性のあるコンテンツを閲覧または生成するために、18歳以上であることを確認してください。"
+  },
+  "payment": {
+    "failed": "申し訳ありません、支払いに失敗しました。もう一度お試しください",
+    "success": "支払いが完了しました。ご支援ありがとうございます！"
+  },
+  "personal": {
+    "empty": "ユーザー名またはアバターを空にすることはできません",
+    "saving": "保存中...",
+    "upload_image": "クリックまたは画像をドロップしてアップロード",
+    "uploading": "アップロード中..."
+  },
+  "pricing": {
+    "credits": {
+      "cant_claim": "この特典を受け取ることはできません",
+      "explanation_delay_notice": "注意：招待者数の反映に遅延が生じる場合があります。しばらくお待ちください。",
+      "explanation_payment": "招待された方が初めて支払い（任意の有料アイテム）を完了すると、あなたは1,000の永久クレジットを受け取れます。上限はありません。",
+      "explanation_registration": "招待された方があなたの招待リンクから登録し、少なくとも1つのモデルを生成すると、あなたと招待された方の両方が300の永久クレジットを無料で受け取れます。これにより最大15,000の永久クレジットを獲得できます。",
+      "generated_count": "<highlight>{value}</highlight> 人の招待者がモデルを生成しました",
+      "paid_count": "<highlight>{value}</highlight> 人の招待者が支払いを完了しました",
+      "works": "仕組みについて"
+    },
+    "credits_list": {
+      "add_on": "アドオン（オプション）",
+      "features": [
+        "生成",
+        "セグメンテーション",
+        "リトポロジー",
+        "テクスチャ生成",
+        "オートリグ"
+      ],
+      "optionals": [
+        "Ultra (+15), パーツごとに生成 (+30), テクスチャ生成 (+10), HDテクスチャ (+10), Quad (+5), スマートローポリ (+20)",
+        "パーツ補完 (+5 / パーツ)",
+        "Quad (+5), スマートローポリ (+30)",
+        "スタイル参照 (+5), PBR (+5), HDテクスチャ (+10)",
+        "-"
+      ],
+      "title": "Tripo AIのクレジットの仕組み"
+    },
+    "membership": {
+      "history": {
+        "footer": "{total} ページ中 {index} ページ",
+        "status": {
+          "cancelled": "失敗 (クレジット返還済み)",
+          "expired": "失敗 (クレジット返還済み)",
+          "failed": "失敗 (クレジット返還済み)"
+        }
+      }
+    },
+    "plan": {
+      "annual_plan_copy_code": "コードをコピー: ",
+      "annual_plan_text": "ホリデー・スペシャル — 年間プランにはカスタム3Dフィギュア（最大$129.99相当）が含まれます。終了まであと: ",
+      "coupon": {
+        "apply_text": "デフォルトのクーポンを使用するには、ボタンをクリックしてアカウントに適用してください",
+        "remove_text": "デフォルトの特典以外のクーポンを使用したい場合は、ボタンをクリックして現在適用中のクーポンを削除してください。"
+      },
+      "credits": "<highlight>{value}</highlight> クレジット",
+      "detail": {
+        "credits": "{unit}{count}≈<highlight>{credits}</highlight> クレジット",
+        "credits_monthly": "月額 <highlight>{credit}</highlight> クレジット（最大 {models} モデル）",
+        "renews": "来月からは月額 {num} で更新",
+        "upgrade": "サブスクリプションプランの更新についてはお問い合わせください"
+      },
+      "discount": {
+        "annual": "年間プランで {percent}% お得",
+        "monthly": "初月 {amount} お得"
+      },
+      "help_center_text": "サブスクリプションに関する質問がある場合は、こちらをご覧ください：",
+      "new_user_copy_code": "コードをコピー: ",
+      "new_user_text": "新規ユーザー・プロモーション: Proプラン初月 <highlight>50% OFF</highlight>、その他上位プラン <highlight>JP¥1500 OFF</highlight>",
+      "popover_info": "未使用のクレジットは翌月に繰り越されません。Web版のクレジットはAPIクレジットとは異なります。",
+      "purchase_check": "(サブスクリプション会員限定)",
+      "sub_title": "無料で開始。アップグレードして、Ultra Mesh、スマートローポリ、マルチビュー、無制限のモデルダウンロード、その他の限定機能をロック解除しましょう。",
+      "title": "Tripo Studio 料金プラン | 最適なプランを見つける",
+      "upgrade": {
+        "period": "現在のサブスクリプション期間に対して、日割り計算された料金 <highlight>{unit}{amount}</highlight> が適用されますのでご注意ください。\n新しい料金体系は次の請求サイクルから開始されます：<highlight>{unit}{value}</highlight>",
+        "subscription": "新しいプランは、現在のプランの期限が切れた時点で課金され、適用されます",
+        "toast": "サブスクリプションプランの更新についてはお問い合わせください"
+      }
+    }
+  },
+  "print": {
+    "confirm": {
+      "description": "選択したモデルIDがクリップボードにコピーされました。Tripo 3Dギフトストアにリダイレクトされます。購入時にカスタマーサービスにモデルIDを伝えてください。",
+      "taobao_title": "このコードをスキャンして、サポート担当者にモデルのリンクを伝えてください"
+    },
+    "desc": "以下にプレビュー用ギフトが表示されています。実際の商品は多少異なる場合がありますのでご了承ください。",
+    "fridge": {
+      "text": "利用可能なサイズ: 3cm, 5cm, 6cm"
+    },
+    "keycap": {
+      "text": "利用可能なサイズ: 標準"
+    },
+    "keychain": {
+      "text": "利用可能なサイズ: 5cm",
+      "title": "キーホルダー (完売)"
+    },
+    "marketing": {
+      "button": {
+        "upgrade": "アップグレードして無料フィギュアをゲット"
+      },
+      "label": "イベント終了まで {num}",
+      "tips": "Tripo年額プラン フィギュア・プレゼントキャンペーン: \nプロフェッショナルプランは3cmモデル、\nアドバンストプランは5cmモデル、\nプレミアムプランは8cmモデルを差し上げます"
+    },
+    "model": {
+      "text": "利用可能なサイズ: 3cm-10cm"
+    },
+    "process": {
+      "note": "<highlight>ご注意ください:</highlight> 購入時に、コピーしたモデルリンクを必ず入力してください。",
+      "order": "<highlight>注文確認:</highlight> ご注文から1営業日以内に、注文を承れるかどうかを確認いたします。",
+      "production": "<highlight>製作:</highlight> 製作期間は7-14営業日です。",
+      "sales": {
+        "content": "ご注文に関する質問や問題がある場合は、こちらまでお問い合わせください：",
+        "title": "<highlight>アフターサービス:</highlight> こちらをご覧ください："
+      },
+      "shipping": "<highlight>配送:</highlight> 標準配送方法でお届けします。発送時に、注文番号と追跡番号が記載されたSMSとメールをお送りします。配送状況の更新も随時SMSとメールで通知されます。",
+      "title": "お届けまでの流れ"
+    },
+    "visibility": "お客様の資産にアクセスする必要があります。確認後、モデルは自動的に共有専用のプライバシーモードに変換されます。"
+  },
+  "refine": {
+    "describe": {
+      "content": "Pro Refineサービスは、主にジオメトリの精緻化とテクスチャの精緻化に焦点を当てています。\n精緻化には1〜7営業日かかり、モデルは自動的にお客様の資産に追加されます（10の永久保存枠が追加されます）。\n注意：現在のサービスにはUVとトポロジーは含まれていません。"
+    },
+    "history": {
+      "footer": "{total} ページ中 {index} ページ"
+    },
+    "placeholder": "こちらに要望を入力してください。例：元の画像にもっと似せて、ディテールを増やすなど",
+    "success": {
+      "desc": "1〜3営業日以内に資産に追加されます。"
+    },
+    "upgrade": {
+      "desc": "月ごとの無料Pro Refine回数を利用するには"
+    }
+  },
+  "reset_password": {
+    "setting_password": "パスワードを設定/リセット"
+  },
+  "survey": {
+    "description": "あなたのことをもっと教えてください — <highlight>さらに300クレジットを獲得</highlight>",
+    "experience": {
+      "description": {
+        "advanced": "上級 / プロです",
+        "beginner": "3D は初めてです"
+      },
+      "title": "3D モデリングツールの経験レベルは？"
+    },
+    "industry": {
+      "question": {
+        "animation": "アニメーション/映画",
+        "vr": "VR/AR/XR"
+      },
+      "title": "あなたの業界は？"
+    },
+    "purpose": {
+      "question": {
+        "academic": "学術 - 学校または研究用途",
+        "personal": "個人 - 趣味や個人プロジェクト",
+        "professional": "仕事 - ビジネス / 業務用途"
+      },
+      "title": "なぜ Tripo を利用しますか？"
+    },
+    "referral_source": {
+      "title": "どこで Tripo を知りましたか？"
+    },
+    "usually_used_tools": {
+      "title": "普段使っているツールは？"
+    }
+  },
+  "visibility": {
+    "description": "このモデルは非公開のためアクセスできません。［確認］をクリックして共有専用に変更してください。"
+  }
+}

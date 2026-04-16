@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "<highlight>Selecciona</highlight> un modelo de los activos a la derecha o <highlight>carga</highlight> el tuyo para <highlight>editar texturas</highlight>"
+    },
+    "pbr": {
+      "description": "Genera <highlight>materiales realistas</highlight> a partir de tu modelo.",
+      "title": "<highlight>Selecciona</highlight> un modelo de los activos a la derecha o <highlight>carga</highlight> el tuyo para <highlight>generación de PBR</highlight>"
+    },
+    "upscale": {
+      "description": "<highlight>Amplía los detalles de la textura</highlight> según las características del material actual.",
+      "title": "<highlight>Selecciona</highlight> un modelo de los activos a la derecha o <highlight>carga</highlight> el tuyo para <highlight>escalado de textura con IA</highlight>"
+    }
+  },
+  "guide": "<highlight>Selecciona</highlight> un modelo de los activos a la derecha o <highlight>carga</highlight> el tuyo para <highlight>generación de texturas</highlight>",
+  "label": {
+    "style_mecha_pop": "Mecha Pop",
+    "style_title": "Crea tu propio estilo de textura"
+  },
+  "placeholder": {
+    "magic_brush": "Describe la nueva textura desde la vista actual",
+    "texture_gen": "Describe la textura que deseas generar en este modelo"
+  },
+  "tdk": {
+    "description": "El mejor generador de texturas IA para modelos 3D: evita el pintado manual, genera materiales PBR detallados, transferencias de estilo globales y repinta áreas específicas con precisión - Tripo Studio.",
+    "keywords": "tripo, generador de modelos 3d ia, textura impresión 3d, texturas 3d, texturizado 3d, pincel mágico 3d",
+    "title": "Texturizado de Modelos 3D - Mapas PBR Instantáneos y Transferencia de Estilo, Impulsado por IA | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

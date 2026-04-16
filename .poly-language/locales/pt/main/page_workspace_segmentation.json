@@ -1,0 +1,18 @@
+{
+  "empty": {
+    "completion": {
+      "description": "<highlight>Complete</highlight> automaticamente seu modelo segmentado.",
+      "title": "<highlight>Selecione</highlight> um modelo dos ativos à direita ou <highlight>faça upload</highlight> do seu para <highlight>conclusão de partes</highlight>"
+    },
+    "segment": {
+      "description": "<highlight>Segmente</highlight> automaticamente seu modelo e torne cada parte editável.",
+      "title": "<highlight>Selecione</highlight> um modelo dos ativos à direita ou <highlight>faça upload</highlight> do seu para <highlight>segmentação de partes</highlight>"
+    }
+  },
+  "guide": "Divida seu modelo em partes editáveis.",
+  "tdk": {
+    "description": "Detecte e divida automaticamente partes de qualquer modelo 3D: segmentação para criação, edição, texturização e rigging 3D. Mais rápido e limpo do que nunca. - Tripo Studio.",
+    "keywords": "tripo, gerador de modelos ai 3d, modelagem 3d, melhores modelos de segmentação, segmentação de modelos 3d",
+    "title": "Ferramenta de Segmentação 3D - Rápida, Precisa e Escalonável, IA | Tripo Studio"
+  }
+}

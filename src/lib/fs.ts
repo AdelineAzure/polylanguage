@@ -84,6 +84,7 @@ export async function ensureWorkspaceFolders(root: FileSystemDirectoryHandle) {
   await getDirectoryHandle(root, ['.poly-language', 'working'], true);
   await getDirectoryHandle(root, ['.poly-language', 'exports'], true);
   await getDirectoryHandle(root, ['.poly-language', 'locales'], true);
+  await getDirectoryHandle(root, ['.poly-language', 'single-translation'], true);
 }
 
 export async function writeJsonFile(
@@ -235,6 +236,19 @@ export async function listLocaleJsonFiles(
   }
 }
 
+export async function listJsonFilesAtPath(
+  root: FileSystemDirectoryHandle,
+  path: string[],
+) {
+  try {
+    const directory = await getDirectoryHandle(root, path, false);
+    const files = await collectLocaleJsonFiles(directory);
+    return files.sort((left, right) => left.path.localeCompare(right.path));
+  } catch {
+    return [];
+  }
+}
+
 export async function fileExists(
   root: FileSystemDirectoryHandle,
   path: string[],
@@ -244,5 +258,17 @@ export async function fileExists(
     return true;
   } catch {
     return false;
+  }
+}
+
+export async function deleteFileAtPath(
+  root: FileSystemDirectoryHandle,
+  path: string[],
+) {
+  try {
+    const directory = await getDirectoryHandle(root, path.slice(0, -1), false);
+    await directory.removeEntry(path[path.length - 1]);
+  } catch {
+    // Ignore delete failures for missing files.
   }
 }

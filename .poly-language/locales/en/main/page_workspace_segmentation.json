@@ -1,0 +1,18 @@
+{
+  "empty": {
+    "completion": {
+      "description": "Automatically <highlight> complete</highlight> your segmented model.",
+      "title": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>Part Completion</highlight>"
+    },
+    "segment": {
+      "description": "Automatically <highlight> segment</highlight> your model and make each part editable.",
+      "title": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>Part Segmentation</highlight>"
+    }
+  },
+  "guide": "Split your model into editable parts.",
+  "tdk": {
+    "description": "Automatically detect and split parts of any 3D Model: segment for 3D creating, editing, texturing and rigging. Faster and cleaner than ever. - Tripo Studio.",
+    "keywords": "tripo, ai 3d model generator, 3d modeling, best segmentation models, 3d model segmentation",
+    "title": "3D Mesh Segmentation Tool - Fast, Accurate, Scalable 3D Segment, AI-Powered | Tripo Studio"
+  }
+}

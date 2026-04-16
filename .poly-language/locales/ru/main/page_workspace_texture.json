@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "<highlight>Выберите</highlight> модель из ассетов справа или <highlight>загрузите</highlight> свою для <highlight>редактирования текстур</highlight>"
+    },
+    "pbr": {
+      "description": "Создайте <highlight>реалистичные материалы</highlight> на основе вашей модели.",
+      "title": "<highlight>Выберите</highlight> модель из ассетов справа или <highlight>загрузите</highlight> свою для <highlight>генерации PBR</highlight>"
+    },
+    "upscale": {
+      "description": "<highlight>Увеличьте детализацию текстуры</highlight> с учетом свойств текущего материала.",
+      "title": "<highlight>Выберите</highlight> модель из ассетов справа или <highlight>загрузите</highlight> свою для <highlight>AI-апскейла текстур</highlight>"
+    }
+  },
+  "guide": "<highlight>Выберите</highlight> модель из ассетов справа или <highlight>загрузите</highlight> свою для <highlight>генерации текстур</highlight>",
+  "label": {
+    "style_mecha_pop": "Меха-поп",
+    "style_title": "Создайте свой стиль текстур"
+  },
+  "placeholder": {
+    "magic_brush": "Опишите новую текстуру с текущего ракурса",
+    "texture_gen": "Опишите текстуру, которую вы хотите создать на этой модели"
+  },
+  "tdk": {
+    "description": "Лучший генератор ИИ-текстур для 3D-моделей: забудьте о ручной росписи, создавайте детальные PBR-материалы, используйте глобальный перенос стиля и перекрашивайте области с высокой точностью — Tripo Studio.",
+    "keywords": "tripo, ии генератор 3d моделей, текстура для 3d печати, 3d текстуры, 3d текстурирование, 3d волшебная кисть",
+    "title": "Текстурирование 3D-моделей — Мгновенные PBR-карты и перенос стиля на ИИ | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

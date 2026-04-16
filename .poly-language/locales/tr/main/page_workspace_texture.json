@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>Texture Editing</highlight>"
+    },
+    "pbr": {
+      "description": "Generate <highlight>realistic materials</highlight> from your model.",
+      "title": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>PBR Generation</highlight>"
+    },
+    "upscale": {
+      "description": "<highlight>Upscale texture details</highlight> based on the characteristics of the current material.",
+      "title": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>AI Texture Upscaling</highlight>"
+    }
+  },
+  "guide": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>Texture Generation</highlight>",
+  "label": {
+    "style_mecha_pop": "Mecha Pop",
+    "style_title": "Create Your Own Texture Style"
+  },
+  "placeholder": {
+    "magic_brush": "Describe the new texture from the current view",
+    "texture_gen": "Describe the texture you want to generate on this model"
+  },
+  "tdk": {
+    "description": "Best AI texture generator for 3D models: skip the manual painting, generate detailed PBR material, global texture style transfers, repaint specific areas with precision - Tripo Studio.",
+    "keywords": "tripo, ai 3d model generator, 3d print texture, 3d textures, 3d print texture, 3d texturing, 3d magic brush",
+    "title": "Texturing 3D Model - Instant PBR Maps & Style Transfers, AI-powered | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

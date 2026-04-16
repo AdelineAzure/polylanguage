@@ -1,0 +1,14 @@
+{
+  "description": "어떤 모델이든 즉시 자동 리깅하고 바로 사용 가능한 애니메이션을 생성합니다",
+  "guide": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>리깅과 애니메이션</highlight>을 시작하세요.",
+  "support_for": "다음을 지원합니다",
+  "tdk": {
+    "description": "정적인 3D 모델에 생명을 불어넣는 3D 애니메이션 소프트웨어. 원클릭 자동 리깅과 애니메이션, 모션 지원까지 포함해 바로 내보내기 — Tripo Studio.",
+    "keywords": "tripo, ai 3d 모델 생성기, 리깅된 3d 모델, 리깅용 3d 모델, 무료 리깅 3d 모델, 3d 모델 리깅 무료",
+    "title": "3D 애니메이션 메이커 — AI로 원클릭 리깅과 애니메이션 | Tripo Studio"
+  },
+  "version": {
+    "v1_0": "v1.0 - 휴머노이드에 적합",
+    "v2_5": "v2.5 - 동물에 적합"
+  }
+}

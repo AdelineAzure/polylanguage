@@ -1,0 +1,167 @@
+{
+  "banner": {
+    "new": "升级即可解锁Ultra模型生成、多视图生3D、无限模型下载等功能，最高 <highlight>5折</highlight>优惠",
+    "normal": "升级即可解锁Ultra模型生成、多视图生3D、无限模型下载等更多功能"
+  },
+  "confirm": {
+    "credit_limit": {
+      "description": "升级您的账户即可获得更多每月积分，继续畅享创作体验。",
+      "title": "您的积分已用完"
+    },
+    "export_limit": {
+      "description": "你已达到本月下载上限。升级套餐即可享受不限量下载。"
+    }
+  },
+  "dcc_bridge": {
+    "error": "请确保本地 {platform} 插件已激活。"
+  },
+  "header": {
+    "login": "注册/登录",
+    "message": {
+      "tips": "通知仅保留 30 天."
+    }
+  },
+  "label": {
+    "export_limit_text": "剩余 {count} 次",
+    "export_multi_color_printable_file": "导出多色可打印文件",
+    "history_save": "另存为新模型"
+  },
+  "random_tips": [
+    "使用局部重绘可即时修复纹理模块下的贴图",
+    "使用T-Pose生成双足模型，以获得更好的绑定和动画效果",
+    "邀请更多好友加入Tripo Studio，获得1个月专业会员！",
+    "只想保留脸部细节？Tripo Studio支持仅对选定部位进行重拓扑!",
+    "背景简单的图片通常能获得更好的效果",
+    "使用分割功能将模型拆分为可编辑的部分。你可以拖动轴向手柄独立移动每个分段。",
+    "积分用完了？提交你的模型至画廊展出，赚取额外积分！",
+    "有不满的地方？来和Tripo团队聊天，获取免费积分！",
+    "打印与配送让你的模型变为现实。",
+    "分割后合并部件：按住Ctrl并点击想要合并的部件。",
+    "批量3D生成，一次生成10个模型，大幅提升效率。",
+    "重拓扑为干净的四边形或三角形网格，拓扑优化，使模型运行更流畅。"
+  ],
+  "share": {
+    "invite_desc": "当受邀者通过您的邀请链接成功注册并生成至少一个模型后，您和受邀者都将获得 300 积分",
+    "invite_desc2": "受邀者通过您的链接注册并完成任何支付，您将获得 1000 积分",
+    "one_click_share_desc": "\"一键分享\" 每日可获得 10 积分（本月到期）"
+  },
+  "signup_float": {
+    "rewards": {
+      "credits": "文字/图片快速生成3D模型",
+      "discount": "一键纹理&智能局部重绘",
+      "features": "每月免费积分"
+    },
+    "title": [
+      {
+        "text": "让3D创作更简单 "
+      }
+    ]
+  },
+  "step_guide": {
+    "list": {
+      "basic": "基础操作",
+      "segmentation": "如何智能拆分？",
+      "shortcut": "快捷键",
+      "texture": "如何提升贴图效果？",
+      "workspace": "Tripo工作台的使用方式"
+    },
+    "model-operations": {
+      "pan-mouse-left": "Shift + 点击\n& 拖拽",
+      "pan-mouse-right": "右键点击\n& 拖拽",
+      "pan-touch": "双指\n按压 & 拖拽",
+      "rotate-mouse": "左键点击\n& 拖拽",
+      "zoom": "缩放查看",
+      "zoom-mouse": "滑动滚轮\n缩放",
+      "zoom-touch": "双指\n向前推"
+    },
+    "operations": {
+      "step1": {
+        "content": "",
+        "title": ""
+      },
+      "step2": {
+        "content": "<highlight>单选:</highlight> 在视图中或右侧面板属性栏点击模型/部件。\n<highlight>多选:</highlight> 按住 <highlight>Ctrl </highlight>键点击多个部件。\n<highlight>默认:</highlight> 若未选中任何内容，默认将操作作用于 <highlight>整个模型</highlight>。"
+      },
+      "step3": {
+        "content": "选中模型或部件，然后调整 <highlight>控制柄</highlight>。"
+      },
+      "step4": {
+        "content": "使用 <highlight>属性面板</highlight> 输入精确数值。"
+      }
+    },
+    "segmentation": {
+      "step1": {
+        "content": "自动拆分模型。\n还不是会员？可使用示例模型进行体验。"
+      },
+      "step2": {
+        "content": "<highlight>Ctrl + 点击 </highlight>选择多个部件，然后点击 <highlight>合并</highlight>。"
+      },
+      "step3": {
+        "content": "点击 <highlight>笔刷</highlight>，选择 <highlight>添加部件</highlight>，然后在需要添加的区域上进行涂抹。"
+      },
+      "step4": {
+        "content": "1. 吸取目标部件颜色。\n2. 然后使用笔刷直接涂抹需要修改的区域。\n提示：\n撤销/重做请使用 <highlight>Ctrl+z/Ctrl+Shift+z</highlight>。\n<highlight>Command/Alt</highlight>+点击小眼睛，隔离部件可更轻松地涂抹。"
+      },
+      "step5": {
+        "content": "提示：你可以在历史记录中找到之前的版本。"
+      },
+      "step6": {
+        "content": "切换到 <highlight>属性面板</highlight>。<highlight>双击</highlight>部件可重命名。\n点击 <highlight>“...”</highlight> 可删除。"
+      },
+      "step7": {
+        "content": "点击按钮将部件补全为封闭的网格。\n如果结果不正确，也可以轻松修复：\n1. <highlight>新增部件</highlight>，并涂抹错误区域。\n2. <highlight>保存</highlight>修改。\n3. <highlight>删除</highlight>新增的部件。"
+      }
+    },
+    "shortcut": {
+      "step1": {
+        "content": "<highlight>撤销：</highlight> Ctrl + Z\n<highlight>重做：</highlight> Ctrl + Shift + Z\n<highlight>多选：</highlight> Ctrl + 点击\n<highlight>单独显示部件：</highlight> 按住 Alt/Command 并点击小眼睛图标。"
+      }
+    },
+    "texture": {
+      "step1": {
+        "content": "<highlight>提示</highlight>：满意已有贴图时，无需再次生成。\n使用 <highlight>局部重绘</highlight> 修改贴图后，需要重新 <highlight>生成 PBR</highlight> 以获得完整效果。"
+      },
+      "step2": {
+        "content": "1. 调整视角，找到需要修复的区域。\n2. 点击 <highlight>生成纹理预览</highlight>，使用 <highlight>笔刷</highlight> 在模型上进行涂抹。\n3. 旋转视图，修复接缝处：<highlight>重新生成</highlight> 或切换到 <highlight>绘制模式</highlight> 取色修补。\n提示：撤销/重做请使用 <highlight>Ctrl+z/ Ctrl+Shift+z</highlight>。"
+      },
+      "step3": {
+        "content": "调整笔刷硬度、强度可以获得更自然、更贴合的效果。\n按住 <highlight>Command/Alt</highlight> 点击小眼睛，可隔离部件，让涂抹更轻松。"
+      },
+      "step4": {
+        "content": "",
+        "title": "完成后请保存贴图。"
+      }
+    },
+    "workspace": {
+      "step1": {
+        "content": "3D 工作流：先生成模型 → 再按照你的想法编辑。"
+      },
+      "step2": {
+        "content": "控制与设置：可在这里输入内容，用于调整生成和编辑模型的设置。"
+      },
+      "step3": {
+        "content": "模型预览区：从任意角度、不同显示模式查看模型。"
+      },
+      "step4": {
+        "content": "资产与历史记录：在这里可以找到你生成或编辑过的所有模型。"
+      },
+      "step5": {
+        "content": "导出、分享与模型操作。"
+      }
+    }
+  },
+  "upgrade": {
+    "free": {
+      "new": "升级即可解锁无限模型下载、Ultra模型生成及更多高级功能，最高 <highlight>5折</highlight>优惠",
+      "normal": "升级即可解锁无限模型下载、Ultra模型生成及更多高级功能！"
+    },
+    "history": {
+      "new_user_desc": "每条记录保留1天，升级后可延长保留时间！最多可享<highlight>5</highlight>折优惠",
+      "normal_user_desc": "每条记录保留{days}天，升级后可延长保留时间"
+    },
+    "usage": {
+      "new": "模型存储已达上限！升级解锁更多空间，订阅最高享<highlight>5</highlight>折",
+      "normal": "模型存储已达上限！升级解锁更多空间"
+    }
+  }
+}

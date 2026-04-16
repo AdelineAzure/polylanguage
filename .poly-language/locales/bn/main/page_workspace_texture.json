@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": ""
+    },
+    "pbr": {
+      "description": "",
+      "title": ""
+    },
+    "upscale": {
+      "description": "",
+      "title": ""
+    }
+  },
+  "guide": "",
+  "label": {
+    "style_mecha_pop": "",
+    "style_title": ""
+  },
+  "placeholder": {
+    "magic_brush": "",
+    "texture_gen": ""
+  },
+  "tdk": {
+    "description": "",
+    "keywords": "",
+    "title": ""
+  },
+  "version": {
+    "v2_5": "",
+    "v3_0": ""
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "<highlight>選択</highlight>（右側のアセットから）または<highlight>アップロード</highlight>して<highlight>テクスチャ編集</highlight>を開始します。"
+    },
+    "pbr": {
+      "description": "モデルから<highlight>リアルなマテリアル</highlight>を生成します。",
+      "title": "<highlight>選択</highlight>（右側のアセットから）または<highlight>アップロード</highlight>して<highlight>PBR生成</highlight>を開始します。"
+    },
+    "upscale": {
+      "description": "<highlight>テクスチャの細部を高精細化</highlight>し、現在のマテリアル特性を維持します。",
+      "title": "<highlight>選択</highlight>（右側のアセットから）または<highlight>アップロード</highlight>して<highlight>AIテクスチャアップスケーリング</highlight>を開始します。"
+    }
+  },
+  "guide": "<highlight>選択</highlight>（右側のアセットから）または<highlight>アップロード</highlight>して<highlight>テクスチャ生成</highlight>を開始します。",
+  "label": {
+    "style_mecha_pop": "メカポップ",
+    "style_title": "自分だけのテクスチャスタイルを作る"
+  },
+  "placeholder": {
+    "magic_brush": "現在の視点から新しいテクスチャを説明してください",
+    "texture_gen": "このモデルに生成したいテクスチャを説明してください"
+  },
+  "tdk": {
+    "description": "3Dモデルのための最高のAIテクスチャジェネレーター：手動ペイントを省略し、詳細なPBRマテリアル、グローバルなテクスチャスタイル変換を生成、特定の領域を正確に塗り直し - Tripo Studio。",
+    "keywords": "tripo, ai 3dモデルジェネレーター, 3dプリントテクスチャ, 3dテクスチャ, 3dテクスチャリング, 3dマジックブラシ",
+    "title": "3Dモデルのテクスチャリング - 瞬時のPBRマップとスタイル変換、AI搭載 | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

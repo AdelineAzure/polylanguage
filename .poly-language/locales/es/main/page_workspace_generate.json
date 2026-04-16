@@ -1,0 +1,72 @@
+{
+  "empty": {
+    "description": "Genera 3D al instante desde imagen o texto",
+    "title": "¿Listo para un nuevo modelo 3D?"
+  },
+  "guide": "Genera modelos 3D de alta calidad al instante a partir de imágenes o texto",
+  "label": {
+    "upload_batch_title": "Subir — hasta 10"
+  },
+  "multi_view_tips": {
+    "title": "Imágenes multivista a modelo"
+  },
+  "no_image": {
+    "create_with_ai": "Crear con IA",
+    "hint": "¿Sin imagen?"
+  },
+  "placeholder": {
+    "text_to_model": "Describe el modelo que quieres crear..."
+  },
+  "prompt": {
+    "image_list": [
+      "Renderiza el objeto principal desde una perspectiva frontal directa con distorsión mínima.",
+      "Elimina el [describe el objeto no deseado y su ubicación aproximada] de la imagen y reconstruye los detalles del fondo de forma natural.",
+      "Transforma el personaje real en una versión estilizada tipo caricatura 3D, conservando la estructura facial, las proporciones corporales y el volumen. Usa iluminación uniforme, sombras mínimas y destaca formas simplificadas y geometría limpia adecuada para modelado 3D.",
+      "Cambia la bufanda azul de la mujer por una verde."
+    ],
+    "text_list": [
+      "Trono de madera tallado con ornamentos",
+      "Personaje estilo anime con orejas de gato, vestida con traje temático de corazones",
+      "Una casa hecha de caramelos, galletas y chocolates",
+      "Modelo esquelético dorado de criatura marina",
+      "Escultura de casa de muñeco de nieve de cerámica pintada a mano, con un pequeño muñeco de nieve y un pino",
+      "Pastel de bodas de tres niveles con figuras humanas y adornos florales delicados",
+      "Medusa colorida con patrones brillantes y tentáculos largos",
+      "Un colibrí volando con plumas iridiscentes azules, púrpuras y verdes",
+      "Catedral gótica, vista frontal, estructura detallada, silueta clara",
+      "Espada de fantasía, vista lateral, silueta definida",
+      "Estatua de mármol de un caballero con armadura completa",
+      "Un dachshund de pie sobre un taburete"
+    ]
+  },
+  "smart_low_poly_upgrade_hint": "Low Poly inteligente se ha actualizado a Malla Smart. Probar →",
+  "smart_mesh_empty": {
+    "description": "Edición de malla instantánea próximamente",
+    "title": "Genera malla lista para topología en segundos"
+  },
+  "tdk": {
+    "description": "Software 3D gratuito: convierte texto e imágenes en 3D de forma fácil y profesional. Crea modelos 3D a partir de imágenes únicas, por lotes o multivista con el mejor generador 3D con IA.",
+    "keywords": "tripo, generador de modelos 3d con ia, modelado 3d con ia, imagen a modelo 3d, texto a modelo 3d",
+    "title": "Genera modelos 3D — De imagen o texto a 3D: rápido, profesional y gratis | Tripo Studio"
+  },
+  "texture_entry": {
+    "first_gen_tip1": "Reintenta para mejores resultados ",
+    "first_gen_tip2": "o continúa a Textura"
+  },
+  "trial_activate_banner": "Genera para iniciar tu prueba de 24 h",
+  "trial_countdown": "La prueba termina en {countdown}",
+  "trial_ends_in": "La prueba termina en",
+  "upload": {
+    "batch_image_description": "JPG,PNG,WEBP\nTamaño ≤ {size}MB",
+    "image_description": "JPG,PNG,WEBP\nTamaño ≤ {size}MB"
+  },
+  "version_announcement": {
+    "description": "Reconstrucción de alta fidelidad de geometría y texturas, desde estructuras complejas hasta los detalles de superficie más finos.",
+    "title": "Presentamos Tripo v3.1: Más que forma, cada detalle cuenta"
+  },
+  "version": {
+    "v2_5": "v2.5 - Clásico",
+    "v3_0": "v3.0 - Equilibrado",
+    "v3_1": "v3.1 - Máx. calidad"
+  }
+}

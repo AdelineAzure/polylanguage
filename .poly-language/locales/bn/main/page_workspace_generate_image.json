@@ -1,0 +1,80 @@
+{
+  "": "",
+  "dimensions": {
+    "title": ""
+  },
+  "empty": {
+    "description": "",
+    "guide": "",
+    "title": ""
+  },
+  "gallery": {
+    "audit_reject": "",
+    "edit_image": "",
+    "generate_3d": "",
+    "generation_failed": "",
+    "multi_views_to_3d": "",
+    "regenerate": "Regenerate"
+  },
+  "guide": {
+    "step1_button": "Next",
+    "step1_desc": "",
+    "step1_title": "",
+    "step2_button": "OK",
+    "step2_desc": "",
+    "step2_title": ""
+  },
+  "multi_view": {
+    "title": ""
+  },
+  "number": {
+    "title": ""
+  },
+  "prompt": {
+    "placeholder": ""
+  },
+  "resolution": {
+    "title": "Resolution"
+  },
+  "submit": {
+    "generate": ""
+  },
+  "template": {
+    "description": "Templates",
+    "more": "",
+    "tag": {
+      "3d_printing": "",
+      "game": "Game",
+      "style": "Style"
+    },
+    "template_description": {
+      "3d_enhance": "",
+      "asset_extraction": "",
+      "character_completion": "",
+      "figure": "",
+      "head_extraction": "",
+      "print_clay": "",
+      "t_pose": "",
+      "variants": ""
+    },
+    "template_title": {
+      "3d_enhance": "",
+      "asset_extraction": "",
+      "character_completion": "",
+      "figure": "",
+      "head_extraction": "",
+      "print_clay": "",
+      "t_pose": "",
+      "variants": "Variants"
+    },
+    "title": "Template"
+  },
+  "title": "",
+  "version": {
+    "title": "",
+    "upgrade": "",
+    "upgrade_advanced": "",
+    "upgrade_basic": "",
+    "upgrade_starter_pro": ""
+  }
+}

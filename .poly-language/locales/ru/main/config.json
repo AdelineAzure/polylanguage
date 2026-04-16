@@ -1,0 +1,1161 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "key": "generate_image",
+      "src": "/images/home/gen-image-ru.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "jump": true,
+      "src": "/images/home/blade-runner.webp"
+    },
+    {
+      "href": "https://www.instagram.com/reel/DWokftTjcy_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "jump": true,
+      "key": "challange",
+      "src": "/images/home/challenge.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "key": "low_poly",
+      "src": "/images/home/en.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "src": "/images/home/version3-1.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/blog/introducing-hd-model-v3-1",
+      "jump": true,
+      "src": "/images/home/tutorial.webp"
+    },
+    {
+      "href": "http://tripo3d.myshopify.com/",
+      "jump": true,
+      "src": "/images/home/shop.webp"
+    },
+    {
+      "href": "https://gamehub.tripo3d.ai/home",
+      "jump": true,
+      "src": "/images/home/game-hub.webp"
+    },
+    {
+      "href": "https://store.steampowered.com/app/4132610/DeGen_Rivals/",
+      "jump": true,
+      "src": "/images/home/demo-game.webp"
+    }
+  ],
+  "pricing": {
+    "discount": {
+      "annual": "Ограниченное предложение: Скидка {percent}%",
+      "annual2": "Подарок для всех: скидка {percent} %",
+      "monthly": "Скидка {unit}{amount} на первый месяц"
+    },
+    "faq": [
+      {
+        "answer": "Кредиты — это внутренняя валюта Tripo. Каждый раз при генерации или редактировании модели система будет списывать соответствующие кредиты в зависимости от сложности модели и выбранных функций (конкретные правила см. в таблице цен на кредиты ниже). Все планы подписки включают фиксированный ежемесячный лимит кредитов. При необходимости вы также можете в любое время приобрести дополнительные кредиты.",
+        "question": "Как работают кредиты Tripo AI?"
+      },
+      {
+        "answer": "Да. Мы предлагаем бесплатный план, в рамках которого новые пользователи получают бесплатные кредиты, чтобы испытать 3D-генерацию с помощью ИИ с нулевыми затратами. После ознакомления вы можете перейти на платный план, чтобы использовать больше возможностей.",
+        "question": "Могу ли я использовать Tripo AI бесплатно?"
+      },
+      {
+        "answer": "Вы можете в любое время повысить уровень своей подписки Tripo AI в настройках учетной записи, и новый план вступит в силу немедленно.",
+        "question": "Как обновить мой план подписки?"
+      },
+      {
+        "answer": "После входа в систему нажмите на баланс кредитов в правом верхнем углу. Перейдите на вкладку «Членство» (Membership) и найдите «Мой план» (My Plan). Нажмите меню «...», чтобы управлять подпиской или отменить ее. Для получения дополнительной помощи обращайтесь по адресу support@tripo3d.ai.",
+        "question": "Как отменить подписку?"
+      },
+      {
+        "answer": "Правила возврата средств:\n\n1. Ситуации, в которых возможен возврат (должны выполняться все следующие условия):\n· Случайная покупка;\n· Заявка подана в течение 24 часов с момента покупки;\n· Не было потрачено никаких кредитов (credits) и не были использованы услуги.\n\n2. Другие случаи возврата:\nЕсли наши продукты или услуги не соответствуют Условиям и Политике (Terms & Policy), опубликованным на официальном сайте, вы также можете запросить возврат средств.\n\n3. Как подать заявку на возврат:\nЕсли вам необходимо запросить возврат средств, свяжитесь с нами по электронной почте службы поддержки: 📧 support@tripo3d.ai и предоставьте следующую информацию. Мы ответим вам как можно скорее после проверки:\n· Электронная почта аккаунта;\n· Номер заказа / Номер счета-фактуры (можно найти в письме с подтверждением оплаты);\n· Кратко объясните причину возврата (например, случайная покупка или услуга не соответствует применимым условиям).\n\n4. Важное примечание:\nЗаявки на возврат будут рассматриваться в соответствии с действующими законами и правилами сторонних платежных платформ. В некоторых случаях возврат средств может быть невозможен. После завершения обработки возврата, его нельзя будет отменить или восстановить.",
+        "question": "Могу ли я запросить возврат средств?"
+      },
+      {
+        "answer": "Tripo AI принимает основные кредитные и дебетовые карты (Visa, Mastercard, American Express и т.д.). Доступные варианты будут показаны при оформлении заказа.",
+        "question": "Какие способы оплаты поддерживает Tripo AI?"
+      },
+      {
+        "answer": "Tripo AI обрабатывает все платежи через надежных и совместимых с PCI поставщиков платежных услуг. Мы никогда не храним полные данные вашей кредитной карты на наших серверax.",
+        "question": "Как Tripo AI обеспечивает безопасность платежной информации?"
+      },
+      {
+        "answer": "Вы можете просматривать и скачивать счета и квитанции на странице выставления счетов. Если вам нужна индивидуальная квитанция, свяжитесь с support@tripo3d.ai.",
+        "question": "Как получить квитанцию?"
+      },
+      {
+        "answer": "Если вы впервые знакомитесь с 3D-моделированием с помощью ИИ, вы можете начать с бесплатного плана. Если вам необходимо коммерческое использование, частные активы и более качественные результаты, перейдите на планы Professional (Профессиональный), Advanced (Продвинутый) или Premium (Премиум) в зависимости от объема использования и производственных потребностей.\n1. Professional — Идеально для индивидуальных 3D-авторов\nПодходит для индивидуальных авторов в качестве введения в 3D-генерацию ИИ для личных проектов и экспериментов.\n2. Advanced — Идеально для продвинутых 3D-пользователей\nСоздан для активных пользователей, которые полагаются на 3D-генерацию ИИ в своем повседневном творческом рабочем процессе.\n3. Premium — Идеально для 3D-профессионалов и команд\nСоздан для профессиональных авторов, студий, агентств и команд, которые производят 3D-контент в больших масштабах.",
+        "question": "Какой план Tripo AI мне подходит?"
+      },
+      {
+        "answer": "Если вам нужна массовая генерация или командный доступ, наш корпоративный план может удовлетворить ваши потребности. Свяжитесь с business@tripo3d.ai, чтобы узнать больше о наших масштабируемых опциях.",
+        "question": "Хотите масштабироваться с помощью нашего API или корпоративного плана?"
+      }
+    ],
+    "plans": {
+      "plan-adv": {
+        "detail1": "<highlight>15</highlight> одновременных задач",
+        "detail2": "Мультивидовая и пакетная генерация",
+        "detail3": "Генерация моделей деталей в один клик",
+        "detail4": "Сегментация и доработка деталей",
+        "detail5": "Умный Low-Poly",
+        "detail6": "<highlight>10</highlight> бесплатных повторных попыток для модели",
+        "detail7": "Высший приоритет в очереди",
+        "detail8": "Частные модели, доступно коммерческое использование",
+        "detail9": "Сверхвысокая геометрическая точность",
+        "exclusive1": "<highlight>1</highlight> бесплатное профессиональное улучшение (Pro Refine)",
+        "exclusive2": "История сохраняется <highlight>30 дней</highlight>",
+        "exclusive3": "Хранение <highlight>Неограниченное</highlight> моделей",
+        "exclusive4": "<highlight>Неограниченное</highlight> скачивание моделей",
+        "exclusive5": "Массовый экспорт моделей",
+        "exclusive6": "Экспорт моделей со скелетом",
+        "exclusive7": "Разблокировка всех моделей генерации изображений. Скидки в кредитах на генерацию изображений",
+        "exclusive8": "Больше эксклюзивных функций скоро",
+        "exclusive9": "Откройте доступ ко всем моделям генерации изображений и получите скидку 50% на генерацию",
+        "type": "Продвинутый"
+      },
+      "plan-basic": {
+        "detail1": "<highlight>1</highlight> одновременная задача",
+        "detail2": "Мультивидовая и пакетная генерация",
+        "detail3": "Генерация моделей деталей в один клик",
+        "detail4": "Сегментация и доработка деталей",
+        "detail5": "Умный Low-Poly",
+        "detail6": "Бесплатные повторные попытки для модели",
+        "detail7": "Ограниченный приоритет в очереди",
+        "detail8": "Публичные модели, лицензия CC BY 4.0",
+        "detail9": "<highlight>1</highlight> пробная генерация с Tripo v3.0 Ultra",
+        "detail_image_gen": "Откройте доступ к отдельным моделям генерации изображений",
+        "exclusive1": "Бесплатное профессиональное улучшение (Pro Refine)",
+        "exclusive2": "История сохраняется <highlight>1 день</highlight>",
+        "exclusive3": "Хранение <highlight>20</highlight> моделей",
+        "exclusive4": "<highlight>Ограниченное</highlight> скачивание моделей (до 15 моделей v2.5 в месяц)",
+        "exclusive5": "Массовый экспорт моделей",
+        "exclusive6": "Экспорт моделей со скелетом",
+        "exclusive7": "Разблокировка всех моделей генерации изображений. Скидки в кредитах на генерацию изображений",
+        "exclusive8": "Больше эксклюзивных функций скоро",
+        "type": "Базовый"
+      },
+      "plan-pre": {
+        "detail1": "<highlight>20</highlight> одновременных задач",
+        "detail2": "Мультивидовая и пакетная генерация",
+        "detail3": "Генерация моделей деталей в один клик",
+        "detail4": "Сегментация и доработка деталей",
+        "detail5": "Умный Low-Poly",
+        "detail6": "<highlight>Неограниченные</highlight> бесплатные повторные попытки для модели",
+        "detail7": "Высший приоритет в очереди",
+        "detail8": "Частные модели, доступно коммерческое использование",
+        "detail9": "Сверхвысокая геометрическая точность",
+        "exclusive1": "<highlight>3</highlight> бесплатных профессиональных улучшения (Pro Refine)",
+        "exclusive2": "<highlight>Вечное</highlight> хранение истории",
+        "exclusive3": "<highlight>Неограниченное</highlight> хранение моделей",
+        "exclusive4": "<highlight>Неограниченное</highlight> скачивание моделей",
+        "exclusive5": "Массовый экспорт моделей",
+        "exclusive6": "Экспорт моделей со скелетом",
+        "exclusive7": "Разблокировка всех моделей генерации изображений. Скидки в кредитах на генерацию изображений",
+        "exclusive8": "Больше эксклюзивных функций скоро",
+        "exclusive9": "Откройте доступ ко всем моделям генерации изображений, получите скидку 80% на генерацию и первые 20 изображений бесплатно каждый день",
+        "type": "Премиум"
+      },
+      "plan-pro": {
+        "detail1": "<highlight>10</highlight> одновременных задач",
+        "detail2": "Мультивидовая и пакетная генерация",
+        "detail3": "Генерация моделей деталей в один клик",
+        "detail4": "Сегментация и доработка деталей",
+        "detail5": "Умный Low-Poly",
+        "detail6": "<highlight>3</highlight> бесплатные повторные попытки для модели",
+        "detail7": "Высший приоритет в очереди",
+        "detail8": "Частные модели, доступно коммерческое использование",
+        "detail9": "Сверхвысокая геометрическая точность",
+        "exclusive1": "Бесплатное профессиональное улучшение (Pro Refine)",
+        "exclusive2": "История сохраняется <highlight>7 дней</highlight>",
+        "exclusive3": "Хранение <highlight>Неограниченное</highlight> моделей",
+        "exclusive4": "<highlight>Неограниченное</highlight> скачивание моделей",
+        "exclusive5": "Массовый экспорт моделей",
+        "exclusive6": "Экспорт моделей со скелетом",
+        "exclusive7": "Разблокировка всех моделей генерации изображений",
+        "exclusive8": "Больше эксклюзивных функций скоро",
+        "exclusive9": "Откройте доступ ко всем моделям генерации изображений",
+        "type": "Профессиональный"
+      },
+      "plan-starter": {
+        "detail1": "<highlight>3</highlight> одновременные задачи",
+        "detail2": "Мультивидовая и пакетная генерация",
+        "detail3": "Генерация моделей деталей в один клик",
+        "detail4": "Сегментация и доработка деталей",
+        "detail5": "Умный Low-Poly",
+        "detail6": "<highlight>1</highlight> бесплатная повторная попытка для модели",
+        "detail7": "Средний приоритет в очереди",
+        "detail8": "Частные модели, доступно коммерческое использование",
+        "detail9": "Сверхвысокая геометрическая точность",
+        "exclusive1": "Бесплатное профессиональное улучшение (Pro Refine)",
+        "exclusive2": "История сохраняется <highlight>3 дня</highlight>",
+        "exclusive3": "Хранение <highlight>Неограниченное</highlight> моделей",
+        "exclusive4": "<highlight>45</highlight> скачиваний моделей",
+        "exclusive5": "Массовый экспорт моделей",
+        "exclusive6": "Экспорт моделей со скелетом",
+        "exclusive7": "Разблокировка всех моделей генерации изображений",
+        "exclusive8": "Больше эксклюзивных функций скоро",
+        "exclusive9": "Откройте доступ ко всем моделям генерации изображений",
+        "type": "Стартовый"
+      }
+    }
+  },
+  "retarget": {
+    "animation": {
+      "aquatic": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/aquatic/march.webp",
+          "label": "Марш",
+          "tag": [
+          "Базовый"
+          ],
+          "type": "preset:aquatic:march"
+        }
+      ],
+      "biped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/afraid.avif",
+          "label": "испуг",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:afraid"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/agree.avif",
+          "label": "согласие",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:agree"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_01.avif",
+          "label": "гнев_01",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:angry_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_02.avif",
+          "label": "гнев_02",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:angry_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_03.avif",
+          "label": "гнев_03",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:angry_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/basketball_shot.avif",
+          "label": "бросок_в_кольцо",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:basketball_shot"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/bow.avif",
+          "label": "поклон",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:bow"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_01.avif",
+          "label": "бокс_01",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:box_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_02.avif",
+          "label": "бокс_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:box_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_03.avif",
+          "label": "бокс_03",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:box_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cast_a_spell.avif",
+          "label": "заклинание",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:cast_a_spell"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cheer.avif",
+          "label": "радость",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:cheer"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/chop.avif",
+          "label": "рубить",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:chop"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/clap.avif",
+          "label": "хлопать",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:clap"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/climb.avif",
+          "label": "карабкаться",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:climb"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_01.avif",
+          "label": "жалоба_01",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:complain_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_02.avif",
+          "label": "жалоба_02",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:complain_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/crossover_dribble.avif",
+          "label": "кроссовер_дриблинг",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:crossover_dribble"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cry.avif",
+          "label": "плач",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:cry"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_01.avif",
+          "label": "танец_01",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dance_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_02.avif",
+          "label": "танец_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dance_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_03.avif",
+          "label": "танец_03",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dance_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_04.avif",
+          "label": "танец_04",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dance_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_05.avif",
+          "label": "танец_05",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dance_05"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_06.avif",
+          "label": "танец_06",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dance_06"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_02.avif",
+          "label": "поражение",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:defeat_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_03.avif",
+          "label": "поражение_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:defeat_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/depressed.avif",
+          "label": "депрессия",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:depressed"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dig.avif",
+          "label": "копать",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:dig"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dive.avif",
+          "label": "нырять",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dive"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dribble.avif",
+          "label": "дриблинг",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:dribble"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fall.avif",
+          "label": "падение",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:fall"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fire.avif",
+          "label": "огонь",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:fire"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_01.avif",
+          "label": "побег_01",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:flee_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_02.avif",
+          "label": "побег_02",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:flee_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flip.avif",
+          "label": "сальто",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:flip"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fold_arms.avif",
+          "label": "скрестить_руки",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:fold_arms"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_catch.avif",
+          "label": "ловля_мяча",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:football_catch"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_save.avif",
+          "label": "сэйв_вратаря",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:football_save"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_pass.avif",
+          "label": "пас_мячом",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:football_pass"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/freaky.avif",
+          "label": "странный",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:freaky"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frightened.avif",
+          "label": "напуган",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:frightened"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_01.avif",
+          "label": "удар_спереди_01",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:front_kick_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_02.avif",
+          "label": "удар_спереди_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:front_kick_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_01.avif",
+          "label": "разочарование_01",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:frustrated_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_02.avif",
+          "label": "разочарование_02",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:frustrated_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_01.avif",
+          "label": "приветствие_01",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:greet_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_02.avif",
+          "label": "приветствие_02",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:greet_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_03.avif",
+          "label": "приветствие_03",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:greet_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_04.avif",
+          "label": "приветствие_04",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:greet_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/heart_pose.avif",
+          "label": "поза_сердца",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:heart_pose"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_01.avif",
+          "label": "удар_в_корпус_01",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:hit_to_body_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_02.avif",
+          "label": "удар_в_корпус_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:hit_to_body_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_head.avif",
+          "label": "удар_в_голову",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:hit_to_head"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_side.avif",
+          "label": "удар_в_бок",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:hit_to_side"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_stomach.avif",
+          "label": "удар_в_живот",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:hit_to_stomach"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hug.avif",
+          "label": "объятие",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:hug"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/idle.avif",
+          "label": "ожидание",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:idle"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_down.avif",
+          "label": "прыжок_вниз",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:jump_down"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump.avif",
+          "label": "прыжок",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:jump"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_01.avif",
+          "label": "скакалка_01",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:jump_rope_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_02.avif",
+          "label": "скакалка_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:jump_rope_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_01.avif",
+          "label": "смех_01",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:laugh_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_02.avif",
+          "label": "смех_02",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:laugh_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/lift_heavy.avif",
+          "label": "поднять_тяжелое",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:lift_heavy"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/look_around.avif",
+          "label": "оглядеться",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:look_around"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_01.avif",
+          "label": "звонок_01",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:make_a_call_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_02.avif",
+          "label": "звонок_02",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:make_a_call_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/pitch_baseball.avif",
+          "label": "подача_бейсбол",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:pitch_baseball"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_mobile_game.avif",
+          "label": "играть_в_телефон",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:play_mobile_game"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_video_game.avif",
+          "label": "играть_в_видеоигры",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:play_video_game"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/press-up.avif",
+          "label": "отжимания",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:press-up"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run_upstairs.avif",
+          "label": "бежать_вверх",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:run_upstairs"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run.avif",
+          "label": "бег",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:run"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_01.avif",
+          "label": "испуг_01",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:scared_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_02.avif",
+          "label": "испуг_02",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:scared_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scratch.avif",
+          "label": "чесаться",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:scratch"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shoot.avif",
+          "label": "выстрел",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:shoot"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shovel.avif",
+          "label": "лопата",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:shovel"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_01.avif",
+          "label": "пение_01",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:sing_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_02.avif",
+          "label": "пение_02",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:sing_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_03.avif",
+          "label": "пение_03",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:sing_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_04.avif",
+          "label": "пение_04",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:sing_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sit.avif",
+          "label": "сидеть",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:sit"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/slash.avif",
+          "label": "удар_мечом",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:slash"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sob.avif",
+          "label": "рыдание",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:sob"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/standing_relax.avif",
+          "label": "стоя_отдых",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:standing_relax"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/surf.avif",
+          "label": "серфинг",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:surf"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swagger.avif",
+          "label": "важная_походка",
+          "tag": [
+          "Все",
+          "Эмоции"
+          ],
+          "type": "preset:biped:swagger"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swim.avif",
+          "label": "плавание",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:swim"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/turn.avif",
+          "label": "поворот",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:turn"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/volleyball.avif",
+          "label": "волейбол",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:volleyball"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wait.avif",
+          "label": "ожидание",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:wait"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/walk.avif",
+          "label": "ходьба",
+          "tag": [
+          "Все",
+          "Базовый"
+          ],
+          "type": "preset:biped:walk"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/warm_up.avif",
+          "label": "разминка",
+          "tag": [
+          "Все",
+          "сценарный"
+          ],
+          "type": "preset:biped:warm_up"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_01.avif",
+          "label": "прощание_01",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:wave_goodbye_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_02.avif",
+          "label": "прощание_02",
+          "tag": [
+          "Все",
+          "Интерактив"
+          ],
+          "type": "preset:biped:wave_goodbye_02"
+        }
+      ],
+      "hexapod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/hexapod/walk.webp",
+          "label": "Ходьба",
+          "tag": [
+          "Базовый"
+          ],
+          "type": "preset:hexapod:walk"
+        }
+      ],
+      "octopod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/octopod/walk.webp",
+          "label": "Ходьба",
+          "tag": [
+          "Базовый"
+          ],
+          "type": "preset:octopod:walk"
+        }
+      ],
+      "quadruped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/quadruped/walk.webp",
+          "label": "Ходьба",
+          "tag": [
+          "Базовый"
+          ],
+          "type": "preset:quadruped:walk"
+        }
+      ],
+      "serpentine": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/serpentine/march.webp",
+          "label": "Марш",
+          "tag": [
+          "Базовый"
+          ],
+          "type": "preset:serpentine:march"
+        }
+      ]
+    },
+    "tag": {
+      "aquatic": [
+        "Базовый"
+      ],
+      "biped": [
+        "Все",
+        "Базовый",
+        "Интерактив",
+        "сценарный",
+        "Эмоции"
+      ],
+      "hexapod": [
+        "Базовый"
+      ],
+      "octopod": [
+        "Базовый"
+      ],
+      "quadruped": [
+        "Базовый"
+      ],
+      "serpentine": [
+        "Базовый"
+      ]
+    }
+  }
+}

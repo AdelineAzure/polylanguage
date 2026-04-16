@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "title": "Seitenverhältnis"
+  },
+  "empty": {
+    "description": "Nutzen Sie Premium-Modelle, um Bilder für 3D-Workflows zu erstellen.",
+    "guide": "Erstellen Sie Ihr erstes Bild!",
+    "title": "Erstellen Sie Ihr erstes Bild!"
+  },
+  "gallery": {
+    "audit_reject": "Generierung fehlgeschlagen. Das Eingabebild entspricht nicht den Sicherheitsrichtlinien des Modells.",
+    "edit_image": "Bild bearbeiten",
+    "generate_3d": "3D generieren",
+    "generation_failed": "Generierung fehlgeschlagen. Ihre Credits werden automatisch zurückerstattet.",
+    "multi_views_to_3d": "Multi-View zu 3D",
+    "regenerate": "Neu generieren"
+  },
+  "guide": {
+    "step1_button": "Weiter",
+    "step1_desc": "Laden Sie ein Bild hoch, geben Sie einen Prompt ein oder wählen Sie eine Pre-3D-Vorlage.",
+    "step1_title": "Starten Sie mit Ihrer Idee",
+    "step2_button": "OK",
+    "step2_desc": "Verschiedene Modelle liefern unterschiedliche Stile und Ergebnisse.",
+    "step2_title": "Wählen Sie ein Modell"
+  },
+  "multi_view": {
+    "title": "Multi-Views generieren"
+  },
+  "number": {
+    "title": "Anzahl der Bilder"
+  },
+  "prompt": {
+    "placeholder": "Erstellen Sie Bilder aus Text oder Bildern, oder nutzen Sie Vorlagen für 3D-fähige Ergebnisse"
+  },
+  "resolution": {
+    "title": "Auflösung"
+  },
+  "submit": {
+    "generate": "Bild generieren"
+  },
+  "template": {
+    "description": "Vorlagen",
+    "more": "Weitere Vorlagen",
+    "tag": {
+      "3d_printing": "3D-Druck",
+      "game": "Spiel",
+      "style": "Stil"
+    },
+    "template_description": {
+      "3d_enhance": "Nutzen Sie den 3D-Stil, um die Tiefe zu verstärken und bessere 3D-Ergebnisse zu erzielen.\nAm besten mit:\nNano Banana, Bildreferenz",
+      "asset_extraction": "Extrahieren Sie Szenenelemente, um schnell 3D-Szenen zu bauen.\nAm besten mit:\nNano Banana 2, Bildreferenz, ar 16:9, Smart Mesh",
+      "character_completion": "Vervollständigen Sie fehlende Teile, um einen vollständigen Charakter wiederherzustellen.\nAm besten mit:\nNano Banana, Bildreferenz",
+      "figure": "Verwandeln Sie Ihr Foto in eine stilisierte Spielfigur.\nAm besten mit:\nNano Banana 2, Bildreferenz, HD-Modell",
+      "head_extraction": "Verbessern Sie die Genauigkeit der Gesichtsdetails.\nAm besten mit:\nNano Banana, ar 1:1, Bildreferenz",
+      "print_clay": "Wenden Sie einen kontrastreichen Weißmodell-Stil für bessere Präzision beim 3D-Druck an.\nAm besten mit:\nNano Banana 2, Bildeingabe, HD-Modell",
+      "t_pose": "Konvertieren Sie Charaktere in die Standard-T-Pose für Rigging und Animation.\nAm besten mit:\nNano Banana, ar 1:1, Smart Mesh",
+      "variants": "Erstellen Sie Variationen im gleichen Stil für kreative Experimente.\nAm besten mit:\nNano Banana 2, Text-/Bildeingabe"
+    },
+    "template_title": {
+      "3d_enhance": "3D-Verbesserung",
+      "asset_extraction": "Asset-Extraktion",
+      "character_completion": "Charakter-Vervollständigung",
+      "figure": "Foto zu Figur",
+      "head_extraction": "Kopf-Extraktion",
+      "print_clay": "Bereit für 3D-Druck",
+      "t_pose": "T-Pose",
+      "variants": "Varianten"
+    },
+    "title": "Vorlage"
+  },
+  "title": "Bild generieren",
+  "version": {
+    "title": "Generierungsmodell",
+    "upgrade": "Upgrade durchführen, um täglich 20 kostenlose Bildgenerierungen zu erhalten",
+    "upgrade_advanced": "Upgrade für 20 tägliche Gratis-Generierungen & bis zu 80 % Credit-Ersparnis",
+    "upgrade_basic": "Upgrade durchführen, um die fortschrittlichsten Modelle freizuschalten",
+    "upgrade_starter_pro": "Upgrade für bis zu 80 % Credit-Ersparnis"
+  }
+}

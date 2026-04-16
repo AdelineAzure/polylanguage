@@ -1,0 +1,167 @@
+{
+  "banner": {
+    "new": "",
+    "normal": ""
+  },
+  "confirm": {
+    "credit_limit": {
+      "description": "",
+      "title": ""
+    },
+    "export_limit": {
+      "description": ""
+    }
+  },
+  "dcc_bridge": {
+    "error": ""
+  },
+  "header": {
+    "login": "",
+    "message": {
+      "tips": ""
+    }
+  },
+  "label": {
+    "export_limit_text": "",
+    "export_multi_color_printable_file": "",
+    "history_save": ""
+  },
+  "random_tips": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "share": {
+    "invite_desc": "",
+    "invite_desc2": "",
+    "one_click_share_desc": ""
+  },
+  "signup_float": {
+    "rewards": {
+      "credits": "",
+      "discount": "",
+      "features": ""
+    },
+    "title": [
+      {
+        "text": ""
+      }
+    ]
+  },
+  "step_guide": {
+    "list": {
+      "basic": "",
+      "segmentation": "",
+      "shortcut": "Shortcuts",
+      "texture": "",
+      "workspace": ""
+    },
+    "model-operations": {
+      "pan-mouse-left": "",
+      "pan-mouse-right": "",
+      "pan-touch": "",
+      "rotate-mouse": "",
+      "zoom": "",
+      "zoom-mouse": "",
+      "zoom-touch": ""
+    },
+    "operations": {
+      "step1": {
+        "content": "",
+        "title": ""
+      },
+      "step2": {
+        "content": ""
+      },
+      "step3": {
+        "content": ""
+      },
+      "step4": {
+        "content": ""
+      }
+    },
+    "segmentation": {
+      "step1": {
+        "content": ""
+      },
+      "step2": {
+        "content": ""
+      },
+      "step3": {
+        "content": ""
+      },
+      "step4": {
+        "content": ""
+      },
+      "step5": {
+        "content": ""
+      },
+      "step6": {
+        "content": ""
+      },
+      "step7": {
+        "content": ""
+      }
+    },
+    "shortcut": {
+      "step1": {
+        "content": ""
+      }
+    },
+    "texture": {
+      "step1": {
+        "content": ""
+      },
+      "step2": {
+        "content": ""
+      },
+      "step3": {
+        "content": ""
+      },
+      "step4": {
+        "content": "",
+        "title": ""
+      }
+    },
+    "workspace": {
+      "step1": {
+        "content": ""
+      },
+      "step2": {
+        "content": ""
+      },
+      "step3": {
+        "content": ""
+      },
+      "step4": {
+        "content": ""
+      },
+      "step5": {
+        "content": ""
+      }
+    }
+  },
+  "upgrade": {
+    "free": {
+      "new": "",
+      "normal": ""
+    },
+    "history": {
+      "new_user_desc": "",
+      "normal_user_desc": ""
+    },
+    "usage": {
+      "new": "",
+      "normal": ""
+    }
+  }
+}

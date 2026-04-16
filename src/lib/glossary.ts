@@ -4,10 +4,14 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
   { label: '英文', code: 'en' },
   { label: '中文', code: 'zh' },
   { label: '西班牙语', code: 'es' },
+  { label: '法语', code: 'fr' },
+  { label: '德语', code: 'de' },
   { label: '日语', code: 'ja' },
   { label: '韩语', code: 'ko' },
   { label: '葡萄牙语', code: 'pt' },
   { label: '俄语', code: 'ru' },
+  { label: '土耳其语', code: 'tr' },
+  { label: '印度语（孟加拉）', code: 'bn' },
 ];
 
 export const DEFAULT_TERMS: TermItem[] = [
@@ -130,7 +134,7 @@ export function mergeLanguageOptions(...collections: LanguageOption[][]) {
 }
 
 export function resolveTermTarget(term: TermItem, locale: string) {
-  return term.targets[locale] || term.targets.en || '';
+  return term.targets[locale] ?? '';
 }
 
 export function mergeDefaultTerms(terms: TermItem[]) {

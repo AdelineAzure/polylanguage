@@ -1,0 +1,14 @@
+{
+  "description": "即刻自动为模型绑定骨骼并生成开箱即用的动画",
+  "guide": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行<highlight>绑定和动画</highlight>",
+  "support_for": "我们支持",
+  "tdk": {
+    "description": "让静态模型“动”起来的 3D 动画工具。一键自动绑定与动画，内置动作支持，可直接导出 —— Tripo Studio。",
+    "keywords": "tripo, ai 3d 模型生成器, 已绑定 3d 模型, 待绑定 3d 模型, 免费已绑定 3d 模型, 免费 3d 模型绑定",
+    "title": "3D 动画制作器——AI 一键绑定与动画 | Tripo Studio"
+  },
+  "version": {
+    "v1_0": "v1.0 - 适用于类人角色",
+    "v2_5": "v2.5 - 适用于动物"
+  }
+}

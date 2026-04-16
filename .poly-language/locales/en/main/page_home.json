@@ -1,0 +1,53 @@
+{
+  "description": "Your All-in-One AI 3D Workspace",
+  "hero": {
+    "hd_description": "Up to 2 Million Polygons for 3D Printing & Visual Art",
+    "sm_description": "~2s {'|'} Clean Topology for Games & Web Apps"
+  },
+  "image_list": {
+    "dragon_creature": "Dragon Creature",
+    "golden_miner": "Golden Miner",
+    "sacred_tower": "Sacred Tower",
+    "witch_figurine": "Witch Figurine",
+    "wooden_chair": "Wooden Chair"
+  },
+  "label": {
+    "prompt_image": "Upload your image or start with an example:",
+    "prompt_text": "Looking for ideas? Start with a prompt:",
+    "prompt_text_with_image": "Edit your image with:"
+  },
+  "placeholder": {
+    "generate": "Describe your 3D model…"
+  },
+  "prompt": {
+    "image_list": [
+      "T-pose, palms facing down, front view, full-body",
+      "Transform this flat 2D illustration into a detailed, three-dimensional style image",
+      "Complete the missing parts of the subject, full-body",
+      "Remove background",
+      "Generate the front view of the subject",
+      "Redraw the sketch to render, keep the subject centered, remove background",
+      "Stylized in collectible figurine style on a display base",
+      "bright lighting, high exposure, minimal shadows"
+    ],
+    "text_list": [
+      "An ornate carved wooden throne chair",
+      "Cute anime-style character with cat-like ears wearing robotic-themed outfit.",
+      "A house made of candy, cookies and chocolates.",
+      "Golden skeletal marine creature model with spiny fins.",
+      "Hand-painted ceramic snowman house sculpture with a small snowman and a pine tree.",
+      "A three-tiered wedding cake with intricate carvings of small human figures and delicate floral decorations",
+      "A colorful jellyfish with dazzling patterns and long flowing tentacles.",
+      "A flying hummingbird with iridescent blue, purple, and green plumage.",
+      "Gothic cathedral, front view, detailed structure, clear silhouette.",
+      "Fantasy sword, side view, clean silhouette.",
+      "Marble statue of a knight, full armor.",
+      "A dachshund standing on a stool."
+    ]
+  },
+  "tdk": {
+    "description": "The best image / text to 3D model generator with all features: 3D generating, segmenting, texturing, rigging, retopology, stylization. Free and AI-powered. The best 3D model maker — create dreamlike 3D models from text or images fast and free with AI. Perfect for artists, game developers, VR/AR creators, and filmmakers.",
+    "keywords": "Tripo AI, 3D modeling, AI 3D model generator, Ready-to-use 3D models, text-to-3D, image-to-3D, text-2-model, image-2-model, AI 3D generation, AI , 3D design, digital assets, AI 3D Model, AI 3D Generate, character creation, character design, 3D character modeling, avatar design, virtual characters, best 3d ai model generators",
+    "title": "Tripo Studio — Your next 3D workspace with AI"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行<highlight>贴图编辑</highlight>"
+    },
+    "pbr": {
+      "description": "从您的模型生成<highlight>逼真的材质</highlight>。",
+      "title": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行 <highlight>PBR 生成</highlight>"
+    },
+    "upscale": {
+      "description": "根据当前材质特征<highlight>高清放大纹理细节</highlight>。",
+      "title": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行 <highlight>AI 贴图放大</highlight>"
+    }
+  },
+  "guide": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行<highlight>贴图生成</highlight>",
+  "label": {
+    "style_mecha_pop": "机甲流行",
+    "style_title": "自定义你的贴图风格"
+  },
+  "placeholder": {
+    "magic_brush": "描述当前视图下的纹理",
+    "texture_gen": "描述您希望在模型上生成的纹理"
+  },
+  "tdk": {
+    "description": "最佳3D模型AI纹理生成器：告别手动绘制，生成精细PBR材质、全局纹理风格迁移，精准重绘特定区域 - Tripo Studio。",
+    "keywords": "tripo, ai 3d模型生成器, 3d打印纹理, 3d纹理, 3d纹理制作, 3d魔法笔刷",
+    "title": "3D 模型纹理制作 - 即时PBR 贴图与风格迁移，AI 驱动 | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

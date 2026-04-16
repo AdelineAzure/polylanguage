@@ -1,0 +1,53 @@
+{
+  "description": "Tu espacio de trabajo 3D con IA todo en uno",
+  "hero": {
+    "hd_description": "Hasta 2 millones de polígonos para impresión 3D y arte visual",
+    "sm_description": "~2 s {'|'} Topología limpia de nivel profesional para juegos y apps web"
+  },
+  "image_list": {
+    "dragon_creature": "Criatura dragón",
+    "golden_miner": "Minero dorado",
+    "sacred_tower": "Torre sagrada",
+    "witch_figurine": "Figura de bruja",
+    "wooden_chair": "Silla de madera"
+  },
+  "label": {
+    "prompt_image": "Sube tu imagen o empieza con un ejemplo:",
+    "prompt_text": "¿Buscas ideas? Empieza con un prompt:",
+    "prompt_text_with_image": "Edita tu imagen con:"
+  },
+  "placeholder": {
+    "generate": "Describe tu modelo 3D…"
+  },
+  "prompt": {
+    "image_list": [
+      "Pose en T, palmas hacia abajo, vista frontal, cuerpo completo",
+      "Transformar esta ilustración 2D en una imagen estilo 3D",
+      "Completar las partes faltantes del sujeto, generar cuerpo completo",
+      "Eliminar fondo",
+      "Generar vista frontal del sujeto",
+      "Redibujar el boceto para renderizar, mantener sujeto centrado, eliminar fondo",
+      "Estilizar como figura coleccionable con base de exhibición",
+      "Iluminar imagen, aumentar exposición, reducir sombras"
+    ],
+    "text_list": [
+      "Trono de madera tallado con ornamentos",
+      "Personaje estilo anime con orejas de gato, vestida con traje temático de corazones",
+      "Una casa hecha de caramelos, galletas y chocolates",
+      "Modelo esquelético dorado de criatura marina",
+      "Escultura de casa de muñeco de nieve de cerámica pintada a mano, con un pequeño muñeco de nieve y un pino",
+      "Pastel de bodas de tres niveles con figuras humanas y adornos florales delicados",
+      "Medusa colorida con patrones brillantes y tentáculos largos",
+      "Un colibrí volando con plumas iridiscentes azules, púrpuras y verdes",
+      "Catedral gótica, vista frontal, estructura detallada, silueta clara",
+      "Espada de fantasía, vista lateral, silueta definida",
+      "Estatua de mármol de un caballero con armadura completa",
+      "Un dachshund de pie sobre un taburete"
+    ]
+  },
+  "tdk": {
+    "description": "El mejor generador de modelos 3D a partir de imágenes o texto, con todas las funciones: generación 3D, segmentación, texturizado, rigging, retopología y estilización. Gratis y con IA. El mejor creador de modelos 3D: crea modelos 3D de ensueño a partir de texto o imágenes, rápido y gratis con IA. Perfecto para artistas, desarrolladores de juegos, creadores de VR/AR y cineastas",
+    "keywords": "Tripo AI, modelado 3D, generador de modelos 3D con IA, modelos 3D listos para usar, texto a 3D, imagen a 3D, texto a modelo, imagen a modelo, generación 3D con IA, diseño 3D con IA, activos digitales, modelos 3D con IA, generador 3D con IA, creación de personajes, diseño de personajes, modelado de personajes 3D, diseño de avatares, personajes virtuales, mejor generador 3D con IA",
+    "title": "Tripo Studio — Tu próximo espacio 3D con IA"
+  }
+}

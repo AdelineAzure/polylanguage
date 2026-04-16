@@ -1,0 +1,21 @@
+{
+  "confirm": {
+    "batch_delete": "删除 {count} 个资产？此操作无法恢复。",
+    "delete": "已删除的资产无法恢复。确认删除所选资产吗？"
+  },
+  "empty": {
+    "description": "您当前没有任何资产"
+  },
+  "image_empty": {
+    "action": "生成图片",
+    "description": "您当前还没有图片资产"
+  },
+  "label": {
+    "upload_description": "OBJ、FBX、STL、GLB\n大小 ≤150MB"
+  },
+  "tdk": {
+    "description": "在顶尖的 3D 模型生成器中查看您创作和收藏的所有 3D 模型：支持免费编辑并下载为 3D 资产，适用于游戏、电影、3D 打印等领域",
+    "keywords": "3D 资产管理, AI 生成 3D 模型, 3D 模型库, 无纹理模型, 有纹理模型, 绑定模型, 资产存储, 升级方案",
+    "title": "我的资产：查看、管理所有可编辑和下载的 3D 模型 | Tripo Studio"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "confirm": {
+    "batch_delete": "{count} Assets löschen? Diese Aktion kann nicht wiederhergestellt werden.",
+    "delete": "Gelöschte Assets können nicht wiederhergestellt werden. Löschen der ausgewählten Assets bestätigen?"
+  },
+  "empty": {
+    "description": "Sie haben derzeit keine Assets"
+  },
+  "image_empty": {
+    "action": "Bild generieren",
+    "description": "Sie haben im Moment keine Bild-Assets"
+  },
+  "label": {
+    "upload_description": "OBJ, FBX, STL, GLB\nDateigröße: ≤ 150 MB"
+  },
+  "tdk": {
+    "description": "Sehen Sie sich alle von Ihnen erstellten und gesammelten 3D-Modelle im besten 3D-Model-Generator an: Sie können frei bearbeiten und als 3D-Dateien für das Spiel herunterladen film, 3D-Druck, etc.",
+    "keywords": "3D-Asset-Management, AI-generierte 3D-Modelle, 3D-Modell-Bibliothek, untexturierte Modelle, texturierte Modelle, manipulierte Modelle, Lagerung von Assets und Upgrade-Plan",
+    "title": "Meine Assets: Ansicht, verwalten Sie alle 3D-Modelle zum Bearbeiten und Herunterladen | Tripo Studio"
+  }
+}

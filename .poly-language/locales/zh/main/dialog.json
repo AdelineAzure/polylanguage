@@ -1,0 +1,292 @@
+{
+  "collection": {
+    "empty_primary": "当前合集还没有人发布模型...",
+    "empty_secondary": "做第一个发布模型的人，立即提交"
+  },
+  "concurrent": {
+    "benefit": {
+      "concurrent": {
+        "desc": "更多 \n 并发任务"
+      },
+      "premium": {
+        "desc": "解锁 \n 高级权益"
+      },
+      "priority": {
+        "desc": "最高 \n 运行优先级"
+      }
+    },
+    "discount": "最高可享<highlight>5</highlight>折优惠",
+    "upgrade": "立即升级享优惠"
+  },
+  "contact": {
+    "ceo_title": "首席进化官 (CEO) ?",
+    "form": {
+      "placeholder": {
+        "description": "您可以粘贴模型链接或上传截图，来告诉我们如何帮助您..."
+      }
+    },
+    "invitation_message": "我们真诚希望你能\n加入Tripo大家庭。",
+    "invitation_question": "您是否愿意成为我们的"
+  },
+  "direction": {
+    "desc": "调整视角至一个具有足够模型特征信息的角度",
+    "original_uv_tip": "使用模型的原始UV贴图进行纹理映射。",
+    "tips": "请注意，所有自定义材质和多层次节点层级将在导入过程中被移除"
+  },
+  "edit_image": {
+    "confirm": {
+      "description": "是否应用当前图片?"
+    },
+    "flux_1_pro": {
+      "description": "快速, 约 10 秒"
+    },
+    "gpt_4o": {
+      "description": "创意, 约 40 秒",
+      "guide": "提示词一致性，创意性"
+    },
+    "gpt_image_1_5": {
+      "description": "极致重绘，文字高保真，约40秒"
+    },
+    "midjourney": {
+      "description": "强艺术感，依赖文字输入，约45秒",
+      "label": "Midjourney v7"
+    },
+    "nano_banana_2": {
+      "description": "创意发散，表现均衡，约20秒"
+    },
+    "nano_banana_pro": {
+      "description": "强理解能力，极具质感，约40秒",
+      "label": "Nano Banana Pro"
+    },
+    "nano_banana": {
+      "description": "极速出图，强一致性，约20秒",
+      "guide": "保持主体一致，强大图像编辑"
+    },
+    "placeholder": "描述您想如何编辑图片..."
+  },
+  "feature_trial": {
+    "smart_mesh": {
+      "ended": {
+        "benefit_download": "无限制\n 下载",
+        "benefit_multiview": "多视图\n生成",
+        "benefit_smart_mesh": "解锁\n智能网格",
+        "cta_label": "升级以解锁智能网格",
+        "description": "升级即可解锁无限次智能网格生成",
+        "discount": "最高可享<highlight>5</highlight>折优惠",
+        "secondary_label": "下次再说",
+        "title": "您的24小时试用已结束"
+      },
+      "intro": {
+        "cta_label": "试用智能网格",
+        "description": "2 秒生成干净、可用于游戏的网格",
+        "secondary_label": "稍后再说",
+        "title": "新功能 24 小时试用"
+      }
+    }
+  },
+  "invite": {
+    "enter_code": "输入你的邀请码并生成一个 3D 模型，即可获得 <highlight>积分奖励</highlight>",
+    "expires_in": "剩余时间：",
+    "float": {
+      "enter_code": "输入邀请码即可获得积分！",
+      "successfully": "邀请码已生效！生成模型即可获得更多积分"
+    },
+    "successfully": "邀请码已生效，生成模型即可获得更多积分",
+    "title": "恭喜！"
+  },
+  "login": {
+    "error": {
+      "agree": "请同意条款和条件。",
+      "code": "验证码无效。",
+      "confirm_password": "密码不匹配。",
+      "email": "请输入有效的电子邮箱。",
+      "password": "请输入有效的密码：8-16 个字符，至少包含一个大写字母、一个小写字母和一个数字。"
+    },
+    "text": {
+      "agree": "我已阅读并同意 Tripo 的",
+      "have_no_account": "还没有账号？",
+      "marketing": "我同意接收来自 Tripo 的通知和不定期的推广邮件。",
+      "policy_notice": "继续操作即表示您同意我们的"
+    },
+    "title": {
+      "subtitle": "输入您的电子邮件以登录或注册"
+    }
+  },
+  "nsfw": {
+    "basic_description": "检测到敏感 (NSFW) 内容。您只能在私密模式下生成此内容。立即订阅以在私密模式下生成模型！",
+    "subscribe_cancel": "不用了，我退出",
+    "subscribe_confirm": "是的，我已满 18 岁",
+    "subscribe_description": "请确认您已年满 18 岁，以查看或生成可能包含敏感或露骨内容的信息。"
+  },
+  "payment": {
+    "failed": "抱歉，支付失败，请重试",
+    "success": "您已完成支付。感谢您的支持！"
+  },
+  "personal": {
+    "empty": "用户名或头像不能为空",
+    "saving": "正在保存...",
+    "upload_image": "点击或拖拽图片进行上传",
+    "uploading": "上传中..."
+  },
+  "pricing": {
+    "credits_list": {
+      "add_on": "增值服务 (可选)",
+      "features": [
+        "生成",
+        "部件拆分",
+        "重拓扑",
+        "贴图生成",
+        "自动绑定"
+      ],
+      "optionals": [
+        "Ultra (+15), 分部件生成 (+30), 纹理生成 (+10), 高清纹理 (+10), 四边面 (+5), 智能低模 (+20)",
+        "部件补全 (+5 / 部件)",
+        "四边形网格 (+5), 智能低模 (+30)",
+        "风格参考 (+5), PBR (+5), 高清贴图 (+10)",
+        "-"
+      ],
+      "title": "Tripo AI 的积分如何消耗？"
+    },
+    "credits": {
+      "cant_claim": "您无法领取此奖励",
+      "explanation_delay_notice": "注意：受邀者数量的更新可能会有延迟。请耐心等待。",
+      "explanation_payment": "当受邀者首次成功支付（任何付费项目）时，您将获得 1000 永久积分，无上限。",
+      "explanation_registration": "当受邀者通过您的邀请链接成功注册并生成至少 1 个模型后，您和受邀者都将获得 300 永久免费积分。您最多可由此获得 15,000 永久积分。",
+      "generated_count": "已有 <highlight>{value}</highlight> 位受邀者生成模型",
+      "paid_count": "<highlight>{value}</highlight> 位受邀者已支付",
+      "works": "如何运作？"
+    },
+    "membership": {
+      "history": {
+        "footer": "第 {index} 页，共 {total} 页",
+        "status": {
+          "cancelled": "失败 (积分已退还)",
+          "expired": "失败 (积分已退还)",
+          "failed": "失败 (积分已退还)"
+        }
+      }
+    },
+    "plan": {
+      "annual_plan_copy_code": "复制折扣码：",
+      "annual_plan_text": "节日特惠 —— 年度方案包含定制 3D 手办（价值高达 $129.99），距离结束还有：",
+      "coupon": {
+        "apply_text": "如需使用默认优惠，请点击按钮将其应用到您的账户",
+        "remove_text": "如果您想使用默认优惠券以外的优惠券，请点击按钮从您的账户中移除当前优惠券。"
+      },
+      "credits": "<highlight>{value}</highlight> 积分",
+      "detail": {
+        "credits": "{unit}{count}≈<highlight>{credits}</highlight> 积分",
+        "credits_monthly": "每月 <highlight>{credit}</highlight> 积分（最多 {models} 个模型）",
+        "renews": "下月起按 {num}/月续费",
+        "upgrade": "如需更新订阅计划，请联系我们"
+      },
+      "discount": {
+        "annual": "年度计划节省 {percent}%",
+        "monthly": "首月节省 {amount}"
+      },
+      "help_center_text": "如果您对订阅有任何疑问,请访问我们的",
+      "new_user_copy_code": "复制折扣码：",
+      "new_user_text": "新用户促销：专业版首月 <highlight>5 折</highlight>，其他更高级订阅方案立减 <highlight>¥70</highlight>",
+      "popover_info": "未使用的积分不会累积到下个月，网页版积分不等于API积分",
+      "purchase_check": "(仅限订阅用户)",
+      "sub_title": "开始免费使用Tripo Studio。升级以解锁Ultra模型生成、智能低模、多视角生成、无限模型下载等更多高级功能",
+      "title": "Tripo Studio价格方案|找到最适合您的计划",
+      "upgrade": {
+        "period": "请注意，当前订阅周期将按比例计费：<highlight>{unit}{amount}</highlight> \n 新费率将于下一个计费周期开始生效：<highlight>{unit}{value}</highlight>",
+        "subscription": "新计划将在您当前计划到期后开始计费并生效",
+        "toast": "如果您想更新订阅计划，请联系我们"
+      }
+    }
+  },
+  "print": {
+    "confirm": {
+      "description": "所选模型ID已复制到剪贴板，您将被重定向到 Tripo 3D 礼品商店。购买时请向客服提供模型ID。",
+      "taobao_title": "扫描二维码并将模型链接提供给我们的客服人员"
+    },
+    "desc": "以下显示的是礼物预览。请注意实际物品可能略有差异。",
+    "fridge": {
+      "text": "可选尺寸：3cm, 5cm, 6cm"
+    },
+    "keycap": {
+      "text": "可选尺寸：标准尺寸"
+    },
+    "keychain": {
+      "text": "可选尺寸：5cm",
+      "title": "钥匙扣 (售罄)"
+    },
+    "marketing": {
+      "button": {
+        "upgrade": "升级以获取免费手办"
+      },
+      "label": "活动将于 {num} 结束",
+      "tips": "Tripo 年度计划手办赠送活动：\n专业版计划送 3cm 模型；\n高级版计划送 5cm 模型；\n尊享版计划送 8cm 模型。"
+    },
+    "model": {
+      "text": "可选尺寸：3cm-10cm"
+    },
+    "process": {
+      "note": "<highlight>请注意：</highlight> 在购买时，请填写您复制的模型链接。",
+      "order": "<highlight>订单确认：</highlight>在您下单后的1个工作日内，我们将确认是否可以处理您的订单。",
+      "production": "<highlight>生产制作：</highlight>我们的生产时间为7-14个工作日。",
+      "sales": {
+        "content": "如果您对订单有任何疑问，请通过以下方式联系我们：",
+        "title": "<highlight>售后：</highlight> 这是我们的"
+      },
+      "shipping": "<highlight>配送：</highlight> 您将通过标准物流方式收到产品。一旦发货，您将收到包含订单号和追踪编号的短信及邮件。物流更新也会定期发送给您。",
+      "title": "这是我们的流程"
+    },
+    "visibility": "我们需要访问您的资产。确认后，您的模型将自动转换为“仅分享”隐私模式。"
+  },
+  "refine": {
+    "describe": {
+      "content": "深度修复服务主要专注于几何精细化和纹理精细化\n精细化处理需要 1-3 个工作日，模型将自动添加到您的资产中（将增加 10 个永久存储）\n请注意：UV 和拓扑不包含在当前服务中。"
+    },
+    "history": {
+      "footer": "第 {index} 页，共 {total} 页"
+    },
+    "placeholder": "请在此描述您的需求。例如，更加接近原始图片并具有更多细节。",
+    "success": {
+      "desc": "它将在 1-3 个工作日内添加到您的资产中。"
+    },
+    "upgrade": {
+      "desc": "以享受每月免费的深度修复次数"
+    }
+  },
+  "reset_password": {
+    "setting_password": "设置/重置密码"
+  },
+  "survey": {
+    "description": "帮助我们更好地了解您，并<highlight>解锁 300 积分</highlight>",
+    "experience": {
+      "description": {
+        "advanced": "我是专业 / 高级用户",
+        "beginner": "我是 3D 新手"
+      },
+      "title": "你在 3D 建模方面的经验如何？"
+    },
+    "industry": {
+      "question": {
+        "animation": "动画 / 电影",
+        "vr": "VR/AR/XR"
+      },
+      "title": "你所在的行业是？"
+    },
+    "purpose": {
+      "question": {
+        "academic": "学术用途 - 学校或研究",
+        "personal": "个人 - 兴趣或爱好项目",
+        "professional": "专业用途 - 工作或商业"
+      },
+      "title": "是什么让您来带到 Tripo？"
+    },
+    "referral_source": {
+      "title": "您是从哪里了解到我们的？"
+    },
+    "usually_used_tools": {
+      "title": "你通常使用哪些工具？"
+    }
+  },
+  "visibility": {
+    "description": "您的模型是私有模型，我们无法获取。点击确认，将模型转化为仅分享"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "title": "图片比例"
+  },
+  "empty": {
+    "description": "使用最好的生图模型，创造适用于3D工作流的图像",
+    "guide": "创作你的第一张图片！",
+    "title": "创作你的第一张图片！"
+  },
+  "gallery": {
+    "audit_reject": "生成失败，输入图片不符合模型安全规范。",
+    "edit_image": "编辑图片",
+    "generate_3d": "一键转3D",
+    "generation_failed": "生成失败，您的积分将自动退还。",
+    "multi_views_to_3d": "多视图生成3D模型",
+    "regenerate": "重新生成"
+  },
+  "guide": {
+    "step1_button": "下一步",
+    "step1_desc": "上传图片、输入提示词，或选择 AI 模板以获得更好的3D效果",
+    "step1_title": "输入你的想法",
+    "step2_button": "明白了",
+    "step2_desc": "不同的生图模型会产生不同的风格和效果",
+    "step2_title": "选择生图模型"
+  },
+  "multi_view": {
+    "title": "生成多视图"
+  },
+  "number": {
+    "title": "图片数量"
+  },
+  "prompt": {
+    "placeholder": "输入文本/参考图生成图片，或使用我们为各类3D工作流准备的模版"
+  },
+  "resolution": {
+    "title": "分辨率"
+  },
+  "submit": {
+    "generate": "生成图片"
+  },
+  "template": {
+    "description": "模板",
+    "more": "更多模板",
+    "tag": {
+      "3d_printing": "3D打印",
+      "game": "游戏",
+      "style": "风格化"
+    },
+    "template_description": {
+      "3d_enhance": "用3D风格，增强画面立体感以获得更好3D效果\n最佳搭配：\nNano Banana, 使用参考图",
+      "asset_extraction": "拆分场景中的元素，用于快速搭建3D场景\n最佳搭配：\nNano Banana 2，使用参考图，16:9，智能网格",
+      "character_completion": "补全缺失部分，还原完整角色\n最佳搭配：\nNano Banana，使用参考图",
+      "figure": "将照片变成手办\n最佳搭配：\nNano Banana 2，使用参考图，高精度模型",
+      "head_extraction": "用于面部的精细化还原\n最佳搭配：\nNano Banana，比例1:1，使用参考图",
+      "print_clay": "优化为高对比度白模风格，提高3D打印准确度\n最佳搭配：\nNano Banana 2，图片输入，高精度模型",
+      "t_pose": "将角色转换为标准T姿势，便于骨骼绑定和动画制作\n最佳搭配：\nNano Banana，比例 1:1，智能网格",
+      "variants": "生成同风格的衍生物，用于创意发散\n最佳搭配：\nNano Banana 2，文本/图片参考"
+    },
+    "template_title": {
+      "3d_enhance": "3D风格化",
+      "asset_extraction": "场景拆分",
+      "character_completion": "角色补全",
+      "figure": "照片转手办",
+      "head_extraction": "头部精雕",
+      "print_clay": "3D打印白模",
+      "t_pose": "T 姿势",
+      "variants": "同风格衍生"
+    },
+    "title": "模板"
+  },
+  "title": "生成图片",
+  "version": {
+    "title": "生成模型",
+    "upgrade": "升级以获取每日20次免费生图",
+    "upgrade_advanced": "升级享每日20次免费生图及最高2折积分优惠",
+    "upgrade_basic": "升级以解锁最高级的模型",
+    "upgrade_starter_pro": "升级以解锁最高2折积分优惠"
+  }
+}

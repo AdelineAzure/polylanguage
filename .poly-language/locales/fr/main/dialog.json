@@ -1,0 +1,292 @@
+{
+  "collection": {
+    "empty_primary": "Personne n'a encore rien publié...",
+    "empty_secondary": "Montrez la voie et publiez maintenant"
+  },
+  "concurrent": {
+    "benefit": {
+      "concurrent": {
+        "desc": "Débloquez plus de\ntâches simultanées"
+      },
+      "premium": {
+        "desc": "Débloquez des fonctionnalités\nPremium"
+      },
+      "priority": {
+        "desc": "Priorité absolue en\nfile d'attente"
+      }
+    },
+    "discount": "Économisez jusqu'à <highlight>50</highlight>%",
+    "upgrade": "Mettez à niveau maintenant pour profiter des avantages"
+  },
+  "contact": {
+    "ceo_title": "CEO (Chief Evolution Officer) ?",
+    "form": {
+      "placeholder": {
+        "description": "Essayez de coller le lien de votre modèle ou de télécharger des captures d'écran et dites-nous comment nous pouvons vous aider..."
+      }
+    },
+    "invitation_message": "J'espère vraiment que vous\nrejoindrez la grande famille du\ncamp « Tripo ».",
+    "invitation_question": "Seriez-vous prêt à être notre"
+  },
+  "feature_trial": {
+    "smart_mesh": {
+      "ended": {
+        "benefit_download": "Téléchargement\nillimité",
+        "benefit_multiview": "Génération\nmulti-vues",
+        "benefit_smart_mesh": "Débloquez\nSmart Mesh",
+        "cta_label": "Mettre à niveau pour débloquer Smart Mesh",
+        "description": "Mettez à niveau pour débloquer la génération illimitée de Smart Mesh.",
+        "discount": "Jusqu'à <highlight>50</highlight>% de RÉDUCTION",
+        "secondary_label": "Pas maintenant",
+        "title": "Votre essai de 24 heures est terminé"
+      },
+      "intro": {
+        "cta_label": "Essayer Smart Mesh",
+        "description": "Créez des maillages propres et prêts pour le jeu en 2s",
+        "secondary_label": "Peut-être plus tard",
+        "title": "Essai de 24 heures de la nouvelle fonctionnalité"
+      }
+    }
+  },
+  "direction": {
+    "desc": "Ajustez la vue sur un angle offrant suffisamment d'informations sur les caractéristiques du modèle",
+    "original_uv_tip": "Utilisez la carte UV originale du modèle pour la texturation.",
+    "tips": "Veuillez noter que tous les matériaux personnalisés et les hiérarchies de nœuds multiniveaux seront supprimés lors de l'importation"
+  },
+  "edit_image": {
+    "confirm": {
+      "description": "Appliquer l'image actuelle ?"
+    },
+    "flux_1_pro": {
+      "description": "rapide, ~10s"
+    },
+    "gpt_4o": {
+      "description": "créatif, cohérence du prompt, ~40s",
+      "guide": "Cohérence du prompt, créativité"
+    },
+    "gpt_image_1_5": {
+      "description": "Édition Pro et texte net, ~40s"
+    },
+    "nano_banana": {
+      "description": "Rapide et cohérent, ~20s",
+      "guide": "Gardez le sujet cohérent avec une édition d'image puissante"
+    },
+    "nano_banana_2": {
+      "description": "Créatif et équilibré, ~20s"
+    },
+    "nano_banana_pro": {
+      "description": "Intelligent et haute qualité, ~40s",
+      "label": "Nano Banana Pro"
+    },
+    "midjourney": {
+      "description": "Artistique et axé sur le texte, ~45s",
+      "label": "Midjourney v7"
+    },
+    "placeholder": "Décrivez comment vous souhaitez modifier votre image..."
+  },
+  "invite": {
+    "enter_code": "Entrez votre code d'invitation et générez un modèle 3D pour obtenir une <highlight>récompense en crédits</highlight>",
+    "expires_in": "Expire dans :",
+    "float": {
+      "enter_code": "Entrez le code d'invitation pour obtenir des crédits !",
+      "successfully": "Code d'invitation appliqué ! Générez un modèle pour gagner des crédits supplémentaires."
+    },
+    "successfully": "Code d'invitation appliqué. Générez un modèle pour gagner des crédits supplémentaires.",
+    "title": "Félicitations !"
+  },
+  "login": {
+    "error": {
+      "agree": "Veuillez accepter les conditions générales.",
+      "code": "Code invalide.",
+      "confirm_password": "Les mots de passe ne correspondent pas.",
+      "email": "Veuillez entrer un e-mail valide.",
+      "password": "Veuillez entrer un mot de passe valide : 8 à 16 caractères, au moins une majuscule, une minuscule et un chiffre."
+    },
+    "text": {
+      "agree": "J'ai lu et j'accepte les conditions de Tripo",
+      "have_no_account": "Vous n'avez pas de compte ?",
+      "marketing": "Je consens à recevoir des notifications et des e-mails marketing occasionnels de Tripo.",
+      "policy_notice": "En continuant, vous acceptez notre"
+    },
+    "title": {
+      "subtitle": "Entrez votre e-mail pour vous connecter ou vous inscrire"
+    }
+  },
+  "nsfw": {
+    "basic_description": "Contenu NSFW détecté. Vous ne pouvez générer cela qu'en mode privé. Abonnez-vous pour générer des modèles en mode privé dès maintenant !",
+    "subscribe_cancel": "Non, je quitte",
+    "subscribe_confirm": "Oui, j'ai plus de 18 ans",
+    "subscribe_description": "Veuillez confirmer que vous avez plus de 18 ans pour visionner ou générer du contenu pouvant être sensible ou explicite."
+  },
+  "payment": {
+    "failed": "Désolé, le paiement a échoué, veuillez réessayer",
+    "success": "Vous avez terminé le paiement. Merci pour votre soutien !"
+  },
+  "personal": {
+    "empty": "Le nom d'utilisateur ou l'avatar ne peuvent pas être vides",
+    "saving": "Enregistrement...",
+    "upload_image": "Cliquez ou déposez une image pour la télécharger",
+    "uploading": "Téléchargement..."
+  },
+  "pricing": {
+    "credits": {
+      "cant_claim": "Vous ne pouvez pas réclamer cette récompense",
+      "explanation_delay_notice": "Note : Il peut y avoir un délai dans la mise à jour du nombre d'invités. Veuillez patienter.",
+      "explanation_payment": "Lorsqu'un invité effectue son premier paiement (tout article payant), vous recevez 1000 crédits permanents, sans limite supérieure.",
+      "explanation_registration": "Lorsqu'un invité s'inscrit via votre lien d'invitation et génère au moins 1 modèle, vous et l'invité recevez gratuitement 300 crédits permanents. Vous pouvez gagner jusqu'à 15 000 crédits permanents au total par ce biais.",
+      "generated_count": "<highlight>{value}</highlight> invités ont généré des modèles",
+      "paid_count": "<highlight>{value}</highlight> invités ont payé",
+      "works": "Comment ça marche ?"
+    },
+    "credits_list": {
+      "add_on": "Add-ons (Optionnel)",
+      "features": [
+        "Générer",
+        "Segmentation",
+        "Retopologie",
+        "Génér. de texture",
+        "Auto Rig"
+      ],
+      "optionals": [
+        "Ultra (+15), Générer par pièces (+30), Génér. de texture (+10), Texture HD (+10), Quad (+5), Smart Lowpoly (+20)",
+        "Complétion de pièces (+5 / pièce)",
+        "Quad (+5), Smart Lowpoly (+30)",
+        "Référence de style (+5), PBR (+5), Texture HD (+10)",
+        "-"
+      ],
+      "title": "Comment fonctionnent les crédits dans Tripo AI ?"
+    },
+    "membership": {
+      "history": {
+        "footer": "Pages {index} sur {total}",
+        "status": {
+          "cancelled": "Échec (Crédits restitués)",
+          "expired": "Échec (Crédits restitués)",
+          "failed": "Échec (Crédits restitués)"
+        }
+      }
+    },
+    "plan": {
+      "annual_plan_copy_code": "Copier le code : ",
+      "annual_plan_text": "Spécial Vacances — Le forfait annuel inclut une figurine 3D personnalisée (valeur jusqu'à 129,99 $)，Se termine dans : ",
+      "coupon": {
+        "apply_text": "Pour utiliser le coupon par défaut, veuillez cliquer sur le bouton pour l'appliquer à votre compte",
+        "remove_text": "Si vous souhaitez utiliser un autre coupon que le bonus par défaut, veuillez cliquer sur le bouton pour supprimer le coupon actuel de votre compte."
+      },
+      "credits": "<highlight>{value}</highlight> Crédits",
+      "detail": {
+        "credits": "{unit}{count}≈<highlight>{credits}</highlight> crédits",
+        "credits_monthly": "<highlight>{credit}</highlight> crédits mensuels (jusqu'à {models} modèles)",
+        "renews": "Renouvellement à {num}/mois le mois prochain",
+        "upgrade": "Veuillez nous contacter si vous souhaitez modifier votre forfait d'abonnement"
+      },
+      "discount": {
+        "annual": "Économisez {percent}% avec le forfait annuel",
+        "monthly": "Économisez {amount} sur le premier mois"
+      },
+      "help_center_text": "Si vous avez des questions sur l'abonnement, veuillez consulter notre",
+      "new_user_copy_code": "Copier le code : ",
+      "new_user_text": "Promotion nouveaux utilisateurs : <highlight>-50%</highlight> sur le premier mois Pro, <highlight>-10 $</highlight> pour les autres abonnements premium",
+      "popover_info": "Les crédits mensuels non utilisés ne sont pas reportés d'un mois à l'autre. Les crédits de la Web APP ne sont pas des crédits API",
+      "purchase_check": "(Réservé aux abonnés)",
+      "sub_title": "Commencez gratuitement. Mettez à niveau pour débloquer Ultra Mesh, Smart Low Poly, la vue multiple, les téléchargements de modèles illimités et d'autres fonctionnalités exclusives.",
+      "title": "Tarifs Tripo Studio | Trouvez le forfait qui vous convient",
+      "upgrade": {
+        "period": "Veuillez noter qu'un débit au prorata s'applique pour la période d'abonnement en cours : <highlight>{unit}{amount}</highlight> \n Le nouveau tarif complet commencera au prochain cycle de facturation : <highlight>{unit}{value}</highlight>",
+        "subscription": "Le nouveau forfait sera facturé et prendra effet à l'expiration de votre forfait actuel",
+        "toast": "Veuillez nous contacter si vous souhaitez modifier votre forfait d'abonnement"
+      }
+    }
+  },
+  "print": {
+    "confirm": {
+      "description": "L'ID du modèle sélectionné a été copié dans le presse-papiers. Vous allez être redirigé vers la boutique cadeau Tripo 3D. Veuillez fournir l'ID du modèle au service client lors de l'achat.",
+      "taobao_title": "Scannez ce code et fournissez le lien du modèle à notre agent d'assistance"
+    },
+    "desc": "Les aperçus des cadeaux sont présentés ci-dessous. Veuillez noter que les articles réels peuvent différer légèrement.",
+    "fridge": {
+      "text": "Tailles disponibles : 3 cm, 5 cm, 6 cm"
+    },
+    "keycap": {
+      "text": "Tailles disponibles : standard"
+    },
+    "keychain": {
+      "text": "Tailles disponibles : 5 cm",
+      "title": "Porte-clés (Épuisé)"
+    },
+    "marketing": {
+      "button": {
+        "upgrade": "Mettre à niveau pour obtenir des figurines gratuites"
+      },
+      "label": "L'événement se termine le {num}",
+      "tips": "Offre figurine forfait annuel Tripo : \nModèle 3 cm pour les forfaits professionnels ; \n5 cm pour les forfaits avancés ; \n8 cm pour les forfaits premium."
+    },
+    "model": {
+      "text": "Tailles disponibles : 3 cm - 10 cm"
+    },
+    "process": {
+      "note": "<highlight>Note :</highlight> Lors de l'achat, veuillez renseigner le lien du modèle que vous avez copié.",
+      "order": "<highlight>Confirmation de commande :</highlight> Sous 1 jour ouvré après votre commande, nous confirmerons si nous pouvons y donner suite.",
+      "production": "<highlight>Production :</highlight> Notre délai de production est de 7 à 14 jours ouvrés.",
+      "sales": {
+        "content": "Si vous avez des questions ou des problèmes avec votre commande, veuillez nous contacter à",
+        "title": "<highlight>Après-vente :</highlight> Voici notre"
+      },
+      "shipping": "<highlight>Livraison :</highlight> Vous recevrez le produit selon le mode d'expédition standard. Une fois votre commande expédiée, vous recevrez un SMS et un e-mail avec votre numéro de commande et de suivi. Des mises à jour sur la livraison vous seront également envoyées régulièrement.",
+      "title": "Voici notre processus"
+    },
+    "visibility": "Nous devons accéder à vos actifs. Une fois confirmé, votre modèle sera automatiquement converti en mode de confidentialité « partage uniquement »."
+  },
+  "refine": {
+    "describe": {
+      "content": "Le service Pro Refine se concentre principalement sur l'affinement de la géométrie et de la texture.\nL'affinement prend 1 à 7 jours ouvrés et le modèle sera automatiquement ajouté à vos actifs (un stockage permanent supplémentaire sera ajouté).\nNote : Les UV et la topologie ne sont pas inclus dans le service actuel."
+    },
+    "history": {
+      "footer": "Pages {index} sur {total}"
+    },
+    "placeholder": "Veuillez décrire vos besoins ici. Par exemple : plus proche de l'image originale avec plus de détails.",
+    "success": {
+      "desc": "Il sera ajouté à vos actifs sous 1 à 3 jours ouvrés."
+    },
+    "upgrade": {
+      "desc": "pour profiter d'affinements Pro gratuits chaque mois"
+    }
+  },
+  "reset_password": {
+    "setting_password": "Définir/Réinitialiser le mot de passe"
+  },
+  "survey": {
+    "description": "Aidez-nous à mieux vous connaître — et <highlight>gagnez 300 crédits de plus</highlight>",
+    "experience": {
+      "description": {
+        "advanced": "Je suis un pro/expert",
+        "beginner": "Je débute en 3D"
+      },
+      "title": "Quel est votre niveau d'expérience avec les outils de modélisation 3D ?"
+    },
+    "industry": {
+      "question": {
+        "animation": "Animation/Cinéma",
+        "vr": "RV/RA/XR"
+      },
+      "title": "De quel secteur faites-vous partie ?"
+    },
+    "purpose": {
+      "question": {
+        "academic": "Académique - usage scolaire ou recherche",
+        "personal": "Personnel - loisirs ou projets passionnés",
+        "professional": "Professionnel - usage professionnel ou commercial"
+      },
+      "title": "Qu'est-ce qui vous amène sur Tripo ?"
+    },
+    "referral_source": {
+      "title": "Comment avez-vous entendu parler de nous ?"
+    },
+    "usually_used_tools": {
+      "title": "Quels outils utilisez-vous habituellement ?"
+    }
+  },
+  "visibility": {
+    "description": "Votre modèle est privé et ne peut pas être consulté. Cliquez sur Confirmer pour le convertir en mode de confidentialité « partage uniquement »."
+  }
+}

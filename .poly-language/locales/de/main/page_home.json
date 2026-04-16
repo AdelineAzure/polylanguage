@@ -1,0 +1,53 @@
+{
+  "description": "Ihr All-in-One 3D-Arbeitsbereich",
+  "hero": {
+    "hd_description": "Bis zu 2 Millionen Polygone für 3D-Druck & Visuelle Kunst",
+    "sm_description": "~2s {'|'} Saubere Topologie für Spiele & Web-Apps"
+  },
+  "image_list": {
+    "dragon_creature": "Drachenkreatur",
+    "golden_miner": "Goldener Bergmann",
+    "sacred_tower": "Heiliger Turm",
+    "witch_figurine": "Hexenfigur",
+    "wooden_chair": "Holzstuhl"
+  },
+  "label": {
+    "prompt_image": "Laden Sie Ihr Bild hoch oder beginnen Sie mit einem Beispiel:",
+    "prompt_text": "Auf der Suche nach Ideen? Beginnen Sie mit einem Prompt:",
+    "prompt_text_with_image": "Bearbeite dein Bild mit:"
+  },
+  "placeholder": {
+    "generate": "Beschreiben Sie Ihr 3D-Modell…"
+  },
+  "prompt": {
+    "image_list": [
+      "T-Pose, Handflächen nach unten, Vorderseite, Ganzkörper-Ansicht",
+      "Verwandeln Sie diese 2D Illustration in ein detailliertes, dreidimensionales Bild",
+      "Schließe die fehlenden Teile des Themas ab",
+      "Hintergrund entfernen",
+      "Generieren Sie die Frontansicht des Themas",
+      "Zeichnung neu erstellen, um den Betreff zentrieren zu lassen, Hintergrund entfernen",
+      "Stilisiert in Sammlerstil auf Displaybasis",
+      "helle Beleuchtung, hohe Belichtung, minimale Schatten"
+    ],
+    "text_list": [
+      "Ein kunstvoll geschnitzter hölzerner Thronstuhl",
+      "Cute anime-style Charakter mit katzenartigen Ohren, die ein Roboter-Themen-Outfit tragen.",
+      "Ein Haus aus Süßigkeiten, Kekse und Schokolade.",
+      "Goldenes Skelett-Meereskreaturmodell mit Spinnflossen.",
+      "Handbemalte Keramik Schneemann Skulptur mit einem kleinen Schneemann und einem Pinienbaum.",
+      "Ein dreistufiger Hochzeitstorte mit komplizierten Schnitzereien kleiner menschlicher Figuren und delikaten Blumendekorationen",
+      "Eine bunte Qualle mit glänzenden Mustern und langanhaltenden Tentakeln.",
+      "Ein fliegender Kolibri mit iridescent blau, violett und grünem Plumage.",
+      "Gotische Kathedrale, Frontansicht, detaillierte Struktur, klare Silhouette.",
+      "Fantasy-Schwert, Seitenansicht, klare Silhouette.",
+      "Marmorstatue eines Ritters, volle Rüstung.",
+      "Ein Dachschund, der auf einem Stuhl steht."
+    ]
+  },
+  "tdk": {
+    "description": "Der beste Bild/Text zu 3D-Modellgenerator mit allen Eigenschaften: 3D-Generierung, Segmentierung, Texturing, Rigging, Retopologie, Stylisierung. Der beste 3D-Modellbauer — erstellen Sie traumhafte 3D-Modelle aus Text oder Bildern schnell und kostenlos mit der AI. Perfekt für Künstler, Spieleentwickler, VR/AR Schöpfer und Filmemacher.",
+    "keywords": "Tripo AI, 3D-Modellierung, AI 3D-Modellgenerator, Ready-to-use 3D-Modelle, Text-zu-3D, image-to-3D, text-2-model, image-2-model, AI 3D generation, AI , 3D design, digitale Assets, AI 3D Model, AI 3D Generate, Zeichenerstellung, Zeichengestaltung, 3D-Zeichenmodellierung, Avatar Design, virtuelle Zeichen, beste 3d ai Modellgeneratoren",
+    "title": "Tripo Studio — Ihr nächster 3D-Arbeitsbereich mit KI"
+  }
+}

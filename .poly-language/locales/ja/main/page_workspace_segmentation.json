@@ -1,0 +1,18 @@
+{
+  "empty": {
+    "completion": {
+      "description": "分割済みモデルを自動で<highlight>補完</highlight>します。",
+      "title": "<highlight>選択</highlight>（右側のアセットから）または<highlight>アップロード</highlight>して<highlight>パーツ補完</highlight>を開始します。"
+    },
+    "segment": {
+      "description": "モデルを自動で<highlight>分割</highlight>し、各パーツを編集可能にします。",
+      "title": "<highlight>選択</highlight>（右側のアセットから）または<highlight>アップロード</highlight>して<highlight>パーツ分割</highlight>を開始します。"
+    }
+  },
+  "guide": "モデルを編集可能なパーツに分割します。",
+  "tdk": {
+    "description": "あらゆる3Dモデルのパーツを自動的に検出して分割：3D作成、編集、テクスチャリング、リギングのためのセグメント化。かつてないほど高速でクリーン。- Tripo Studio",
+    "keywords": "tripo, ai 3d モデル ジェネレーター, 3d モデリング, 最良のセグメンテーションモデル, 3d モデル セグメンテーション",
+    "title": "3Dセグメンテーションツール - 高速、正確、スケーラブルな3Dセグメント、AI駆動 | Tripo Studio"
+  }
+}

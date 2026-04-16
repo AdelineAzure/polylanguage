@@ -1,0 +1,167 @@
+{
+  "banner": {
+    "new": "Upgrade durchführen, um Ultra Mesh & Multi-Views, unbegrenzte Modell-Downloads & mehr freizuschalten. Sparen Sie bis zu <highlight>50</highlight>%",
+    "normal": "Upgrade durchführen, um Ultra Mesh Qualität, Multi-Views, unbegrenzte Modell-Downloads & mehr freizuschalten"
+  },
+  "confirm": {
+    "credit_limit": {
+      "description": "Aktualisieren Sie Ihren Plan, um mehr monatliche Credits zu erhalten und ohne Unterbrechung weiter zu kreieren.",
+      "title": "Ihre Credits sind aufgebraucht"
+    },
+    "export_limit": {
+      "description": "Sie haben das monatliche Download-Limit erreicht. Aktualisieren Sie Ihren Plan, um unbegrenzte Downloads zu genießen."
+    }
+  },
+  "dcc_bridge": {
+    "error": "Bitte stellen Sie sicher, dass das lokale {platform} Add-on aktiv ist."
+  },
+  "header": {
+    "login": "Registrieren/Einloggen",
+    "message": {
+      "tips": "Benachrichtigungen werden nur für 30 Tage gespeichert"
+    }
+  },
+  "label": {
+    "export_limit_text": "{count} verbleibend",
+    "export_multi_color_printable_file": "Mehrfarbige druckbare Datei exportieren",
+    "history_save": "Als neues Modell speichern"
+  },
+  "random_tips": [
+    "Verwenden Sie den Magic Brush unter dem Textur-Modul, um Texturen sofort zu reparieren",
+    "Generieren Sie Ihren Biped in T-Pose für bessere Rigging- und Animationsergebnisse",
+    "Laden Sie mehr Freunde zu Tripo Studio ein und erhalten Sie eine 1-monatige Pro-Mitgliedschaft!",
+    "Möchten Sie Details nur im Gesicht beibehalten? Tripo Studio unterstützt Retopologie nur für ausgewählte Teile!",
+    "Bilder mit einfachem Hintergrund führen im Allgemeinen zu besseren Ergebnissen",
+    "Nutzen Sie die Segmentierung, um Ihr Modell in bearbeitbare Teile zu zerlegen. Sie können die Achsengriffe ziehen, um jedes Segment unabhängig zu bewegen.",
+    "Credits aufgebraucht? Reichen Sie Ihr Modell für die Galerie-Ausstellung ein und verdienen Sie zusätzliche Credits!",
+    "Gibt es Beschwerden? Chatten Sie mit dem Tripo-Team und erhalten Sie kostenlose Credits!",
+    "Print&Deliver lässt Ihr Modell lebendig werden.",
+    "Teile nach der Segmentierung zusammenführen: Halten Sie Strg gedrückt und klicken Sie auf die Teile, die Sie kombinieren möchten.",
+    "Retopologisieren Sie in saubere Quad- oder Dreiecks-Meshes mit optimierter Topologie, damit Ihr Modell flüssiger läuft.",
+    "Der Texture Upscaler kann die Texturauflösung sowohl für Tripo-Modelle als auch für Ihre eigenen Modelle erhöhen"
+  ],
+  "share": {
+    "invite_desc": "Ein Eingeladener registriert sich über Ihren Link und erstellt das erste Modell, dann verdienen Sie und der Eingeladene 300 Credits",
+    "invite_desc2": "Ein Eingeladener registriert sich über Ihren Link und schließt eine Zahlung ab, dann verdienen Sie 1000 Credits",
+    "one_click_share_desc": "\"One-Click Share\", um einmal täglich 10 Credits zu erhalten (läuft diesen Monat ab)"
+  },
+  "signup_float": {
+    "rewards": {
+      "credits": "Text & Bild zu 3D-Modell in Sekunden",
+      "discount": "One-Click Texturierung & intelligente Detailbearbeitung",
+      "features": "Monatlich kostenlose Credits"
+    },
+    "title": [
+      {
+        "text": "3D-Erstellung einfach gemacht"
+      }
+    ]
+  },
+  "step_guide": {
+    "list": {
+      "basic": "Grundlegende Bedienung",
+      "segmentation": "Wie segmentiere ich?",
+      "shortcut": "Tastenkombinationen",
+      "texture": "Wie verbessere ich Texturen?",
+      "workspace": "Wie Tripo Studio funktioniert"
+    },
+    "model-operations": {
+      "pan-mouse-left": "Umschalt + Klick\n& ziehen",
+      "pan-mouse-right": "Rechtsklick\n& ziehen",
+      "pan-touch": "Zwei-Finger-\nDruck & ziehen",
+      "rotate-mouse": "Linksklick\n& ziehen",
+      "zoom": "Vergrößern/Verkleinern",
+      "zoom-mouse": "Mausrad\nzum Zoomen",
+      "zoom-touch": "Zwei Finger\nnach vorne drücken"
+    },
+    "operations": {
+      "step1": {
+        "content": "",
+        "title": ""
+      },
+      "step2": {
+        "content": "<highlight>Einzelauswahl:</highlight> Klicken Sie auf das Modell/Teil im Viewer oder im rechten Seitenpanel. \n<highlight>Mehrfachauswahl:</highlight> Halten Sie <highlight>Strg</highlight> gedrückt, während Sie auf mehrere Teile klicken. \n<highlight>Standard:</highlight> Wenn nichts ausgewählt ist, gelten die Operationen für das <highlight>gesamte Modell</highlight>."
+      },
+      "step3": {
+        "content": "Wählen Sie ein Modell oder ein Teil aus und ziehen Sie dann die <highlight>Steuergriffe</highlight>."
+      },
+      "step4": {
+        "content": "Verwenden Sie das <highlight>Eigenschaften-Panel</highlight>, um präzise Werte einzugeben."
+      }
+    },
+    "segmentation": {
+      "step1": {
+        "content": "Modell automatisch segmentieren.\nKein Mitglied? Testen Sie es mit unserem Beispielmodell."
+      },
+      "step2": {
+        "content": "<highlight>Strg + Klick</highlight>, um mehrere Teile auszuwählen, und dann auf <highlight>Zusammenführen</highlight> klicken."
+      },
+      "step3": {
+        "content": "Klicken Sie auf <highlight>Pinsel</highlight>, wählen Sie <highlight>Teil hinzufügen</highlight> und malen Sie über die Bereiche, die Sie hinzufügen möchten."
+      },
+      "step4": {
+        "content": "1. Farbe vom Zielteil aufnehmen.\n2. Dann mit dem Pinsel über die Bereiche malen, die Sie ändern möchten.\nTipps:\nFür Rückgängig/Wiederholen verwenden Sie <highlight>Strg+Z / Strg+Umschalt+Z</highlight>.\n<highlight>Command/Alt</highlight> + Klick auf das Augensymbol, um das Teil für einfacheres Malen zu isolieren."
+      },
+      "step5": {
+        "content": "Tipp: Vorherige Versionen finden Sie im Verlauf."
+      },
+      "step6": {
+        "content": "Wechseln Sie zum <highlight>Eigenschaften-Panel</highlight>. <highlight>Doppelklicken</highlight> Sie auf ein Teil, um es umzubenennen.\nKlicken Sie auf <highlight>\"...\"</highlight> zum Löschen."
+      },
+      "step7": {
+        "content": "Klicken Sie auf die Schaltfläche, um Teile zu geschlossenen Meshes zu vervollständigen.\nWenn das Ergebnis nicht korrekt ist, können Sie es einfach beheben: \n1. <highlight>Neues Teil hinzufügen</highlight> und über den fehlerhaften Bereich malen. \n2. Änderungen <highlight>Speichern</highlight>. \n3. Das hinzugefügte Teil <highlight>Löschen</highlight>."
+      }
+    },
+    "shortcut": {
+      "step1": {
+        "content": "<highlight>Rückgängig:</highlight> Strg + Z \n<highlight>Wiederholen:</highlight> Strg + Umschalt + Z \n<highlight>Mehrfachauswahl:</highlight> Strg + Klick \n<highlight>Teil isolieren:</highlight> Alt/Command + Klick auf das Augensymbol."
+      }
+    },
+    "texture": {
+      "step1": {
+        "content": "<highlight>Tipp</highlight>: Wenn Sie mit den aktuellen Texturen zufrieden sind, müssen Sie diese nicht neu generieren.\nNachdem Sie den <highlight>Magic Brush</highlight> zum Ändern von Texturen verwendet haben, müssen Sie <highlight>PBR generieren</highlight>, um das vollständige Ergebnis zu erhalten."
+      },
+      "step2": {
+        "content": "1. Ansicht anpassen, Fokus auf fehlerhafte Bereiche.\n2. Auf <highlight>Vorschau generieren</highlight> klicken, den <highlight>Pinsel</highlight> verwenden, um über das Modell zu malen.\n3. Ansicht drehen, Nähte fixieren: <highlight>Neu generieren</highlight> oder in den <highlight>Malmodus</highlight> wechseln und Farbe zur Reparatur aufnehmen.\nTipp: Für Rückgängig und Wiederholen verwenden Sie <highlight>Strg+Z / Strg+Umschalt+Z</highlight>."
+      },
+      "step3": {
+        "content": "Das Anpassen von Pinsel-Härte und -Stärke sorgt für ein natürlicheres, nahtloses Ergebnis.\nNutzen Sie <highlight>Command/Alt</highlight> + Klick auf das Augensymbol, um das Teil für einfacheres Malen zu isolieren."
+      },
+      "step4": {
+        "content": "",
+        "title": "Texturen speichern, wenn Sie fertig sind."
+      }
+    },
+    "workspace": {
+      "step1": {
+        "content": "3D-Workflow: Modell erstellen → Nach Belieben bearbeiten."
+      },
+      "step2": {
+        "content": "Steuerung & Einstellungen: Hier geben Sie Eingaben ein und passen Einstellungen für die Generierung und Bearbeitung Ihres Modells an."
+      },
+      "step3": {
+        "content": "3D-Viewer: Betrachten Sie Ihr Modell aus jedem Winkel und in verschiedenen Anzeigemodi."
+      },
+      "step4": {
+        "content": "Assets & Verlauf: Hier finden Sie alle Ihre generierten oder bearbeiteten Modelle."
+      },
+      "step5": {
+        "content": "Exportieren, Teilen & Modell-Aktionen."
+      }
+    }
+  },
+  "upgrade": {
+    "free": {
+      "new": "Upgrade durchführen, um unbegrenzte Modell-Downloads, Ultra Mesh Qualität und andere Premium-Funktionen freizuschalten! Sparen Sie bis zu <highlight>50</highlight>%",
+      "normal": "Upgrade durchführen, um unbegrenzte Modell-Downloads, Ultra Mesh Qualität und andere Premium-Funktionen freizuschalten!"
+    },
+    "history": {
+      "new_user_desc": "Jeder Datensatz wird für 1 Tag aufbewahrt. Upgrade durchführen, um ihn länger zu behalten. Sparen Sie bis zu <highlight>50</highlight>%.",
+      "normal_user_desc": "Jeder Datensatz wird für {days} Tag(e) aufbewahrt. Upgrade durchführen, um ihn länger zu behalten."
+    },
+    "usage": {
+      "new": "Modell-Speicherlimit erreicht! Upgrade durchführen, um mehr freizuschalten. Sparen Sie bis zu <highlight>50</highlight>%.",
+      "normal": "Modell-Speicherlimit erreicht! Upgrade durchführen, um mehr freizuschalten."
+    }
+  }
+}

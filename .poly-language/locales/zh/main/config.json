@@ -1,0 +1,1161 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate",
+      "jump": "false",
+      "key": "generate_image",
+      "src": "/images/home/gen-image-zh.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "jump": "true",
+      "src": "/images/home/blade-runner.webp"
+    },
+    {
+      "href": "https://www.instagram.com/reel/DWokftTjcy_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "jump": "true",
+      "key": "challange",
+      "src": "/images/home/challenge.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": "false",
+      "key": "low_poly",
+      "src": "/images/home/en.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": "false",
+      "src": "/images/home/version3-1.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/blog/introducing-hd-model-v3-1",
+      "jump": "true",
+      "src": "/images/home/tutorial.webp"
+    },
+    {
+      "href": "http://tripo3d.myshopify.com/",
+      "jump": "true",
+      "src": "/images/home/shop.webp"
+    },
+    {
+      "href": "https://gamehub.tripo3d.ai/home",
+      "jump": "true",
+      "src": "/images/home/game-hub.webp"
+    },
+    {
+      "href": "https://store.steampowered.com/app/4132610/DeGen_Rivals/",
+      "jump": "true",
+      "src": "/images/home/demo-game.webp"
+    }
+  ],
+  "pricing": {
+    "discount": {
+      "annual": "限时特惠： {percent}%减免",
+      "annual2": "全员福利：立省 {percent} %",
+      "monthly": "首月立减 {unit}{amount}"
+    },
+    "faq": [
+      {
+        "answer": "积分是 Tripo 的内部货币。每次进行模型生成或编辑时，系统会根据模型复杂度和所选功能消耗相应积分（具体规则可参考下方积分价格表）。所有订阅方案均包含每月固定积分额度，如有额外需求，您也可以根据需求随时购买额外积分。",
+        "question": "Tripo AI 的积分是如何运作的？"
+      },
+      {
+        "answer": "是的。我们提供免费版方案，新用户将获得免费积分来让用户0成本体验 AI 3D 生成，您可以在体验后升级到付费方案来使用更多能力。",
+        "question": "我可以免费使用 Tripo AI 吗？"
+      },
+      {
+        "answer": "您可以随时在账户设置中升级您的 Tripo AI 订阅，新计划将立即生效。",
+        "question": "如何升级我的订阅计划？"
+      },
+      {
+        "answer": "登录后，点击右上角的积分余额。切换至“会员”标签页找到“我的方案”。点击“...”菜单即可管理或取消您的订阅。如需更多帮助，请联系 support@tripo3d.ai。",
+        "question": "如何取消我的订阅？"
+      },
+      {
+        "answer": "退款规则:\n\n1.可申请退款的情况（需同时满足以下条件）：\n·误操作购买；\n·自购买之日起 24 小时内提交申请;\n·未发生任何积分（credits）消耗或服务使用。 \n\n2.其他可退款情况：\n如我们的产品或服务未符合官网已发布的相关条款与政策（Terms & Policy），您也可以申请退款。 \n\n3.退款申请方式：\n如需申请退款，请通过客服邮箱联系我们：📧 support@tripo3d.ai，并提供以下信息，我们将在审核后尽快回复您：\n·账号邮箱；\n·订单号 / 发票编号（可在支付确认邮件中查看）； \n·简要说明您的退款原因（如误操作购买，或服务未符合相关条款）。\n\n4.重要说明：\n退款申请将根据适用法律法规及第三方支付平台规则进行审核，部分情况下可能无法支持退款。退款一经处理完成，将无法撤销或恢复。",
+        "question": "我可以申请退款吗?"
+      },
+      {
+        "answer": "Tripo AI 接受主流信用卡和借记卡（Visa, Mastercard, American Express）等。结账时会显示可用选项。",
+        "question": "Tripo AI 支持哪些付款方式？"
+      },
+      {
+        "answer": "Tripo AI 通过受信任且符合 PCI 标准的支付提供商处理所有付款，我们绝不会在服务器上存储您的完整信用卡详细信息。",
+        "question": "Tripo AI 如何确保支付信息的安全？"
+      },
+      {
+        "answer": "您可以在账单页面查看和下载发票及收据，如需定制收据，请联系 support@tripo3d.ai。",
+        "question": "如何获取收据？"
+      },
+      {
+        "answer": "如果您是初次探索 AI 3D 建模，可以从免费计划开始。如果您需要商业用途、私有资产和更高质量的输出，请根据您的使用量和生产需求升级到专业版 (Professional)、高级版 (Advanced) 或尊享版 (Premium)。\n1. 专业版 (Professional) — 最适合个人 3D 创作者\n适合个人创作者，用于个人项目和实验的 AI 3D 生成入门。\n2. 高级版 (Advanced) — 最适合 3D 高级用户\n专为依赖 AI 3D 生成作为日常创意工作流一部分的重度用户设计。\n3. 尊享版 (Premium) — 最适合 3D 专业人士和团队\n专为大规模生产 3D 内容的专业创作者、工作室、代理机构和团队打造。",
+        "question": "哪个 Tripo AI 计划适合我？"
+      },
+      {
+        "answer": "如果您需要大量生成或团队访问，我们的企业计划可以满足您的需求。请联系 business@tripo3d.ai 了解更多关于我们可扩展选项的信息。",
+        "question": "想要通过我们的 API 或企业计划扩展规模？"
+      }
+    ],
+    "plans": {
+      "plan-adv": {
+        "detail1": "<highlight>15</highlight> 个并发任务",
+        "detail2": "多视角和批量生成",
+        "detail3": "分部件生成",
+        "detail4": "部件分割与补全",
+        "detail5": "智能低模",
+        "detail6": "每个模型 <highlight>10</highlight> 次免费重试",
+        "detail7": "最高排队优先级",
+        "detail8": "私有模型，可用于商业用途",
+        "detail9": "超清几何精度",
+        "exclusive1": "<highlight>1</highlight> 次免费专业精修 (Pro Refine)",
+        "exclusive2": "保存 <highlight>30天</highlight> 历史记录",
+        "exclusive3": "存储 <highlight>无限制</highlight> 个模型",
+        "exclusive4": "<highlight>无限制</highlight> 模型下载",
+        "exclusive5": "批量导出",
+        "exclusive6": "导出带骨骼的模型",
+        "exclusive7": "解锁所有图像生成模型。所有图像生成享受积分折扣",
+        "exclusive8": "更多独家功能即将推出",
+        "exclusive9": "解锁所有生图模型，享受5折生成优惠",
+        "type": "高级版"
+      },
+      "plan-basic": {
+        "detail_image_gen": "部分生图模型可用",
+        "detail1": "<highlight>1</highlight> 个并发任务",
+        "detail2": "多视角和批量生成",
+        "detail3": "分部件生成",
+        "detail4": "部件分割与补全",
+        "detail5": "智能低模",
+        "detail6": "每个模型免费重试",
+        "detail7": "有限的排队优先级",
+        "detail8": "公开模型，遵循 CC BY 4.0 协议",
+        "detail9": "<highlight>1</highlight> 次 Tripo v3.0 Ultra 试用生成",
+        "exclusive1": "免费专业精修",
+        "exclusive2": "保存 <highlight>1天</highlight> 历史记录",
+        "exclusive3": "存储 <highlight>20</highlight> 个模型",
+        "exclusive4": "<highlight>有限</highlight>模型下载（每月最多15个v2.5模型）",
+        "exclusive5": "批量导出",
+        "exclusive6": "导出带骨骼的模型",
+        "exclusive7": "解锁所有图像生成模型。图像生成享受积分折扣",
+        "exclusive8": "更多独家功能即将推出",
+        "type": "基础版"
+      },
+      "plan-pre": {
+        "detail1": "<highlight>20</highlight> 个并发任务",
+        "detail2": "多视角和批量生成",
+        "detail3": "分部件生成",
+        "detail4": "部件分割与补全",
+        "detail5": "智能低模",
+        "detail6": "每个模型 <highlight>无限制</highlight> 免费重试",
+        "detail7": "最高排队优先级",
+        "detail8": "私有模型，可用于商业用途",
+        "detail9": "超清几何精度",
+        "exclusive1": "<highlight>3</highlight> 次免费专业精修",
+        "exclusive2": "<highlight>永久</highlight> 保存历史记录",
+        "exclusive3": "存储 <highlight>无限制</highlight> 个模型",
+        "exclusive4": "<highlight>无限制</highlight> 模型下载",
+        "exclusive5": "批量导出",
+        "exclusive6": "导出带骨骼的模型",
+        "exclusive7": "解锁所有图像生成模型。图像生成享受积分折扣",
+        "exclusive8": "更多独家功能即将推出",
+        "exclusive9": "解锁所有生图模型，享受2折生成优惠，每日前20张免费",
+        "type": "尊享版"
+      },
+      "plan-pro": {
+        "detail1": "<highlight>10</highlight> 个并发任务",
+        "detail2": "多视角和批量生成",
+        "detail3": "分部件生成",
+        "detail4": "部件分割与补全",
+        "detail5": "智能低模",
+        "detail6": "每个模型 <highlight>3</highlight> 次免费重试",
+        "detail7": "最高排队优先级",
+        "detail8": "私有模型，可用于商业用途",
+        "detail9": "超清几何精度",
+        "exclusive1": "免费专业精修",
+        "exclusive2": "保存 <highlight>7天</highlight> 历史记录",
+        "exclusive3": "存储 <highlight>无限制</highlight> 个模型",
+        "exclusive4": "<highlight>无限制</highlight> 模型下载",
+        "exclusive5": "批量导出",
+        "exclusive6": "导出带骨骼的模型",
+        "exclusive7": "解锁所有图像生成模型",
+        "exclusive8": "更多独家功能即将推出",
+        "exclusive9": "解锁所有生图模型",
+        "type": "专业版"
+      },
+      "plan-starter": {
+        "detail1": "<highlight>3</highlight> 个并发任务",
+        "detail2": "多视角和批量生成",
+        "detail3": "分部件生成",
+        "detail4": "部件分割与补全",
+        "detail5": "智能低模",
+        "detail6": "每个模型 <highlight>1</highlight> 次免费重试",
+        "detail7": "中等排队优先级",
+        "detail8": "私有模型，可用于商业用途",
+        "detail9": "超清几何精度",
+        "exclusive1": "免费专业精修",
+        "exclusive2": "保存 <highlight>3天</highlight> 历史记录",
+        "exclusive3": "存储 <highlight>无限制</highlight> 个模型",
+        "exclusive4": "<highlight>45</highlight> 次模型下载",
+        "exclusive5": "批量导出",
+        "exclusive6": "导出带骨骼的模型",
+        "exclusive7": "解锁所有图像生成模型",
+        "exclusive8": "更多独家功能即将推出",
+        "exclusive9": "解锁所有生图模型",
+        "type": "尝鲜版"
+      }
+    }
+  },
+  "retarget": {
+    "animation": {
+      "aquatic": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/aquatic/march.webp",
+          "label": "行走",
+          "tag": [
+            "基础"
+          ],
+          "type": ""
+        }
+      ],
+      "biped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/afraid.avif",
+          "label": "害怕",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/agree.avif",
+          "label": "同意",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_01.avif",
+          "label": "愤怒_01",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_02.avif",
+          "label": "愤怒_02",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_03.avif",
+          "label": "愤怒_03",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/basketball_shot.avif",
+          "label": "投篮",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/bow.avif",
+          "label": "鞠躬",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_01.avif",
+          "label": "拳击_01",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_02.avif",
+          "label": "拳击_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_03.avif",
+          "label": "拳击_03",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cast_a_spell.avif",
+          "label": "施法",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cheer.avif",
+          "label": "欢呼",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/chop.avif",
+          "label": "劈砍",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/clap.avif",
+          "label": "鼓掌",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/climb.avif",
+          "label": "攀爬",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_01.avif",
+          "label": "抱怨_01",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_02.avif",
+          "label": "抱怨_02",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/crossover_dribble.avif",
+          "label": "变向运球",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cry.avif",
+          "label": "哭泣",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_01.avif",
+          "label": "舞蹈_01",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_02.avif",
+          "label": "舞蹈_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_03.avif",
+          "label": "舞蹈_03",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_04.avif",
+          "label": "舞蹈_04",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_05.avif",
+          "label": "舞蹈_05",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_06.avif",
+          "label": "舞蹈_06",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_02.avif",
+          "label": "战败",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_03.avif",
+          "label": "战败_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/depressed.avif",
+          "label": "沮丧",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dig.avif",
+          "label": "挖掘",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dive.avif",
+          "label": "俯冲",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dribble.avif",
+          "label": "运球",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fall.avif",
+          "label": "摔倒",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fire.avif",
+          "label": "火灾/开火",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_01.avif",
+          "label": "逃跑_01",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_02.avif",
+          "label": "逃跑_02",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flip.avif",
+          "label": "翻转",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fold_arms.avif",
+          "label": "双臂交叉",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_catch.avif",
+          "label": "美式足球接球",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_save.avif",
+          "label": "足球扑救",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_pass.avif",
+          "label": "足球传球",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/freaky.avif",
+          "label": "怪异/搞怪",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frightened.avif",
+          "label": "受惊",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_01.avif",
+          "label": "前踢_01",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_02.avif",
+          "label": "前踢_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_01.avif",
+          "label": "挫败_01",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_02.avif",
+          "label": "挫败_02",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_01.avif",
+          "label": "问候_01",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_02.avif",
+          "label": "问候_02",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_03.avif",
+          "label": "问候_03",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_04.avif",
+          "label": "问候_04",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/heart_pose.avif",
+          "label": "比心",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_01.avif",
+          "label": "身体受击_01",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_02.avif",
+          "label": "身体受击_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_head.avif",
+          "label": "头部受击",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_side.avif",
+          "label": "侧面受击",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_stomach.avif",
+          "label": "腹部受击",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hug.avif",
+          "label": "拥抱",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/idle.avif",
+          "label": "待机",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_down.avif",
+          "label": "跳下",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump.avif",
+          "label": "跳跃",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_01.avif",
+          "label": "跳绳_01",
+          "tag": [
+            "全部",
+            "特定场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_02.avif",
+          "label": "跳绳_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_01.avif",
+          "label": "大笑_01",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_02.avif",
+          "label": "大笑_02",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/lift_heavy.avif",
+          "label": "搬重物",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/look_around.avif",
+          "label": "环顾",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_01.avif",
+          "label": "打电话_01",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_02.avif",
+          "label": "打电话_02",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/pitch_baseball.avif",
+          "label": "棒球投球",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_mobile_game.avif",
+          "label": "玩手游",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_video_game.avif",
+          "label": "玩电子游戏",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/press-up.avif",
+          "label": "俯卧撑",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run_upstairs.avif",
+          "label": "跑上楼",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run.avif",
+          "label": "跑步",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_01.avif",
+          "label": "惊恐_01",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_02.avif",
+          "label": "惊恐_02",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scratch.avif",
+          "label": "抓痒",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shoot.avif",
+          "label": "射击",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shovel.avif",
+          "label": "铲土",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_01.avif",
+          "label": "唱歌_01",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_02.avif",
+          "label": "唱歌_02",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_03.avif",
+          "label": "唱歌_03",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_04.avif",
+          "label": "唱歌_04",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sit.avif",
+          "label": "坐下",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/slash.avif",
+          "label": "挥砍",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sob.avif",
+          "label": "呜咽",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/standing_relax.avif",
+          "label": "站立放松",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/surf.avif",
+          "label": "冲浪",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swagger.avif",
+          "label": "大摇大摆",
+          "tag": [
+            "全部",
+            "情感"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swim.avif",
+          "label": "游泳",
+          "tag": [
+            "全部",
+            "场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/turn.avif",
+          "label": "转身",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/volleyball.avif",
+          "label": "排球",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wait.avif",
+          "label": "等待",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/walk.avif",
+          "label": "行走",
+          "tag": [
+            "全部",
+            "基础"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/warm_up.avif",
+          "label": "热身",
+          "tag": [
+            "全部",
+            "专业场景"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_01.avif",
+          "label": "挥手告别_01",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_02.avif",
+          "label": "挥手告别_02",
+          "tag": [
+            "全部",
+            "互动"
+          ],
+          "type": ""
+        }
+      ],
+      "hexapod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/hexapod/walk.webp",
+          "label": "行走",
+          "tag": [
+            "基础"
+          ],
+          "type": ""
+        }
+      ],
+      "octopod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/octopod/walk.webp",
+          "label": "行走",
+          "tag": [
+            "基础"
+          ],
+          "type": ""
+        }
+      ],
+      "quadruped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/quadruped/walk.webp",
+          "label": "行走",
+          "tag": [
+            "基础"
+          ],
+          "type": ""
+        }
+      ],
+      "serpentine": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/serpentine/march.webp",
+          "label": "行进",
+          "tag": [
+            "基础"
+          ],
+          "type": ""
+        }
+      ]
+    },
+    "tag": {
+      "aquatic": [
+        "基础"
+      ],
+      "biped": [
+        "全部",
+        "基础",
+        "互动",
+        "专业场景",
+        "情感"
+      ],
+      "hexapod": [
+        "基础"
+      ],
+      "octopod": [
+        "基础"
+      ],
+      "quadruped": [
+        "基础"
+      ],
+      "serpentine": [
+        "基础"
+      ]
+    }
+  }
+}

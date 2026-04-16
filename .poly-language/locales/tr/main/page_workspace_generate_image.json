@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "title": "Aspect Ratio"
+  },
+  "empty": {
+    "description": "Use premium models to craft images built for 3D workflows.",
+    "guide": "Create your first image!",
+    "title": "Create your first image!"
+  },
+  "gallery": {
+    "audit_reject": "Generation failed. The input image doesn't meet the model's safety guidelines.",
+    "edit_image": "Edit Image",
+    "generate_3d": "Generate 3D",
+    "generation_failed": "Generation failed. Your credits will be refunded automatically.",
+    "multi_views_to_3d": "Multi-View to 3D",
+    "regenerate": "Regenerate"
+  },
+  "guide": {
+    "step1_button": "Next",
+    "step1_desc": "Upload an image, enter a prompt, or choose a Pre-3D template.",
+    "step1_title": "Start with your idea",
+    "step2_button": "OK",
+    "step2_desc": "Different models give different styles and results.",
+    "step2_title": "Choose a model"
+  },
+  "multi_view": {
+    "title": "Generate Multi-Views"
+  },
+  "number": {
+    "title": "Number of Images"
+  },
+  "prompt": {
+    "placeholder": "Create images from text or images, or use templates for 3D-ready results"
+  },
+  "resolution": {
+    "title": "Resolution"
+  },
+  "submit": {
+    "generate": "Generate Image"
+  },
+  "template": {
+    "description": "Templates",
+    "more": "More Templates",
+    "tag": {
+      "3d_printing": "3D Printing",
+      "game": "Game",
+      "style": "Style"
+    },
+    "template_description": {
+      "3d_enhance": "Use 3D style to enhance depth and achieve better 3D results\nBest with:\nNano Banana, Image Reference",
+      "asset_extraction": "Extract scene elements to quickly build 3D scenes.\nBest with:\nNano Banana 2, Image Reference, ar 16:9, Smart Mesh",
+      "character_completion": "Complete missing parts to restore a full character\nBest with:\nNano Banana, Image Reference",
+      "figure": "Convert your photo into a stylized figure character\nBest with:\nNano Banana 2, Image Reference, HD Model",
+      "head_extraction": "Improve facial detail accuracy.\nBest with:\nNano Banana, ar 1:1, Image Reference",
+      "print_clay": "Apply a high-contrast white model style for better 3D printing accuracy.\nBest with:\nNano Banana 2, Image Input, HD Model",
+      "t_pose": "Convert character to standard T-pose for rigging and animation\nBest with:\nNano Banana, ar 1:1, Smart Mesh",
+      "variants": "Create variations in the same style for creative exploration.\nBest with:\nNano Banana 2, Text/Image Input"
+    },
+    "template_title": {
+      "3d_enhance": "3D Enhance",
+      "asset_extraction": "Asset Extraction",
+      "character_completion": "Character Completion",
+      "figure": "Photo to Figure",
+      "head_extraction": "Head Extraction",
+      "print_clay": "3D Print-Ready",
+      "t_pose": "T Pose",
+      "variants": "Variants"
+    },
+    "title": "Template"
+  },
+  "title": "Generate Image",
+  "version": {
+    "title": "Generation Model",
+    "upgrade": "Upgrade to get 20 free image generations daily",
+    "upgrade_advanced": "Upgrade for 20 daily free generations & up to 80% credit savings",
+    "upgrade_basic": "Upgrade to unlock the most advanced models",
+    "upgrade_starter_pro": "Upgrade to unlock up to 80% credit savings"
+  }
+}

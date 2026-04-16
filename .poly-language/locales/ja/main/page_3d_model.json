@@ -1,0 +1,11 @@
+{
+  "label": {
+    "version": "Tripoバージョン",
+    "viewer_next": "情報を生成する ↓",
+    "viewer_prev": "↑ 情報を生成する"
+  },
+  "tdk": {
+    "keywords": "tripo, ai 3dモデル生成, モデル確認, メッシュ詳細, テクスチャプレビュー, 3Dアセットメタデータ",
+    "title": "Tripo Studio | 概要：3Dモデルの詳細を確認する"
+  }
+}

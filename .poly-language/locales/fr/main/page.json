@@ -1,0 +1,167 @@
+{
+  "banner": {
+    "new": "Upgrade to unlock Ultra Mesh & Multi-Views, Unlimited Model Downloads & More. Save Up to <highlight>50</highlight>%",
+    "normal": "Upgrade to unlock Ultra Mesh Quality, Multi-Views, Unlimited Model Downloads & More"
+  },
+  "confirm": {
+    "credit_limit": {
+      "description": "Upgrade your plan to get more monthly credits and continue creating without interruption.",
+      "title": "You’ve run out of credits"
+    },
+    "export_limit": {
+      "description": "You have reached the monthly download limit. Upgrade your plan to enjoy unlimited downloads."
+    }
+  },
+  "dcc_bridge": {
+    "error": "Please ensure the local {platform} add-on is active."
+  },
+  "header": {
+    "login": "Sign up/Log in",
+    "message": {
+      "tips": "Notifications are retained for 30 days only"
+    }
+  },
+  "label": {
+    "export_limit_text": "{count} left",
+    "export_multi_color_printable_file": "Export Multi-Color Printable File",
+    "history_save": "Save as a New Model"
+  },
+  "random_tips": [
+    "Use Magic Brush to instantly repair textures under texture module",
+    "Generate your biped in T-pose for a better rigging and animation result",
+    "Invite more friends to Tripo Studio and get 1-month pro membership!",
+    "Want to retain details only on face? Tripo Studio supports retopology only on selected parts!",
+    "Image with simple background generally leads to better results",
+    "Use segmentation to split your model into editable part. You can drag the axis handles to move each segment independently.",
+    "Ran out of credits? Submit your model for gallery exhibition and earn some extra credits!",
+    "Anything to complain about? Come to chat with Tripo team and get free credits!",
+    "Print&Deliver will make your model come to live.",
+    "Merge parts after segmentation：Hold Ctrl and click on the parts you'd like to combine them.",
+    "Retopologize into clean quad or triangle meshes with optimized topology, making your model run more smoothly.",
+    "Texture Upscaler could boost texture resolution for both Tripo models and your own models"
+  ],
+  "share": {
+    "invite_desc": "An invitee registers through your link and creates the first model, you and the invitee will earn 300 credits",
+    "invite_desc2": "An invitee registers through your link and completes any payment,  you will earn 1000 credits",
+    "one_click_share_desc": "\"One-Click Share\" to get 10 credits once per day (expire this month)"
+  },
+  "signup_float": {
+    "rewards": {
+      "credits": "Text & Image to 3D Model in seconds",
+      "discount": "One-Click Texturing & Smart Detail Editing",
+      "features": "Free Credits Monthly"
+    },
+    "title": [
+      {
+        "text": "3D Creation Made Simple"
+      }
+    ]
+  },
+  "step_guide": {
+    "list": {
+      "basic": "Basic Operations",
+      "segmentation": "How to Segment?",
+      "shortcut": "Shortcuts",
+      "texture": "How to Improve Textures?",
+      "workspace": "How Tripo Studio Works"
+    },
+    "model-operations": {
+      "pan-mouse-left": "Shift + Click\n& drag",
+      "pan-mouse-right": "Right-Click\n& drag",
+      "pan-touch": "Two-finger\npress& drag",
+      "rotate-mouse": "Left-Click\n& drag",
+      "zoom": "Zoom in/out",
+      "zoom-mouse": "Scroll wheel\nto zoom",
+      "zoom-touch": "Two-finger\npush forward"
+    },
+    "operations": {
+      "step1": {
+        "content": "",
+        "title": ""
+      },
+      "step2": {
+        "content": "<highlight>Single Select:</highlight> Click the model/part in the viewer or in the right-side panel. \n<highlight>Multi-Select:</highlight> Hold <highlight>Ctrl</highlight> while clicking multiple parts. \n<highlight>Default:</highlight> If nothing is selected, operations will apply to the <highlight>entire model</highlight>. "
+      },
+      "step3": {
+        "content": "Select a model or part, then drag the <highlight>control handles</highlight>."
+      },
+      "step4": {
+        "content": "Use the <highlight>Property Panel</highlight> to input precise values. "
+      }
+    },
+    "segmentation": {
+      "step1": {
+        "content": "Auto-segment the model.\nNot a member? Try with our sample model."
+      },
+      "step2": {
+        "content": "<highlight>Ctrl + Click </highlight>to select multiple parts, then click <highlight>Merge</highlight>."
+      },
+      "step3": {
+        "content": "Click <highlight>Brush</highlight>, select <highlight>Add Part</highlight>, then paint over the areas you want to add."
+      },
+      "step4": {
+        "content": "1. Pick the color from the target part.\n2. Then use the brush to paint over the areas you want to modify.\nTips:\nFor undo/redo, use <highlight>Ctrl+z/Ctrl+Shift+z</highlight>.\n<highlight>Command/Alt</highlight> + click the eye icon to isolate the part for easier painting."
+      },
+      "step5": {
+        "content": "Tip: You can find previous versions in History."
+      },
+      "step6": {
+        "content": "Switch to <highlight>Property panel</highlight>. <highlight>Double-click</highlight> a part to rename.\nClick <highlight>\"...\"</highlight> to delete."
+      },
+      "step7": {
+        "content": "Click Button to complete parts into closed meshes.\nIf the result isn’t correct, you can easily fix it: \n1. <highlight>Add a new part</highlight> and paint over the incorrect area. \n2. <highlight>Save</highlight> the changes. \n3. <highlight>Delete</highlight> the added part."
+      }
+    },
+    "shortcut": {
+      "step1": {
+        "content": "<highlight>Undo:</highlight> Ctrl + Z \n<highlight>Redo:</highlight> Ctrl + Shift + Z \n<highlight>Multi-Select:</highlight> Ctrl+Click \n<highlight>Isolate Part:</highlight> hold Alt/Command + Click the Eye Icon."
+      }
+    },
+    "texture": {
+      "step1": {
+        "content": "<highlight>Tip</highlight>: If you're satisfied with the current textures, you don’t need to regenerate them.\nAfter using <highlight>Magic Brush</highlight> to modify textures, you’ll need to <highlight>Generate PBR</highlight> to get the complete result."
+      },
+      "step2": {
+        "content": "1. Adjust View, focus on flawed areas.\n2. Click <highlight>Generate Preview</highlight>, use the <highlight>Brush</highlight> to paint over the model.\n3. Rotate view, fix seams: <highlight>regenerate</highlight> or switch to <highlight>Paint mode</highlight> and color-pick to repair.\nTip: For undo and redo, use <highlight>Ctrl+z/ Ctrl+Shift+z</highlight>. "
+      },
+      "step3": {
+        "content": "Adjusting brush hardness and strength gives a more natural, seamless result.\nUse <highlight>Command/Alt</highlight> + click the eye icon to isolate the part for easier painting."
+      },
+      "step4": {
+        "content": "",
+        "title": "Save Textures when you're done."
+      }
+    },
+    "workspace": {
+      "step1": {
+        "content": "3D Workflow: Create model → Edit as you like."
+      },
+      "step2": {
+        "content": "Controls & Settings: This is where you enter inputs and adjust settings for generating and editing your model."
+      },
+      "step3": {
+        "content": "3D Viewer: view your model from any angle and in different display modes."
+      },
+      "step4": {
+        "content": "Assets & History: Find all your generated or edited models here."
+      },
+      "step5": {
+        "content": "Export, Share & Model Actions."
+      }
+    }
+  },
+  "upgrade": {
+    "free": {
+      "new": "Upgrade to unlock Unlimited Model Downloads, Ultra Mesh Quality and other premium features！Save Up to <highlight>50</highlight>%",
+      "normal": "Upgrade to unlock Unlimited Model Downloads, Ultra Mesh Quality and other premium features！"
+    },
+    "history": {
+      "new_user_desc": "Each Record Is Retained For 1 Day. Upgrade To Keep Longer. Save up to <highlight>50</highlight>%.",
+      "normal_user_desc": "Each Record Is Retained For {days} Day(s). Upgrade To Keep  Longer."
+    },
+    "usage": {
+      "new": "Model Storage Limit Reached! Upgrade to unlock more. Save up to <highlight>50</highlight>%.",
+      "normal": "Model Storage Limit Reached! Upgrade To Unlock More."
+    }
+  }
+}

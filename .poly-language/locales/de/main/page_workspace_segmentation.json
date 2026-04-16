@@ -1,0 +1,18 @@
+{
+  "empty": {
+    "completion": {
+      "description": "<highlight> vervollständigen Sie automatisch</highlight> Ihr segmentiertes Modell.",
+      "title": "<highlight>Wählen Sie</highlight> ein Modell aus den Assets auf der rechten Seite aus oder <highlight>laden Sie</highlight> ein eigenes für die <highlight>Teilevervollständigung</highlight> hoch."
+    },
+    "segment": {
+      "description": "Segmentieren Sie Ihr Modell automatisch und machen Sie jedes Teil bearbeitbar.",
+      "title": "<highlight>Wählen Sie</highlight> ein Modell aus den Assets auf der rechten Seite aus oder <highlight>laden Sie</highlight> ein eigenes für die <highlight>Teilesegmentierung</highlight> hoch."
+    }
+  },
+  "guide": "Teile dein Modell in editierbare Teile.",
+  "tdk": {
+    "description": "Automatisches Erkennen und Aufteilen von Teilen beliebiger 3D-Modelle: Segmentierung für 3D-Erstellung, Bearbeitung, Texturierung und Rigging. Schneller und sauberer als je zuvor. – Tripo Studio.",
+    "keywords": "tripo, KI-3D-Modellgenerator, 3D-Modellierung, beste Segmentierungsmodelle, 3D-Modell-Segmentierung",
+    "title": "3D-Mesh-Segmentierungstool – Schnelle, präzise und skalierbare 3D-Segmentierung, KI-gestützt | Tripo Studio"
+  }
+}

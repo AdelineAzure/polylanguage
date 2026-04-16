@@ -1,0 +1,72 @@
+{
+  "empty": {
+    "description": "Gere 3D instantaneamente a partir de imagem ou texto",
+    "title": "Pronto para um novo modelo 3D?"
+  },
+  "guide": "Gere modelos 3D de alta qualidade instantaneamente a partir de imagem ou texto",
+  "label": {
+    "upload_batch_title": "Enviar — até 10"
+  },
+  "placeholder": {
+    "text_to_model": "Descreva o modelo que deseja criar..."
+  },
+  "prompt": {
+    "image_list": [
+      "Renderize o objeto principal de uma perspectiva frontal direta, com distorção mínima.",
+      "Remova o [descreva o objeto indesejado e sua localização aproximada] da imagem e reconstrua os detalhes do fundo de forma natural.",
+      "Transforme o personagem real em uma versão estilizada de desenho animado 3D, preservando a estrutura facial, proporções do corpo e volume. Use iluminação uniforme, sombras mínimas e enfatize formas simplificadas e geometria limpa adequada para modelagem 3D.",
+      "Altere o cachecol azul da mulher para um verde."
+    ],
+    "text_list": [
+      "Trono de madeira entalhada com ornamentos",
+      "Personagem estilo anime com orelhas de gato, vestindo roupa com tema de coração",
+      "Uma casa feita de doces, biscoitos e chocolates",
+      "Modelo dourado de esqueleto de criatura marinha",
+      "Escultura de casa de boneco de neve em cerâmica pintada à mão com um pequeno boneco de neve e um pinheiro",
+      "Bolo de casamento de três camadas com figuras humanas e decorações florais delicadas",
+      "Água-viva colorida com padrões brilhantes e tentáculos longos",
+      "Beija-flor voando com penas azul, roxa e verde iridescentes",
+      "Catedral gótica, vista frontal, estrutura detalhada, silhueta clara",
+      "Espada de fantasia, vista lateral, silhueta definida",
+      "Estátua de mármore de um cavaleiro com armadura completa",
+      "Um dachshund em pé sobre um banco"
+    ]
+  },
+  "smart_low_poly_upgrade_hint": "Low-poly inteligente foi atualizado para Malha Smart. Testar →",
+  "smart_mesh_empty": {
+    "description": "Edição de malha instantânea em breve",
+    "title": "Gere malha pronta para topologia em segundos"
+  },
+  "tdk": {
+    "description": "Software 3D gratuito: transforme texto e imagens em 3D com facilidade e qualidade profissional. Gere modelos 3D a partir de imagens únicas, em lote ou multivista com o melhor gerador 3D com IA.",
+    "keywords": "tripo, gerador de modelos 3d com ia, modelagem 3d com ia, imagem para modelo 3d, texto para modelo 3d",
+    "title": "Gerar modelo 3D — De imagem ou texto para 3D: rápido, profissional e gratuito | Tripo Studio"
+  },
+  "texture_entry": {
+    "first_gen_tip1": "Tente novamente para melhores resultados ",
+    "first_gen_tip2": "ou siga para Textura"
+  },
+  "trial_activate_banner": "Gere para iniciar seu teste de 24h",
+  "trial_countdown": "O teste termina em {countdown}",
+  "trial_ends_in": "O teste termina em",
+  "upload": {
+    "batch_image_description": "JPG,PNG,WEBP\nTamanho ≤ {size}MB",
+    "image_description": "JPG,PNG,WEBP\nTamanho ≤ {size}MB"
+  },
+  "version": {
+    "v2_5": "v2.5 - Clássico",
+    "v3_0": "v3.0 - Equilibrado",
+    "v3_1": "v3.1 - Máx. qualidade"
+  },
+  "version_announcement": {
+    "description": "Reconstrução de alta fidelidade de geometria e texturas — de estruturas complexas aos mais finos detalhes de superfície.",
+    "title": "Apresentamos o Tripo v3.1: Mais do que forma, cada detalhe importa"
+  },
+  "multi_view_tips": {
+    "title": "Imagens multi-view para modelo"
+  },
+  "no_image": {
+    "hint": "Sem imagem?",
+    "create_with_ai": "Criar com IA"
+  }
+}

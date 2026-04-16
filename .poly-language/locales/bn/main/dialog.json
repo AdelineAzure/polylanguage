@@ -1,0 +1,292 @@
+{
+  "collection": {
+    "empty_primary": "",
+    "empty_secondary": ""
+  },
+  "concurrent": {
+    "benefit": {
+      "concurrent": {
+        "desc": ""
+      },
+      "premium": {
+        "desc": ""
+      },
+      "priority": {
+        "desc": ""
+      }
+    },
+    "discount": "",
+    "upgrade": ""
+  },
+  "contact": {
+    "ceo_title": "",
+    "form": {
+      "placeholder": {
+        "description": ""
+      }
+    },
+    "invitation_message": "",
+    "invitation_question": ""
+  },
+  "direction": {
+    "desc": "",
+    "original_uv_tip": "",
+    "tips": ""
+  },
+  "edit_image": {
+    "confirm": {
+      "description": ""
+    },
+    "flux_1_pro": {
+      "description": ""
+    },
+    "gpt_4o": {
+      "description": "",
+      "guide": ""
+    },
+    "gpt_image_1_5": {
+      "description": ""
+    },
+    "midjourney": {
+      "description": "",
+      "label": ""
+    },
+    "nano_banana_2": {
+      "description": ""
+    },
+    "nano_banana_pro": {
+      "description": "",
+      "label": ""
+    },
+    "nano_banana": {
+      "description": "",
+      "guide": ""
+    },
+    "placeholder": ""
+  },
+  "feature_trial": {
+    "smart_mesh": {
+      "ended": {
+        "benefit_download": "",
+        "benefit_multiview": "",
+        "benefit_smart_mesh": "",
+        "cta_label": "",
+        "description": "",
+        "discount": "",
+        "secondary_label": "",
+        "title": ""
+      },
+      "intro": {
+        "cta_label": "",
+        "description": "",
+        "secondary_label": "",
+        "title": ""
+      }
+    }
+  },
+  "invite": {
+    "enter_code": "",
+    "expires_in": "",
+    "float": {
+      "enter_code": "",
+      "successfully": ""
+    },
+    "successfully": "",
+    "title": ""
+  },
+  "login": {
+    "error": {
+      "agree": "",
+      "code": "",
+      "confirm_password": "",
+      "email": "",
+      "password": ""
+    },
+    "text": {
+      "agree": "",
+      "have_no_account": "",
+      "marketing": "",
+      "policy_notice": ""
+    },
+    "title": {
+      "subtitle": ""
+    }
+  },
+  "nsfw": {
+    "basic_description": "",
+    "subscribe_cancel": "",
+    "subscribe_confirm": "",
+    "subscribe_description": ""
+  },
+  "payment": {
+    "failed": "",
+    "success": ""
+  },
+  "personal": {
+    "empty": "",
+    "saving": "Saving...",
+    "upload_image": "",
+    "uploading": "Uploading..."
+  },
+  "pricing": {
+    "credits_list": {
+      "add_on": "",
+      "features": [
+        "Generate",
+        "Segmentation",
+        "Retopology",
+        "",
+        ""
+      ],
+      "optionals": [
+        "",
+        "",
+        "",
+        "",
+        "-"
+      ],
+      "title": ""
+    },
+    "credits": {
+      "cant_claim": "",
+      "explanation_delay_notice": "",
+      "explanation_payment": "",
+      "explanation_registration": "",
+      "generated_count": "",
+      "paid_count": "",
+      "works": ""
+    },
+    "membership": {
+      "history": {
+        "footer": "",
+        "status": {
+          "cancelled": "",
+          "expired": "",
+          "failed": ""
+        }
+      }
+    },
+    "plan": {
+      "annual_plan_copy_code": "",
+      "annual_plan_text": "",
+      "coupon": {
+        "apply_text": "",
+        "remove_text": ""
+      },
+      "credits": "",
+      "detail": {
+        "credits": "",
+        "credits_monthly": "",
+        "renews": "",
+        "upgrade": ""
+      },
+      "discount": {
+        "annual": "",
+        "monthly": ""
+      },
+      "help_center_text": "",
+      "new_user_copy_code": "",
+      "new_user_text": "",
+      "popover_info": "",
+      "purchase_check": "",
+      "sub_title": "",
+      "title": "",
+      "upgrade": {
+        "period": "",
+        "subscription": "",
+        "toast": ""
+      }
+    }
+  },
+  "print": {
+    "confirm": {
+      "description": "",
+      "taobao_title": ""
+    },
+    "desc": "",
+    "fridge": {
+      "text": ""
+    },
+    "keycap": {
+      "text": ""
+    },
+    "keychain": {
+      "text": "",
+      "title": ""
+    },
+    "marketing": {
+      "button": {
+        "upgrade": ""
+      },
+      "label": "",
+      "tips": ""
+    },
+    "model": {
+      "text": ""
+    },
+    "process": {
+      "note": "",
+      "order": "",
+      "production": "",
+      "sales": {
+        "content": "",
+        "title": ""
+      },
+      "shipping": "",
+      "title": ""
+    },
+    "visibility": ""
+  },
+  "refine": {
+    "describe": {
+      "content": ""
+    },
+    "history": {
+      "footer": ""
+    },
+    "placeholder": "",
+    "success": {
+      "desc": ""
+    },
+    "upgrade": {
+      "desc": ""
+    }
+  },
+  "reset_password": {
+    "setting_password": ""
+  },
+  "survey": {
+    "description": "",
+    "experience": {
+      "description": {
+        "advanced": "",
+        "beginner": ""
+      },
+      "title": ""
+    },
+    "industry": {
+      "question": {
+        "animation": "",
+        "vr": ""
+      },
+      "title": ""
+    },
+    "purpose": {
+      "question": {
+        "academic": "",
+        "personal": "",
+        "professional": ""
+      },
+      "title": ""
+    },
+    "referral_source": {
+      "title": ""
+    },
+    "usually_used_tools": {
+      "title": ""
+    }
+  },
+  "visibility": {
+    "description": ""
+  }
+}

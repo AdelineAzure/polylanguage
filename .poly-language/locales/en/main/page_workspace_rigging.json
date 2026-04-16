@@ -1,0 +1,14 @@
+{
+  "description": "Instantly auto-rig any model and generate ready-to-use animations",
+  "guide": "<highlight>Select</highlight> a model from Assets on the right or <highlight>upload</highlight> your own for <highlight>Rigging and Animation</highlight>",
+  "support_for": "We Offer Support For",
+  "tdk": {
+    "description": "3D animation software that brings static 3D models to life. Automatically rig and animate with one click, then export with built-in motion support — Tripo Studio.",
+    "keywords": "tripo, ai 3d model generator, rigged 3d models, 3d model for rigging, free rigged 3d models, 3d model rig free",
+    "title": "3D Animation Maker – AI Rig & Animate 3D Model by 1 Click | Tripo Studio"
+  },
+  "version": {
+    "v1_0": "v1.0 - Good for Humanoid",
+    "v2_5": "v2.5 - Good for Animals"
+  }
+}

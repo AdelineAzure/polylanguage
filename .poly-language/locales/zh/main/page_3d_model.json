@@ -1,0 +1,11 @@
+{
+  "label": {
+    "version": "Tripo 版本",
+    "viewer_next": "生成信息 ↓",
+    "viewer_prev": "↑ 生成信息"
+  },
+  "tdk": {
+    "keywords": "tripo, ai 3d 模型生成器, 模型检查, 网格细节, 贴图预览, 3d 资产元数据",
+    "title": "Tripo Studio | 概览：概览 3D 模型的信息"
+  }
+}

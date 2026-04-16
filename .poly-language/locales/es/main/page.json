@@ -1,0 +1,167 @@
+{
+  "banner": {
+    "new": "Actualiza para desbloquear Ultra Mesh, Multivistas, descargas ilimitadas de modelos y más. Ahorra hasta <highlight>50</highlight>%",
+    "normal": "Actualiza para desbloquear calidad Ultra Mesh, Multivistas y descargas ilimitadas de modelos"
+  },
+  "confirm": {
+    "credit_limit": {
+      "description": "Actualiza tu plan para obtener más créditos mensuales y seguir creando sin interrupciones.",
+      "title": "No tienes suficientes créditos"
+    },
+    "export_limit": {
+      "description": "Has alcanzado el límite mensual de descargas. Mejora tu plan para disfrutar descargas ilimitadas."
+    }
+  },
+  "dcc_bridge": {
+    "error": "Asegúrese de que el add-on local de {platform} esté activo."
+  },
+  "header": {
+    "login": "Registrarse/Iniciar sesión",
+    "message": {
+      "tips": "Las notificaciones se conservan solo por 30 días."
+    }
+  },
+  "label": {
+    "export_limit_text": "quedan {count}",
+    "export_multi_color_printable_file": "Exportar archivo imprimible multicolor",
+    "history_save": "Guardar como modelo nuevo"
+  },
+  "random_tips": [
+    "Usa el Pincel Mágico para reparar texturas instantáneamente bajo el módulo de texturas",
+    "Genera tus bípedos en pose T para obtener un mejor resultado de rigging y animación",
+    "¡Invita a más amigos a Tripo Studio y obtén una membresía pro de 1 mes!",
+    "¿Quieres conservar detalles solo en la cara? ¡Tripo Studio permite la retopología solo en partes seleccionadas!",
+    "Las imágenes con fondo simple generalmente ofrecen mejores resultados",
+    "Usa la segmentación para dividir tu modelo en partes editables. Puedes arrastrar los ejes para mover cada segmento de forma independiente.",
+    "¿Te quedaste sin créditos? ¡Envía tu modelo a la exhibición de la galería y gana créditos extra!",
+    "¿Alguna queja? ¡Ven a chatear con el equipo de Tripo y obtén créditos gratis!",
+    "Impresión y Entrega hará que tu modelo cobre vida.",
+    "Fusionar partes después de la segmentación: Mantén Ctrl y haz clic en las partes que desees combinar.",
+    "Realiza una retopología en mallas limpias de cuadriláteros o triángulos con topología optimizada para que tu modelo funcione con mayor fluidez.",
+    "El Escalador de Texturas puede aumentar la resolución de las texturas tanto para los modelos de Tripo como para tus propios modelos"
+  ],
+  "share": {
+    "invite_desc": "Si un invitado se registra a través de tu enlace y crea su primer modelo, tú y el invitado ganarán 300 créditos",
+    "invite_desc2": "Si un invitado se registra a través de tu enlace y completa cualquier pago, ganarás 1000 créditos",
+    "one_click_share_desc": "\"Compartir con un clic\" para obtener 10 créditos una vez al día (vence este mes)"
+  },
+  "signup_float": {
+    "rewards": {
+      "credits": "Texto e imagen a modelo 3D en segundos",
+      "discount": "Texturizado en un clic y edición inteligente",
+      "features": "Créditos gratis cada mes"
+    },
+    "title": [
+      {
+        "text": "Creación 3D simplificada"
+      }
+    ]
+  },
+  "step_guide": {
+    "list": {
+      "basic": "Operaciones básicas",
+      "segmentation": "¿Cómo segmentar?",
+      "shortcut": "Atajos",
+      "texture": "¿Cómo mejorar las texturas?",
+      "workspace": "Cómo funciona Tripo Studio"
+    },
+    "model-operations": {
+      "pan-mouse-left": "Shift + Clic\n& arrastrar",
+      "pan-mouse-right": "Clic derecho\n& arrastrar",
+      "pan-touch": "Dos dedos\npresionar & arrastrar",
+      "rotate-mouse": "Clic izquierdo\n& arrastrar",
+      "zoom": "Acercar/alejar",
+      "zoom-mouse": "Rueda del ratón\nzoom",
+      "zoom-touch": "Dos dedos\nadelante"
+    },
+    "operations": {
+      "step1": {
+        "content": "",
+        "title": ""
+      },
+      "step2": {
+        "content": "<highlight>Selección única:</highlight> Haz clic en el modelo o la parte en el visor o en el panel derecho.\n<highlight>Selección múltiple:</highlight> Mantén presionada <highlight>Ctrl</highlight> mientras haces clic.\n<highlight>Predeterminado:</highlight> Si no hay nada seleccionado, todas las operaciones se aplicarán al <highlight>modelo completo</highlight>."
+      },
+      "step3": {
+        "content": "Selecciona un modelo o una parte y luego arrastra los <highlight>controladores</highlight>."
+      },
+      "step4": {
+        "content": "Utiliza el <highlight>Panel de propiedades</highlight> para introducir valores precisos."
+      }
+    },
+    "segmentation": {
+      "step1": {
+        "content": "Segmenta automáticamente el modelo.\n¿No eres miembro? Pruébalo con nuestro modelo de ejemplo."
+      },
+      "step2": {
+        "content": "<highlight>Ctrl + Clic </highlight>para seleccionar varias partes y luego haz clic en <highlight>Fusionar</highlight>."
+      },
+      "step3": {
+        "content": "Haz clic en <highlight>Pincel</highlight>, selecciona <highlight>Añadir Parte</highlight> y luego pinta sobre las áreas que deseas agregar."
+      },
+      "step4": {
+        "content": "1. Toma el color de la parte objetivo.\n2. Luego usa el pincel para pintar las áreas que deseas modificar.\nConsejos:\nPara deshacer/rehacer, usa <highlight>Ctrl+z/Ctrl+Shift+z</highlight>.\n<highlight>Command/Alt</highlight> + clic en el icono del ojo para aislar la parte y pintar más fácilmente."
+      },
+      "step5": {
+        "content": "Consejo: Puedes encontrar versiones anteriores en el historial."
+      },
+      "step6": {
+        "content": "Cambia al <highlight>Panel de propiedades</highlight>. <highlight>Doble clic</highlight> en una parte para renombrarla.\nHaz clic en <highlight>\"...\"</highlight> para eliminarla."
+      },
+      "step7": {
+        "content": "Haz clic en el botón para convertir las partes en mallas cerradas.\nSi el resultado no es correcto, puedes corregirlo fácilmente:\n1. <highlight>Añadir una nueva parte</highlight> y pintar sobre el área incorrecta.\n2. <highlight>Guardar</highlight> los cambios.\n3. <highlight>Eliminar</highlight> la parte añadida."
+      }
+    },
+    "shortcut": {
+      "step1": {
+        "content": "<highlight>Deshacer:</highlight> Ctrl + Z\n<highlight>Rehacer:</highlight> Ctrl + Shift + Z\n<highlight>Selección múltiple:</highlight> Ctrl + Clic\n<highlight>Aislar parte:</highlight> Mantén Alt/Command + clic en el icono del ojo."
+      }
+    },
+    "texture": {
+      "step1": {
+        "content": "<highlight>Consejo</highlight>: Si estás satisfecho con las texturas actuales, no es necesario regenerarlas.\nDespués de usar <highlight>Pincel Mágico</highlight> para modificar las texturas, deberás <highlight>Generar PBR</highlight> nuevamente para obtener el efecto completo."
+      },
+      "step2": {
+        "content": "1. Ajusta la vista y concéntrate en las áreas con fallas.\n2. Haz clic en <highlight>Generar Vista Previa</highlight> y luego usa el <highlight>Brush</highlight> para pintar sobre el modelo.\n3. Gira la vista y repara las uniones: <highlight>regenerar</highlight> o cambia a <highlight>Modo Pintar</highlight> y repara usando cuentagotas.\nConsejo: Para deshacer y rehacer, usa <highlight>Ctrl+z/ Ctrl+Shift+z</highlight>."
+      },
+      "step3": {
+        "content": "Ajustar la dureza y la intensidad del pincel produce un resultado más natural y uniforme.\nUsa <highlight>Command/Alt</highlight> + clic en el icono del ojo para aislar la parte y pintar más fácilmente."
+      },
+      "step4": {
+        "content": "",
+        "title": "Guarda las texturas cuando termines."
+      }
+    },
+    "workspace": {
+      "step1": {
+        "content": "Flujo de trabajo 3D: Crea el modelo → Edítalo como quieras."
+      },
+      "step2": {
+        "content": "Controles y ajustes: aquí ingresas los datos y ajustas la configuración para generar y editar tu modelo."
+      },
+      "step3": {
+        "content": "Visor 3D: ve tu modelo desde cualquier ángulo y en distintos modos de visualización."
+      },
+      "step4": {
+        "content": "Recursos y historial: aquí encontrarás todos tus modelos generados o editados."
+      },
+      "step5": {
+        "content": "Exportar, compartir y acciones del modelo."
+      }
+    }
+  },
+  "upgrade": {
+    "free": {
+      "new": "Actualiza para desbloquear descargas ilimitadas de modelos, calidad Ultra Mesh y más funciones premium. Ahorra hasta <highlight>50</highlight>%",
+      "normal": "Actualiza para desbloquear descargas ilimitadas de modelos, calidad Ultra Mesh y más funciones premium"
+    },
+    "history": {
+      "new_user_desc": "Registros guardados 1 días. Actualiza para extender. ¡<highlight>50</highlight>% dto. para nuevos!",
+      "normal_user_desc": "Registros guardados {days} días. Actualiza para extender."
+    },
+    "usage": {
+      "new": "¡Límite de almacenamiento alcanzado! Actualiza para más. Ahorra hasta un <highlight>50</highlight>%.",
+      "normal": "¡Límite de almacenamiento alcanzado! Actualiza para obtener más."
+    }
+  }
+}

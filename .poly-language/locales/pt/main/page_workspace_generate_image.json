@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "title": "Proporção"
+  },
+  "empty": {
+    "description": "Use os melhores modelos de geração para criar imagens para fluxos de trabalho 3D",
+    "guide": "Crie sua primeira imagem!",
+    "title": "Crie sua primeira imagem!"
+  },
+  "guide": {
+    "step1_button": "Avançar",
+    "step1_desc": "Envie uma imagem, insira um prompt ou escolha um modelo de IA para obter melhores resultados em 3D.",
+    "step1_title": "Insira sua ideia",
+    "step2_button": "OK",
+    "step2_desc": "Modelos de geração diferentes produzem estilos e resultados diferentes",
+    "step2_title": "Escolha o modelo de geração"
+  },
+  "gallery": {
+    "audit_reject": "Falha na geração. A imagem enviada não atende às diretrizes de segurança do modelo.",
+    "edit_image": "Editar Imagem",
+    "generate_3d": "Gerar 3D",
+    "generation_failed": "Geração falhou. Seus créditos serão reembolsados automaticamente.",
+    "multi_views_to_3d": "Multivista para 3D",
+    "regenerate": "Gerar novamente"
+  },
+  "multi_view": {
+    "title": "Gerar multivisões"
+  },
+  "number": {
+    "title": "Número de imagens"
+  },
+  "prompt": {
+    "placeholder": "Use texto ou imagem de referência para gerar imagens, ou use modelos para diferentes fluxos de trabalho 3D"
+  },
+  "resolution": {
+    "title": "Resolução"
+  },
+  "submit": {
+    "generate": "Gerar Imagem"
+  },
+  "template": {
+    "description": "Templates",
+    "more": "Mais templates",
+    "tag": {
+      "3d_printing": "Impressão 3D",
+      "game": "Jogo",
+      "style": "Estilizado"
+    },
+    "template_description": {
+      "3d_enhance": "Usa estilo 3D para aumentar a profundidade da imagem e obter melhores resultados em 3D\nMelhor com:\nNano Banana, usar imagem de referência",
+      "asset_extraction": "Separa os elementos da cena para montar cenas 3D com mais rapidez\nMelhor com:\nNano Banana 2, usar imagem de referência, 16:9, Malha Smart",
+      "character_completion": "Completa as partes ausentes para restaurar o personagem por inteiro\nMelhor com:\nNano Banana, usar imagem de referência",
+      "figure": "Converta sua foto em um caráter de figura estilizada\nMelhor com:\nNano Banana 2, Referência de Imagem, Modelo HD",
+      "head_extraction": "Usado para restauração detalhada do rosto\nMelhor com:\nNano Banana, proporção 1:1, Referência de Imagem",
+      "print_clay": "Otimiza para um estilo de modelo branco com alto contraste, melhorando a precisão da impressão 3D\nMelhor com:\nNano Banana 2, Referência de Imagem, Modelo HD",
+      "t_pose": "Converte o personagem em uma pose T padrão para facilitar rigging e animação\nMelhor com:\nNano Banana, proporção 1:1, Malha Smart",
+      "variants": "Gera variações no mesmo estilo para explorar ideias criativas\nMelhor com:\nNano Banana 2, Referência por texto/imagem"
+    },
+    "template_title": {
+      "3d_enhance": "Estilo 3D",
+      "asset_extraction": "Separar cena",
+      "character_completion": "Completar personagem",
+      "figure": "Foto para figure",
+      "head_extraction": "Escultura da cabeça",
+      "print_clay": "Molde cinza",
+      "t_pose": "Pose T",
+      "variants": "Variações do mesmo estilo"
+    },
+    "title": "Template"
+  },
+  "title": "Gerar imagem",
+  "version": {
+    "title": "Сгенерировать модель",
+    "upgrade": "Atualize para obter 20 gerações de imagem grátis por dia",
+    "upgrade_advanced": "Atualize para 20 gerações grátis por dia e até 80% de economia em Créditos",
+    "upgrade_basic": "Atualize para desbloquear os modelos mais avançados",
+    "upgrade_starter_pro": "Atualize para desbloquear até 80% de economia em Créditos"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>텍스처 편집</highlight>을 시작하세요."
+    },
+    "pbr": {
+      "description": "모델에서 <highlight>사실적인 재질</highlight>을 생성합니다.",
+      "title": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>PBR 생성</highlight>을 시작하세요."
+    },
+    "upscale": {
+      "description": "<highlight>텍스처 디테일을 고해상도로 업스케일</highlight>하고 현재 머티리얼 특성을 유지합니다.",
+      "title": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>AI 텍스처 업스케일링</highlight>을 시작하세요."
+    }
+  },
+  "guide": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>텍스처 생성</highlight>을 시작하세요.",
+  "label": {
+    "style_mecha_pop": "메카 팝",
+    "style_title": "나만의 텍스처 스타일 만들기"
+  },
+  "placeholder": {
+    "magic_brush": "현재 시점에서 새로운 텍스처를 설명하세요",
+    "texture_gen": "이 모델에 생성할 텍스처를 설명하세요"
+  },
+  "tdk": {
+    "description": "3D 모델을 위한 최고의 AI 텍스처 생성기: 수동 페인팅 없이 상세한 PBR 재질 생성, 글로벌 텍스처 스타일 변환, 특정 영역 정밀 다시 칠하기 - Tripo Studio.",
+    "keywords": "tripo, ai 3d 모델 생성기, 3d 프린트 텍스처, 3d 텍스처, 3d 텍스처링, 3d 매직 브러시",
+    "title": "3D 모델 텍스처링 - 즉각적인 PBR 맵 및 스타일 변환, AI 기반 | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

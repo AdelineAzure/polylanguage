@@ -1,0 +1,72 @@
+{
+  "empty": {
+    "description": "Erstellen Sie sofort 3D-Modelle aus Bildern oder Text",
+    "title": "Bereit für ein neues 3D-Modell?"
+  },
+  "guide": "Erstellen Sie sofort hochwertige 3D-Modelle aus Bildern oder Text",
+  "label": {
+    "upload_batch_title": "Upload – bis zu 10"
+  },
+  "multi_view_tips": {
+    "title": "Modell aus Mehrfachansichten"
+  },
+  "no_image": {
+    "create_with_ai": "Mit KI erstellen",
+    "hint": "Kein Bild?"
+  },
+  "placeholder": {
+    "text_to_model": "Beschreiben Sie, was Sie in 3D erstellen möchten…"
+  },
+  "prompt": {
+    "image_list": [
+      "Rendern Sie das Hauptobjekt aus einer direkten Vorderansicht mit minimaler Verzerrung.",
+      "Entfernen Sie [unerwünschtes Objekt und ungefähre Position beschreiben] aus dem Bild und rekonstruieren Sie die Hintergrunddetails auf natürliche Weise.",
+      "Verwandeln Sie die reale Figur in eine stilisierte 3D-Cartoon-Version, wobei Gesichtsstruktur, Körperproportionen und Volumen erhalten bleiben. Verwenden Sie gleichmäßige Beleuchtung, minimale Schatten und betonen Sie vereinfachte Formen sowie eine saubere Geometrie, die für die 3D-Modellierung geeignet ist.",
+      "Machen Sie aus dem blauen Schal der Frau einen grünen Schal."
+    ],
+    "text_list": [
+      "Ein kunstvoll geschnitzter Thronsessel aus Holz",
+      "Süße Figur im Anime-Stil mit katzenähnlichen Ohren in einem Roboter-Outfit.",
+      "Ein Haus aus Süßigkeiten, Keksen und Pralinen.",
+      "Goldenes Modell einer skelettartigen Meereskreatur mit stacheligen Flossen.",
+      "Handbemalte Schneemannhaus-Skulptur aus Keramik mit einem kleinen Schneemann und einer Kiefer.",
+      "Eine dreistöckige Hochzeitstorte mit komplizierten Schnitzereien kleiner menschlicher Figuren und zarten Blumendekorationen.",
+      "Eine farbenfrohe Qualle mit schillernden Mustern und langen, fließenden Tentakeln.",
+      "Ein fliegender Kolibri mit irisierendem blauem, violettem und grünem Gefieder.",
+      "Gotische Kathedrale, Vorderansicht, detaillierte Struktur, klare Silhouette.",
+      "Fantasy-Schwert, Seitenansicht, klare Silhouette.",
+      "Marmorstatue eines Ritters in voller Rüstung.",
+      "Ein Dackel, der auf einem Hocker steht."
+    ]
+  },
+  "smart_low_poly_upgrade_hint": "Smart Low Poly wurde zu Smart Mesh aktualisiert. Jetzt ausprobieren →",
+  "smart_mesh_empty": {
+    "description": "Echtzeit-Mesh-Bearbeitung – Demnächst verfügbar",
+    "title": "Erzeugen Sie in Sekundenschnelle topo-bereite Meshes!"
+  },
+  "tdk": {
+    "description": "Kostenlose 3D-Modellierungssoftware – verwandeln Sie Text und Bilder einfach und professionell in 3D. Erstellen Sie 3D-Modelle aus Einzelbildern, Stapelverarbeitung oder Mehrfachansichten mit dem besten KI-3D-Generator.",
+    "keywords": "tripo, ki 3d modell generator, ki 3d modellierung, bild zu 3d modell, text zu 3d modell",
+    "title": "3D-Modell generieren - Bild und Text zu 3D: Sofort, Professionell, Kostenlos | Tripo Studio"
+  },
+  "texture_entry": {
+    "first_gen_tip1": "Erneut versuchen für bessere Ergebnisse ",
+    "first_gen_tip2": "oder weiter zur Textur"
+  },
+  "trial_activate_banner": "Generieren, um Ihre 24-Stunden-Testphase zu starten",
+  "trial_countdown": "Testphase endet in {countdown}",
+  "trial_ends_in": "Testphase endet in",
+  "upload": {
+    "batch_image_description": "JPG, PNG, WEBP\nGröße ≤ {size} MB",
+    "image_description": "JPG, PNG, WEBP\nGröße ≤ {size} MB"
+  },
+  "version_announcement": {
+    "description": "Hochpräzise Rekonstruktion von Geometrie und Texturen – von komplexen Strukturen bis hin zu feinsten Oberflächendetails.",
+    "title": "Vorstellung von Tripo v3.1: Mehr als nur Form – Jedes Detail erfassen"
+  },
+  "version": {
+    "v2_5": "v2.5 – Legacy",
+    "v3_0": "v3.0 – Schnell & Ausgewogen",
+    "v3_1": "v3.1 – Beste Qualität"
+  }
+}

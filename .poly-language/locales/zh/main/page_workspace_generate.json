@@ -1,0 +1,72 @@
+{
+  "empty": {
+    "description": "使用图片或文字 一键生成3D模型",
+    "title": "准备好创造新的 3D 模型了吗？"
+  },
+  "guide": "从图片或文字，一键生成高质量 3D 模型",
+  "label": {
+    "upload_batch_title": "最多上传10张"
+  },
+  "multi_view_tips": {
+    "title": "多视图生成模型"
+  },
+  "no_image": {
+    "create_with_ai": "用 AI 生成",
+    "hint": "没有图片？"
+  },
+  "placeholder": {
+    "text_to_model": "描述你想生成的模型..."
+  },
+  "prompt": {
+    "image_list": [
+      "以正面视角渲染主要物体，尽量减少变形。",
+      "从图像中移除【请描述不需要的物体及其大致位置】，并重建背景细节。",
+      "将真实人物转化为风格化的 3D 卡通版本，保留面部结构、身体比例和体积。使用均匀光照、最小阴影，突出适用于 3D 建模的简洁形状和干净结构。",
+      "将女人的蓝色围巾改为绿色围巾。"
+    ],
+    "text_list": [
+      "一把精雕细琢的木质座椅",
+      "一个可爱的猫耳动漫风角色，身穿爱心主题服装",
+      "一座由糖果、饼干和巧克力组成的房子",
+      "金色海洋生物骨骼模型",
+      "手绘陶瓷雪人小屋雕塑，带一个小雪人和一棵松树",
+      "上面雕刻有小人和精致花饰的三层结婚蛋糕",
+      "一只色彩斑斓、拥有绚丽图案和长长的触手的水母",
+      "一只羽毛呈蓝紫绿彩虹色的蜂鸟在飞行",
+      "哥特式教堂，正面视角，结构细致，轮廓清晰",
+      "奇幻冒险风格的宝剑，侧面视角，轮廓清晰",
+      "全身穿戴盔甲的大理石骑士雕像",
+      "一只腊肠犬站在凳子上"
+    ]
+  },
+  "smart_low_poly_upgrade_hint": "智能低模已升级为智能网格，立即体验 →",
+  "smart_mesh_empty": {
+    "description": "实时网格编辑即将上线",
+    "title": "极速生成专业级拓扑网格！"
+  },
+  "tdk": {
+    "description": "免费的 3D 建模软件：让文字与图片轻松生成专业级 3D。支持单张、批量、多视角图片，一键生成 3D 模型。",
+    "keywords": "tripo，ai 3d 模型生成器，ai 3d 建模，图片转 3d 模型，文字转 3d 模型",
+    "title": "生成 3D 模型——图片 / 文本转 3D：快速、专业、免费 | Tripo Studio"
+  },
+  "texture_entry": {
+    "first_gen_tip1": "重试以获得更好的结果 ",
+    "first_gen_tip2": "或继续添加纹理"
+  },
+  "trial_activate_banner": "生成以开启你的 24 小时试用",
+  "trial_countdown": "试用将在 {countdown} 后结束",
+  "trial_ends_in": "试用结束于",
+  "upload": {
+    "batch_image_description": "JPG,PNG,WEBP\n图片大小 ≤ {size}MB",
+    "image_description": "JPG,PNG,WEBP\n图片大小 ≤ {size}MB"
+  },
+  "version_announcement": {
+    "description": "高保真几何与纹理重建——从复杂结构到最细微的表面细节。",
+    "title": "Tripo v3.1 全新发布：不止于形状，捕捉每一个细节"
+  },
+  "version": {
+    "v2_5": "v2.5 – 经典版本",
+    "v3_0": "v3.0 – 快速且均衡",
+    "v3_1": "v3.1 – 最高质量"
+  }
+}

@@ -40,6 +40,46 @@ export interface TermMatch extends ResolvedTermItem {
   score: number;
 }
 
+export interface FolderOperationSnapshot {
+  kind: 'import' | 'export';
+  localeCode?: string;
+  entries: Array<{
+    path: string;
+    beforeExists: boolean;
+    beforeContent: unknown;
+  }>;
+}
+
+export interface AiPromptSlotValue {
+  token: string;
+  label: string;
+  value: string;
+}
+
+export interface AiChatHistoryDetail {
+  kind: 'chat' | 'alternatives';
+  title: string;
+  accountName: string;
+  providerLabel: string;
+  model: string;
+  promptTitle: string;
+  sourceLocale: string;
+  targetLocale: string;
+  selectedRowIds: string[];
+  selectedEntryCount: number;
+  selectedEntriesSummary: string;
+  selectedTermsSummary: string;
+  slotValues: AiPromptSlotValue[];
+  baseSystemPrompt: string;
+  presetSystemPrompt: string;
+  systemPrompt: string;
+  userPrompt: string;
+  question: string;
+  answer: string;
+  notes?: string;
+  alternatives?: string[];
+}
+
 export interface HistoryItem {
   id: string;
   type:
@@ -55,17 +95,30 @@ export interface HistoryItem {
   createdAt: string;
   rowId?: string;
   filePath?: string;
-  targetValue?: string;
   sourceValue?: string;
+  targetValue?: string;
+  previousSourceValue?: string;
+  previousTargetValue?: string;
+  sourceLocaleCode?: string;
+  targetLocaleCode?: string;
+  previousStatus?: TranslationStatus;
+  nextStatus?: TranslationStatus;
+  folderSnapshot?: FolderOperationSnapshot;
+  aiChatDetail?: AiChatHistoryDetail;
 }
 
 export interface AiAccount {
   id: string;
+  providerId: string;
   name: string;
   baseUrl: string;
   apiKey: string;
   model: string;
   systemPrompt: string;
+  chatDefaultPrompt: string;
+  chatShorterPrompt: string;
+  chatOfficialPrompt: string;
+  chatFriendlyPrompt: string;
 }
 
 export interface PromptDraft {
@@ -74,6 +127,7 @@ export interface PromptDraft {
   systemPrompt: string;
   userPrompt: string;
   matchedTerms: TermMatch[];
+  slotValues?: Record<string, string>;
 }
 
 export interface WorkspaceState {
@@ -81,6 +135,7 @@ export interface WorkspaceState {
   sourceLocale: string;
   targetLocale: string;
   customLanguages: LanguageOption[];
+  languageOrder?: string[];
   lastUploadLocale?: string;
   fileMappings?: Record<string, string>;
   sourceFolderName: string;

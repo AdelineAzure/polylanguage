@@ -1,0 +1,21 @@
+{
+  "confirm": {
+    "batch_delete": "¿Eliminar {count} recursos? Esta acción no se puede deshacer.",
+    "delete": "Los recursos eliminados no se pueden restaurar. ¿Confirmar la eliminación de los recursos seleccionados?"
+  },
+  "empty": {
+    "description": "No tienes recursos en este momento"
+  },
+  "image_empty": {
+    "action": "Generar Imagen",
+    "description": "No tienes recursos de imagen en este momento"
+  },
+  "label": {
+    "upload_description": "OBJ, FBX, STL, GLB\nTamaño ≤150MB"
+  },
+  "tdk": {
+    "description": "Visualiza todos tus modelos 3D creados y coleccionados en el mejor generador de modelos 3D: edita y descarga gratis activos 3D para juegos, cine, impresión 3D, etc.",
+    "keywords": "gestión de recursos 3D, modelos 3D generados por IA, biblioteca de modelos 3D, modelos sin textura, modelos con textura, modelos con esqueleto, almacenamiento de recursos, mejorar plan",
+    "title": "Mis Activos: visualiza y gestiona todos tus modelos 3D para editar y descargar | Tripo Studio"
+  }
+}

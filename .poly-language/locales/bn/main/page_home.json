@@ -1,0 +1,53 @@
+{
+  "description": "",
+  "hero": {
+    "hd_description": "",
+    "sm_description": ""
+  },
+  "image_list": {
+    "dragon_creature": "",
+    "golden_miner": "",
+    "sacred_tower": "",
+    "witch_figurine": "",
+    "wooden_chair": ""
+  },
+  "label": {
+    "prompt_image": "",
+    "prompt_text": "",
+    "prompt_text_with_image": ""
+  },
+  "placeholder": {
+    "generate": ""
+  },
+  "prompt": {
+    "image_list": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "text_list": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "tdk": {
+    "description": "",
+    "keywords": "",
+    "title": ""
+  }
+}

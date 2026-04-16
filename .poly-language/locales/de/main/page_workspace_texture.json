@@ -1,0 +1,33 @@
+{
+  "empty": {
+    "magic_brush": {
+      "title": "<highlight>Wählen Sie</highlight> ein Modell aus den Assets auf der rechten Seite aus oder <highlight>laden Sie</highlight> ein eigenes für die <highlight>Texturbearbeitung</highlight> hoch."
+    },
+    "pbr": {
+      "description": "Generieren Sie <highlight>realistische Materialien</highlight> aus Ihrem Modell.",
+      "title": "<highlight>Wählen Sie</highlight> ein Modell aus den Assets auf der rechten Seite aus oder <highlight>laden Sie</highlight> ein eigenes für die <highlight>PBR-Generierung</highlight> hoch."
+    },
+    "upscale": {
+      "description": "<highlight>Verbessern Sie die Texturdetails</highlight> basierend auf den Eigenschaften des aktuellen Materials.",
+      "title": "<highlight>Wählen Sie</highlight> ein Modell aus den Assets auf der rechten Seite aus oder <highlight>laden Sie</highlight> ein eigenes für <highlight>KI-Textur-Upscaling</highlight> hoch."
+    }
+  },
+  "guide": "<highlight>Wählen Sie</highlight> ein Modell aus den Assets auf der rechten Seite aus oder <highlight>laden Sie</highlight> ein eigenes für die <highlight>Texturgenerierung</highlight> hoch.",
+  "label": {
+    "style_mecha_pop": "Mechasch-Pop",
+    "style_title": "Erstellen Sie Ihren eigenen Texturstil"
+  },
+  "placeholder": {
+    "magic_brush": "Beschreibe die neue Textur aus der aktuellen Ansicht",
+    "texture_gen": "Beschreiben Sie die Textur, die Sie für dieses Modell generieren möchten"
+  },
+  "tdk": {
+    "description": "Bester KI-Texturgenerator für 3D-Modelle: Überspringen Sie die manuelle Malerei, generieren Sie detailliertes PBR-Material, global texture style transfers, repaint bestimmte Bereiche mit Präzision - Tripo Studio.",
+    "keywords": "tripo, ai 3d Model Generator, 3d Print Textur, 3d Texturen, 3d Print Textur, 3d Textur, 3d magic brush",
+    "title": "Texturing 3D Model - Instant PBR Maps & Style Transfers, KI-powered | Tripo Studio"
+  },
+  "version": {
+    "v2_5": "Tripo v2.5",
+    "v3_0": "Tripo v3.0"
+  }
+}

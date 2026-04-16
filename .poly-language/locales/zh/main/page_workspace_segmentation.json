@@ -1,0 +1,18 @@
+{
+  "empty": {
+    "completion": {
+      "description": "自动<highlight>补全</highlight>已分割模型。",
+      "title": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行<highlight>部件补全</highlight>"
+    },
+    "segment": {
+      "description": "自动<highlight>拆分</highlight>模型，让每个部件都可编辑。",
+      "title": "从右侧资产中<highlight>选择</highlight>一个模型，或<highlight>上传</highlight>您自己的模型进行<highlight>部件拆分</highlight>"
+    }
+  },
+  "guide": "将您的模型拆分为可编辑的部件。",
+  "tdk": {
+    "description": "自动检测并拆分任何 3D 模型的部件：为 3D 创作、编辑、纹理贴图和骨骼绑定进行分割。比以往更快速、更整洁。- Tripo Studio。",
+    "keywords": "tripo, ai 3d 模型生成器, 3d 建模, 最佳分割模型, 3d 模型分割",
+    "title": "3D 分割工具 - 快速、准确、可扩展的 3D 分割，AI 驱动 | Tripo Studio"
+  }
+}

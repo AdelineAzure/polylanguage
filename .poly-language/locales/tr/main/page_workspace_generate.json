@@ -1,0 +1,72 @@
+{
+  "empty": {
+    "description": "Instantly generate 3D from image or text",
+    "title": "Ready For A New 3D Model?"
+  },
+  "guide": "Instantly generate high-quality 3D models from image or text",
+  "label": {
+    "upload_batch_title": "Upload — up to 10"
+  },
+  "multi_view_tips": {
+    "title": "Multi-view Images to Model"
+  },
+  "no_image": {
+    "create_with_ai": "Create with AI",
+    "hint": "No image?"
+  },
+  "placeholder": {
+    "text_to_model": "Describe what you want to create in 3D…"
+  },
+  "prompt": {
+    "image_list": [
+      "Render the main object from a direct front-facing perspective with minimal distortion.",
+      "Remove the [describe the unwanted object and its approximate location] from the image, naturally reconstruct the background details",
+      "Transform the real character into a stylized 3D cartoon version, preserving facial structure, body proportions, and volume. Use uniform lighting, minimal shadows, and emphasize simplified forms and clean geometry suitable for 3D modeling.",
+      "Make the woman’s blue scarf into a green scarf."
+    ],
+    "text_list": [
+      "An ornate carved wooden throne chair",
+      "Cute anime-style character with cat-like ears wearing robotic-themed outfit.",
+      "A house made of candy, cookies and chocolates.",
+      "Golden skeletal marine creature model with spiny fins.",
+      "Hand-painted ceramic snowman house sculpture with a small snowman and a pine tree.",
+      "A three-tiered wedding cake with intricate carvings of small human figures and delicate floral decorations",
+      "A colorful jellyfish with dazzling patterns and long flowing tentacles.",
+      "A flying hummingbird with iridescent blue, purple, and green plumage.",
+      "Gothic cathedral, front view, detailed structure, clear silhouette.",
+      "Fantasy sword, side view, clean silhouette.",
+      "Marble statue of a knight, full armor.",
+      "A dachshund standing on a stool."
+    ]
+  },
+  "smart_low_poly_upgrade_hint": "Smart Low Poly has been upgraded to Smart Mesh. Try it now →",
+  "smart_mesh_empty": {
+    "description": "Realtime Mesh Editing - Coming Soon",
+    "title": "Generate Topo-Ready Mesh in Seconds!"
+  },
+  "tdk": {
+    "description": "Free 3D modeling software — turn text and images into 3D easily and professionally. Create 3D models from single, batch, or multi-view images with the best AI 3D generator.",
+    "keywords": "tripo, ai 3d model generator, ai 3d modeling, image to 3d model, text to 3d model",
+    "title": "Generate 3D Model - Image and Text to 3D: Instant, Professional, Free | Tripo Studio"
+  },
+  "texture_entry": {
+    "first_gen_tip1": "Retry for better results ",
+    "first_gen_tip2": "or proceed to Texture"
+  },
+  "trial_activate_banner": "Generate to start your 24h trial",
+  "trial_countdown": "Trial ends in {countdown}",
+  "trial_ends_in": "Trial ends in",
+  "upload": {
+    "batch_image_description": "JPG,PNG,WEBP\nSize ≤ {size}MB",
+    "image_description": "JPG,PNG,WEBP\nSize ≤ {size}MB"
+  },
+  "version_announcement": {
+    "description": "High-fidelity reconstruction of geometry and textures — from complex structures to the finest surface details.",
+    "title": "Introducing Tripo v3.1: More Than Shape — Capture Every Detail"
+  },
+  "version": {
+    "v2_5": "v2.5 – Legacy",
+    "v3_0": "v3.0 – Fast & Balanced",
+    "v3_1": "v3.1 – Best Quality"
+  }
+}

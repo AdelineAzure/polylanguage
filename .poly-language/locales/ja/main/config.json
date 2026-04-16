@@ -1,0 +1,1161 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "key": "generate_image",
+      "src": "/images/home/gen-image-ja.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "jump": true,
+      "src": "/images/home/blade-runner.webp"
+    },
+    {
+      "href": "https://www.instagram.com/reel/DWokftTjcy_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "jump": true,
+      "key": "challange",
+      "src": "/images/home/challenge.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "key": "low_poly",
+      "src": "/images/home/en.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "src": "/images/home/version3-1.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/blog/introducing-hd-model-v3-1",
+      "jump": true,
+      "src": "/images/home/tutorial.webp"
+    },
+    {
+      "href": "http://tripo3d.myshopify.com/",
+      "jump": true,
+      "src": "/images/home/shop.webp"
+    },
+    {
+      "href": "https://gamehub.tripo3d.ai/home",
+      "jump": true,
+      "src": "/images/home/game-hub.webp"
+    },
+    {
+      "href": "https://store.steampowered.com/app/4132610/DeGen_Rivals/",
+      "jump": true,
+      "src": "/images/home/demo-game.webp"
+    }
+  ],
+  "pricing": {
+    "discount": {
+      "annual": "期間限定：{percent}% OFF",
+      "annual2": "全員にプレゼント：{percent}% OFF",
+      "monthly": "初月 {unit}{amount}元 割引"
+    },
+    "faq": [
+      {
+        "answer": "クレジットはTripoの内部通貨です。モデルの生成や編集を行うたびに、モデルの複雑さと選択した機能に応じてシステムが対応するクレジットを消費します（具体的なルールについては、以下のクレジット価格表を参照してください）。すべてのサブスクリプションプランには月額固定のクレジット枠が含まれており、追加で必要な場合はいつでも必要に応じて追加クレジットを購入できます。",
+        "question": "Tripo AIのクレジットはどのように機能しますか？"
+      },
+      {
+        "answer": "はい。無料プランを提供しており、新規ユーザーは無料クレジットを受け取って、AI 3D生成をコストゼロで体験できます。体験後、有料プランにアップグレードしてさらに多くの機能を利用することができます。",
+        "question": "Tripo AIを無料で使用できますか？"
+      },
+      {
+        "answer": "アカウント設定からいつでもTripo AIのサブスクリプションをアップグレードでき、新しいプランはすぐに適用されます。",
+        "question": "サブスクリプションプランをアップグレードするにはどうすればよいですか？"
+      },
+      {
+        "answer": "ログイン後、右上隅のクレジット残高をクリックします。「メンバーシップ（Membership）」タブに切り替えて、「マイプラン（My Plan）」を見つけます。「...」メニューをクリックして、サブスクリプションを管理またはキャンセルできます。さらにサポートが必要な場合は、support@tripo3d.ai までご連絡ください。",
+        "question": "サブスクリプションをキャンセルするにはどうすればよいですか？"
+      },
+      {
+        "answer": "返金ルール：\n\n1. 返金申請が可能な場合（以下の条件をすべて満たす必要があります）：\n· 誤操作による購入；\n· 購入日から24時間以内に申請が提出されていること；\n· クレジット（credits）の消費またはサービスの利用が一切ないこと。\n\n2. その他の返金可能な場合：\n当社の製品またはサービスが、公式サイトに掲載されている利用規約およびポリシー（Terms & Policy）に適合していない場合も、返金を申請することができます。\n\n3. 返金申請方法：\n返金をご希望の場合は、カスタマーサポートのメールアドレス：📧 support@tripo3d.ai までご連絡ください。その際、以下の情報をご提供ください。審査後、できるだけ早く返信いたします：\n· アカウントのメールアドレス；\n· 注文番号 / 請求書番号（支払い確認メールで確認できます）；\n· 返金の理由を簡単に説明してください（誤操作による購入、サービスが関連する規約に適合していないなど）。\n\n4. 重要事項：\n返金申請は、適用される法律および規制、ならびに第三者決済プラットフォームのルールに基づいて審査されます。場合によっては、返金に対応できないことがあります。返金処理が完了した後は、取り消しや復元はできません。",
+        "question": "返金を申請することはできますか？"
+      },
+      {
+        "answer": "Tripo AIは主要なクレジットカードおよびデビットカード（Visa、Mastercard、American Expressなど）を受け付けています。チェックアウト時に利用可能なオプションが表示されます。",
+        "question": "Tripo AIはどの支払い方法をサポートしていますか？"
+      },
+      {
+        "answer": "Tripo AIは、信頼性が高くPCIに準拠した決済プロバイダーを通じてすべての支払いを処理しており、お客様のクレジットカードの完全な詳細情報をサーバーに保存することは決してありません。",
+        "question": "Tripo AIは支払い情報の安全性をどのように確保していますか？"
+      },
+      {
+        "answer": "請求ページで請求書と領収書を表示してダウンロードできます。カスタマイズされた領収書が必要な場合は、support@tripo3d.ai までご連絡ください。",
+        "question": "領収書を取得するにはどうすればよいですか？"
+      },
+      {
+        "answer": "AI 3Dモデリングを初めて試す場合は、無料プランから始めることができます。商用利用、プライベートアセット、より高品質な出力が必要な場合は、使用量と制作ニーズに応じて、プロフェッショナル（Professional）、アドバンス（Advanced）、またはプレミアム（Premium）にアップグレードしてください。\n1. プロフェッショナル（Professional） — 個人の3Dクリエイターに最適\n個人クリエイター向けで、個人プロジェクトや実験のためのAI 3D生成の入門に最適です。\n2. アドバンス（Advanced） — 3Dパワーユーザーに最適\n日々のクリエイティブワークフローの一部としてAI 3D生成に依存しているヘビーユーザー向けに設計されています。\n3. プレミアム（Premium） — 3Dプロフェッショナルおよびチームに最適\n3Dコンテンツを大規模に制作するプロのクリエイター、スタジオ、エージェンシー、チーム向けに構築されています。",
+        "question": "どのTripo AIプランが私に適していますか？"
+      },
+      {
+        "answer": "大量生成やチームアクセスが必要な場合、当社のエンタープライズプランでお客様のニーズを満たすことができます。スケーラブルなオプションの詳細については、business@tripo3d.ai までお問い合わせください。",
+        "question": "APIまたはエンタープライズプランで規模を拡大したいですか？"
+      }
+    ],
+    "plans": {
+      "plan-adv": {
+        "detail1": "<highlight>15</highlight> 同時実行タスク",
+        "detail2": "マルチビューおよびバッチ生成",
+        "detail3": "ワンクリックでパーツモデル生成",
+        "detail4": "パーツ分割と補完",
+        "detail5": "スマートローポリ",
+        "detail6": "1モデルにつき <highlight>10</highlight> 回まで無料リトライ",
+        "detail7": "最優先の待機列優先度",
+        "detail8": "非公開モデル、商用利用可能",
+        "detail9": "超高精度ジオメトリ",
+        "exclusive1": "<highlight>1</highlight> 回無料のプロリファイン (Pro Refine)",
+        "exclusive2": "履歴保存期間 <highlight>30日間</highlight>",
+        "exclusive3": "<highlight>無制限</highlight> モデル保存可能",
+        "exclusive4": "<highlight>無制限</highlight> モデルダウンロード",
+        "exclusive5": "モデルの一括エクスポート",
+        "exclusive6": "スケルトン付きモデルのエクスポート",
+        "exclusive7": "すべての画像生成モデルをロック解除。すべての画像生成でクレジット割引",
+        "exclusive8": "さらに多くの限定機能を近日公開",
+        "exclusive9": "すべての画像生成モデルを解放し、生成料金が50%オフ",
+        "type": "アドバンス"
+      },
+      "plan-basic": {
+        "detail1": "<highlight>1</highlight> 同時実行タスク",
+        "detail2": "マルチビューおよびバッチ生成",
+        "detail3": "ワンクリックでパーツモデル生成",
+        "detail4": "パーツ分割と補完",
+        "detail5": "スマートローポリ",
+        "detail6": "モデルごとの無料リトライ",
+        "detail7": "通常レベルの待機列優先度",
+        "detail8": "公開モデル、CC BY 4.0 ライセンス",
+        "detail9": "Tripo v3.0 Ultra でのお試し生成 <highlight>1</highlight> 回",
+        "detail_image_gen": "一部の画像生成モデルが利用可能",
+        "exclusive1": "無料のプロリファイン (Pro Refine)",
+        "exclusive2": "履歴保存期間 <highlight>1日間</highlight>",
+        "exclusive3": "<highlight>20</highlight> モデル保存可能",
+        "exclusive4": "<highlight>制限付き</highlight>のモデルダウンロード（v2.5モデルは月間最大15件まで）",
+        "exclusive5": "モデルの一括エクスポート",
+        "exclusive6": "スケルトン付きモデルのエクスポート",
+        "exclusive7": "すべての画像生成モデルをロック解除。すべての画像生成でクレジット割引",
+        "exclusive8": "さらに多くの限定機能を近日公開",
+        "type": "ベーシック"
+      },
+      "plan-pre": {
+        "detail1": "<highlight>20</highlight> 同時実行タスク",
+        "detail2": "マルチビューおよびバッチ生成",
+        "detail3": "ワンクリックでパーツモデル生成",
+        "detail4": "パーツ分割と補完",
+        "detail5": "スマートローポリ",
+        "detail6": "1モデルにつき <highlight>無制限</highlight> の無料リトライ",
+        "detail7": "最優先の待機列優先度",
+        "detail8": "非公開モデル、商用利用可能",
+        "detail9": "超高精度ジオメトリ",
+        "exclusive1": "<highlight>3</highlight> 回無料のプロリファイン (Pro Refine)",
+        "exclusive2": "履歴の <highlight>永久</highlight> 保存",
+        "exclusive3": "<highlight>無制限</highlight> にモデル保存可能",
+        "exclusive4": "<highlight>無制限</highlight> モデルダウンロード",
+        "exclusive5": "モデルの一括エクスポート",
+        "exclusive6": "スケルトン付きモデルのエクスポート",
+        "exclusive7": "すべての画像生成モデルをロック解除。すべての画像生成でクレジット割引",
+        "exclusive8": "さらに多くの限定機能を近日公開",
+        "exclusive9": "すべての画像生成モデルを解放し、生成料金が80%オフ、さらに毎日最初の20枚が無料",
+        "type": "プレミアム"
+      },
+      "plan-pro": {
+        "detail1": "<highlight>10</highlight> 同時実行タスク",
+        "detail2": "マルチビューおよびバッチ生成",
+        "detail3": "ワンクリックでパーツモデル生成",
+        "detail4": "パーツ分割と補完",
+        "detail5": "スマートローポリ",
+        "detail6": "1モデルにつき <highlight>3</highlight> 回まで無料リトライ",
+        "detail7": "最優先の待機列優先度",
+        "detail8": "非公開モデル、商用利用可能",
+        "detail9": "超高精度ジオメトリ",
+        "exclusive1": "無料のプロリファイン (Pro Refine)",
+        "exclusive2": "履歴保存期間 <highlight>7日間</highlight>",
+        "exclusive3": "<highlight>無制限</highlight> モデル保存可能",
+        "exclusive4": "<highlight>無制限</highlight> モデルダウンロード",
+        "exclusive5": "モデルの一括エクスポート",
+        "exclusive6": "スケルトン付きモデルのエクスポート",
+        "exclusive7": "すべての画像生成モデルをロック解除",
+        "exclusive8": "さらに多くの限定機能を近日公開",
+        "exclusive9": "すべての画像生成モデルを解放",
+        "type": "プロフェッショナル"
+      },
+      "plan-starter": {
+        "detail1": "<highlight>3</highlight> 同時実行タスク",
+        "detail2": "マルチビューおよびバッチ生成",
+        "detail3": "ワンクリックでパーツモデル生成",
+        "detail4": "パーツ分割と補完",
+        "detail5": "スマートローポリ",
+        "detail6": "1モデルにつき <highlight>1</highlight> 回まで無料リトライ",
+        "detail7": "中程度の待機列優先度",
+        "detail8": "非公開モデル、商用利用可能",
+        "detail9": "超高精度ジオメトリ",
+        "exclusive1": "無料のプロリファイン (Pro Refine)",
+        "exclusive2": "履歴保存期間 <highlight>3日間</highlight>",
+        "exclusive3": "<highlight>無制限</highlight> モデル保存可能",
+        "exclusive4": "<highlight>45</highlight> 回モデルダウンロード",
+        "exclusive5": "モデルの一括エクスポート",
+        "exclusive6": "スケルトン付きモデルのエクスポート",
+        "exclusive7": "すべての画像生成モデルをロック解除",
+        "exclusive8": "さらに多くの限定機能を近日公開",
+        "exclusive9": "すべての画像生成モデルを解放",
+        "type": "スターター"
+      }
+    }
+  },
+  "retarget": {
+    "animation": {
+      "aquatic": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/aquatic/march.webp",
+          "label": "行進",
+          "tag": [
+          "基本"
+          ],
+          "type": "preset:aquatic:march"
+        }
+      ],
+      "biped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/afraid.avif",
+          "label": "恐れる",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:afraid"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/agree.avif",
+          "label": "同意する",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:agree"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_01.avif",
+          "label": "怒る_01",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:angry_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_02.avif",
+          "label": "怒る_02",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:angry_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_03.avif",
+          "label": "怒る_03",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:angry_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/basketball_shot.avif",
+          "label": "バスケのシュート",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:basketball_shot"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/bow.avif",
+          "label": "お辞儀",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:bow"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_01.avif",
+          "label": "ボクシング_01",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:box_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_02.avif",
+          "label": "ボクシング_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:box_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_03.avif",
+          "label": "ボクシング_03",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:box_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cast_a_spell.avif",
+          "label": "呪文を唱える",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:cast_a_spell"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cheer.avif",
+          "label": "応援する",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:cheer"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/chop.avif",
+          "label": "切りつける",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:chop"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/clap.avif",
+          "label": "拍手",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:clap"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/climb.avif",
+          "label": "登る",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:climb"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_01.avif",
+          "label": "不平を言う_01",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:complain_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_02.avif",
+          "label": "不平を言う_02",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:complain_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/crossover_dribble.avif",
+          "label": "クロスオーバー・ドリブル",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:crossover_dribble"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cry.avif",
+          "label": "泣く",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:cry"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_01.avif",
+          "label": "ダンス_01",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dance_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_02.avif",
+          "label": "ダンス_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dance_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_03.avif",
+          "label": "ダンス_03",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dance_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_04.avif",
+          "label": "ダンス_04",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dance_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_05.avif",
+          "label": "ダンス_05",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dance_05"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_06.avif",
+          "label": "ダンス_06",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dance_06"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_02.avif",
+          "label": "敗北",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:defeat_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_03.avif",
+          "label": "敗北_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:defeat_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/depressed.avif",
+          "label": "意気消沈",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:depressed"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dig.avif",
+          "label": "掘る",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:dig"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dive.avif",
+          "label": "ダイブ",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dive"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dribble.avif",
+          "label": "ドリブル",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:dribble"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fall.avif",
+          "label": "転倒",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:fall"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fire.avif",
+          "label": "発射",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:fire"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_01.avif",
+          "label": "逃走_01",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:flee_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_02.avif",
+          "label": "逃走_02",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:flee_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flip.avif",
+          "label": "宙返り",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:flip"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fold_arms.avif",
+          "label": "腕を組む",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:fold_arms"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_catch.avif",
+          "label": "フットボール・キャッチ",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:football_catch"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_save.avif",
+          "label": "フットボール・セーブ",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:football_save"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_pass.avif",
+          "label": "フットボール・パス",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:football_pass"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/freaky.avif",
+          "label": "奇妙な動き",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:freaky"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frightened.avif",
+          "label": "怯える",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:frightened"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_01.avif",
+          "label": "フロントキック_01",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:front_kick_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_02.avif",
+          "label": "フロントキック_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:front_kick_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_01.avif",
+          "label": "苛立ち_01",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:frustrated_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_02.avif",
+          "label": "苛立ち_02",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:frustrated_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_01.avif",
+          "label": "挨拶_01",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:greet_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_02.avif",
+          "label": "挨拶_02",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:greet_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_03.avif",
+          "label": "挨拶_03",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:greet_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_04.avif",
+          "label": "挨拶_04",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:greet_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/heart_pose.avif",
+          "label": "ハートのポーズ",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:heart_pose"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_01.avif",
+          "label": "ボディへの打撃_01",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:hit_to_body_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_02.avif",
+          "label": "ボディへの打撃_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:hit_to_body_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_head.avif",
+          "label": "頭部への打撃",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:hit_to_head"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_side.avif",
+          "label": "横腹への打撃",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:hit_to_side"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_stomach.avif",
+          "label": "腹部への打撃",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:hit_to_stomach"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hug.avif",
+          "label": "ハグ",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:hug"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/idle.avif",
+          "label": "待機",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:idle"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_down.avif",
+          "label": "飛び降りる",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:jump_down"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump.avif",
+          "label": "ジャンプ",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:jump"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_01.avif",
+          "label": "縄跳び_01",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:jump_rope_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_02.avif",
+          "label": "縄跳び_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:jump_rope_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_01.avif",
+          "label": "笑う_01",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:laugh_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_02.avif",
+          "label": "笑う_02",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:laugh_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/lift_heavy.avif",
+          "label": "重い物を持ち上げる",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:lift_heavy"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/look_around.avif",
+          "label": "辺りを見回す",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:look_around"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_01.avif",
+          "label": "電話をかける_01",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:make_a_call_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_02.avif",
+          "label": "電話をかける_02",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:make_a_call_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/pitch_baseball.avif",
+          "label": "野球の投球",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:pitch_baseball"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_mobile_game.avif",
+          "label": "スマホゲームをする",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:play_mobile_game"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_video_game.avif",
+          "label": "ビデオゲームをする",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:play_video_game"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/press-up.avif",
+          "label": "腕立て伏せ",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:press-up"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run_upstairs.avif",
+          "label": "階段を駆け上がる",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:run_upstairs"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run.avif",
+          "label": "走る",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:run"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_01.avif",
+          "label": "怖がる_01",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:scared_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_02.avif",
+          "label": "怖がる_02",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:scared_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scratch.avif",
+          "label": "ひっかく",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:scratch"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shoot.avif",
+          "label": "撃つ",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:shoot"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shovel.avif",
+          "label": "シャベルで掘る",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:shovel"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_01.avif",
+          "label": "歌う_01",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:sing_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_02.avif",
+          "label": "歌う_02",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:sing_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_03.avif",
+          "label": "歌う_03",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:sing_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_04.avif",
+          "label": "歌う_04",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:sing_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sit.avif",
+          "label": "座る",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:sit"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/slash.avif",
+          "label": "切り裂く",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:slash"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sob.avif",
+          "label": "すすり泣く",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:sob"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/standing_relax.avif",
+          "label": "リラックスして立つ",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:standing_relax"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/surf.avif",
+          "label": "サーフィン",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:surf"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swagger.avif",
+          "label": "威張って歩く",
+          "tag": [
+          "すべて",
+          "感情"
+          ],
+          "type": "preset:biped:swagger"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swim.avif",
+          "label": "泳ぐ",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:swim"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/turn.avif",
+          "label": "回転する",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:turn"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/volleyball.avif",
+          "label": "バレーボール",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:volleyball"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wait.avif",
+          "label": "待機",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:wait"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/walk.avif",
+          "label": "歩く",
+          "tag": [
+          "すべて",
+          "基本"
+          ],
+          "type": "preset:biped:walk"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/warm_up.avif",
+          "label": "準備運動",
+          "tag": [
+          "すべて",
+          "シーン別"
+          ],
+          "type": "preset:biped:warm_up"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_01.avif",
+          "label": "さよならの手を振る_01",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:wave_goodbye_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_02.avif",
+          "label": "さよならの手を振る_02",
+          "tag": [
+          "すべて",
+          "インタラクティブ"
+          ],
+          "type": "preset:biped:wave_goodbye_02"
+        }
+      ],
+      "hexapod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/hexapod/walk.webp",
+          "label": "歩く",
+          "tag": [
+          "基本"
+          ],
+          "type": "preset:hexapod:walk"
+        }
+      ],
+      "octopod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/octopod/walk.webp",
+          "label": "歩く",
+          "tag": [
+          "基本"
+          ],
+          "type": "preset:octopod:walk"
+        }
+      ],
+      "quadruped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/quadruped/walk.webp",
+          "label": "歩く",
+          "tag": [
+          "基本"
+          ],
+          "type": "preset:quadruped:walk"
+        }
+      ],
+      "serpentine": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/serpentine/march.webp",
+          "label": "行進",
+          "tag": [
+          "基本"
+          ],
+          "type": "preset:serpentine:march"
+        }
+      ]
+    },
+    "tag": {
+      "aquatic": [
+        "基本"
+      ],
+      "biped": [
+        "すべて",
+        "基本",
+        "インタラクティブ",
+        "シーン別",
+        "感情"
+      ],
+      "hexapod": [
+        "基本"
+      ],
+      "octopod": [
+        "基本"
+      ],
+      "quadruped": [
+        "基本"
+      ],
+      "serpentine": [
+        "基本"
+      ]
+    }
+  }
+}

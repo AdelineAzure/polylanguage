@@ -1,0 +1,1161 @@
+{
+  "carousel": [
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "key": "generate_image",
+      "src": "/images/home/gen-image-ko.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/event/2026-bit-to-atom-challenge#introduction",
+      "jump": true,
+      "src": "/images/home/blade-runner.webp"
+    },
+    {
+      "href": "https://www.instagram.com/reel/DWokftTjcy_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "jump": true,
+      "key": "challange",
+      "src": "/images/home/challenge.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "key": "low_poly",
+      "src": "/images/home/en.webp"
+    },
+    {
+      "href": "/workspace/generate",
+      "jump": false,
+      "src": "/images/home/version3-1.webp"
+    },
+    {
+      "href": "https://www.tripo3d.ai/blog/introducing-hd-model-v3-1",
+      "jump": true,
+      "src": "/images/home/tutorial.webp"
+    },
+    {
+      "href": "http://tripo3d.myshopify.com/",
+      "jump": true,
+      "src": "/images/home/shop.webp"
+    },
+    {
+      "href": "https://gamehub.tripo3d.ai/home",
+      "jump": true,
+      "src": "/images/home/game-hub.webp"
+    },
+    {
+      "href": "https://store.steampowered.com/app/4132610/DeGen_Rivals/",
+      "jump": true,
+      "src": "/images/home/demo-game.webp"
+    }
+  ],
+  "pricing": {
+    "discount": {
+      "annual": "기간 한정 혜택: {percent}% 할인",
+      "annual2": "모두를 위한 혜택: {percent}% 할인",
+      "monthly": "첫 달 {unit}{amount}위안 할인"
+    },
+    "faq": [
+      {
+        "answer": "크레딧은 Tripo의 내부 통화입니다. 모델을 생성하거나 편집할 때마다 시스템은 모델의 복잡성과 선택한 기능에 따라 해당하는 크레딧을 소비합니다(구체적인 규칙은 아래 크레딧 가격표 참조). 모든 구독 플랜에는 매월 고정된 크레딧 할당량이 포함되어 있으며, 추가로 필요한 경우 언제든지 크레딧을 추가로 구매할 수 있습니다.",
+        "question": "Tripo AI의 크레딧은 어떻게 작동하나요?"
+      },
+      {
+        "answer": "네. 무료 플랜을 제공하며, 신규 사용자는 무료 크레딧을 받아 0원의 비용으로 AI 3D 생성을 경험할 수 있습니다. 체험 후 유료 플랜으로 업그레이드하여 더 많은 기능을 사용할 수 있습니다.",
+        "question": "Tripo AI를 무료로 사용할 수 있나요?"
+      },
+      {
+        "answer": "계정 설정에서 언제든지 Tripo AI 구독을 업그레이드할 수 있으며, 새로운 플랜은 즉시 적용됩니다.",
+        "question": "구독 플랜을 어떻게 업그레이드하나요?"
+      },
+      {
+        "answer": "로그인 후 오른쪽 상단의 크레딧 잔액을 클릭합니다. '멤버십(Membership)' 탭으로 전환하여 '내 플랜(My Plan)'을 찾습니다. '...' 메뉴를 클릭하여 구독을 관리하거나 취소할 수 있습니다. 도움이 더 필요하시면 support@tripo3d.ai 로 문의해 주세요.",
+        "question": "구독을 어떻게 취소하나요?"
+      },
+      {
+        "answer": "환불 규정:\n\n1. 환불 신청이 가능한 경우(다음 조건을 모두 충족해야 함):\n· 실수로 인한 구매;\n· 구매일로부터 24시간 이내에 신청서 제출;\n· 크레딧(credits) 소모나 서비스 사용이 전혀 발생하지 않음.\n\n2. 기타 환불 가능한 경우:\n당사의 제품이나 서비스가 공식 웹사이트에 게시된 관련 약관 및 정책(Terms & Policy)을 준수하지 않는 경우에도 환불을 신청할 수 있습니다.\n\n3. 환불 신청 방법:\n환불을 신청하려면 고객 서비스 이메일(📧 support@tripo3d.ai)로 문의하시고 다음 정보를 제공해 주시기 바랍니다. 검토 후 최대한 빨리 답변해 드리겠습니다:\n· 계정 이메일;\n· 주문 번호 / 송장 번호(결제 확인 이메일에서 확인 가능);\n· 환불 사유를 간단히 설명해 주세요(예: 실수로 인한 구매 또는 서비스가 관련 약관을 준수하지 않음).\n\n4. 중요 사항:\n환불 신청은 해당 법률 및 규정, 제3자 결제 플랫폼 규정에 따라 검토되며, 일부 상황에서는 환불이 지원되지 않을 수 있습니다. 환불 처리가 완료되면 취소하거나 복구할 수 없습니다.",
+        "question": "환불을 신청할 수 있나요?"
+      },
+      {
+        "answer": "Tripo AI는 주요 신용카드 및 체크카드(Visa, Mastercard, American Express 등)를 허용합니다. 결제 시 사용 가능한 옵션이 표시됩니다.",
+        "question": "Tripo AI는 어떤 결제 방법을 지원하나요?"
+      },
+      {
+        "answer": "Tripo AI는 신뢰할 수 있고 PCI를 준수하는 결제 제공업체를 통해 모든 결제를 처리하며, 당사 서버에 귀하의 전체 신용카드 정보를 절대 저장하지 않습니다.",
+        "question": "Tripo AI는 결제 정보의 보안을 어떻게 보장하나요?"
+      },
+      {
+        "answer": "청구 페이지에서 송장 및 영수증을 확인하고 다운로드할 수 있습니다. 맞춤형 영수증이 필요한 경우 support@tripo3d.ai 로 문의해 주세요.",
+        "question": "영수증은 어떻게 받나요?"
+      },
+      {
+        "answer": "AI 3D 모델링을 처음 탐색하는 경우 무료 플랜으로 시작할 수 있습니다. 상업적 용도, 비공개 에셋 및 고품질 출력이 필요한 경우 사용량 및 생산 요구 사항에 따라 프로페셔널(Professional), 어드밴스드(Advanced) 또는 프리미엄(Premium)으로 업그레이드하세요.\n1. 프로페셔널(Professional) — 개인 3D 크리에이터에게 가장 적합\n개인 프로젝트 및 실험을 위한 AI 3D 생성 입문용으로 개인 크리에이터에게 적합합니다.\n2. 어드밴스드(Advanced) — 3D 파워 유저에게 가장 적합\n일상적인 창작 워크플로우의 일부로 AI 3D 생성에 의존하는 헤비 유저를 위해 설계되었습니다.\n3. 프리미엄(Premium) — 3D 전문가 및 팀에게 가장 적합\n3D 콘텐츠를 대규모로 제작하는 전문 크리에이터, 스튜디오, 대행사 및 팀을 위해 만들어졌습니다.",
+        "question": "어떤 Tripo AI 플랜이 저에게 맞나요?"
+      },
+      {
+        "answer": "대량 생성 또는 팀 액세스가 필요한 경우 당사의 엔터프라이즈 플랜이 귀하의 요구를 충족할 수 있습니다. 확장 가능한 옵션에 대한 자세한 내용은 business@tripo3d.ai 로 문의해 주세요.",
+        "question": "API 또는 엔터프라이즈 플랜을 통해 규모를 확장하고 싶으신가요?"
+      }
+    ],
+    "plans": {
+      "plan-adv": {
+        "detail1": "동시 작업 <highlight>15</highlight> 개",
+        "detail2": "멀티뷰 및 배치(Batch) 생성",
+        "detail3": "원클릭 부품 모델 생성",
+        "detail4": "부품 분할 및 완성",
+        "detail5": "스마트 로우폴리",
+        "detail6": "모델당 <highlight>10</highlight> 회 무료 재시도",
+        "detail7": "최고 대기열 우선 순위",
+        "detail8": "비공개 모델, 상업적 이용 가능",
+        "detail9": "초고해상도 지오메트리 정밀도",
+        "exclusive1": "무료 프로 정제(Pro Refine) <highlight>1</highlight> 회",
+        "exclusive2": "작업 기록 <highlight>30일</highlight> 저장",
+        "exclusive3": "모델 <highlight>무제한</highlight> 개 저장",
+        "exclusive4": "<highlight>무제한</highlight> 모델 다운로드",
+        "exclusive5": "모델 일괄 내보내기",
+        "exclusive6": "스켈레톤(뼈대) 포함 모델 내보내기",
+        "exclusive7": "모든 이미지 생성 모델 잠금 해제. 모든 이미지 생성 시 크레딧 할인",
+        "exclusive8": "더 많은 독점 기능 곧 제공 예정",
+        "exclusive9": "모든 이미지 생성 모델을 잠금 해제하고 생성 비용 50% 할인을 받으세요",
+        "type": "어드밴스드"
+      },
+      "plan-basic": {
+        "detail1": "동시 작업 <highlight>1</highlight> 개",
+        "detail2": "멀티뷰 및 배치(Batch) 생성",
+        "detail3": "원클릭 부품 모델 생성",
+        "detail4": "부품 분할 및 완성",
+        "detail5": "스마트 로우폴리",
+        "detail6": "모델당 무료 재시도",
+        "detail7": "대기열 우선 순위 제한",
+        "detail8": "공개 모델, CC BY 4.0 라이선스",
+        "detail9": "Tripo v3.0 Ultra 체험 생성 <highlight>1</highlight> 회",
+        "detail_image_gen": "일부 이미지 생성 모델 이용 가능",
+        "exclusive1": "무료 프로 정제(Pro Refine)",
+        "exclusive2": "작업 기록 <highlight>1일</highlight> 저장",
+        "exclusive3": "모델 <highlight>20</highlight> 개 저장",
+        "exclusive4": "<highlight>제한된</highlight> 모델 다운로드 (v2.5 모델 월 최대 15개)",
+        "exclusive5": "모델 일괄 내보내기",
+        "exclusive6": "스켈레톤(뼈대) 포함 모델 내보내기",
+        "exclusive7": "모든 이미지 생성 모델 잠금 해제. 모든 이미지 생성 시 크레딧 할인",
+        "exclusive8": "더 많은 독점 기능 곧 제공 예정",
+        "type": "베이직"
+      },
+      "plan-pre": {
+        "detail1": "동시 작업 <highlight>20</highlight> 개",
+        "detail2": "멀티뷰 및 배치(Batch) 생성",
+        "detail3": "원클릭 부품 모델 생성",
+        "detail4": "부품 분할 및 완성",
+        "detail5": "스마트 로우폴리",
+        "detail6": "모델당 <highlight>무제한</highlight> 무료 재시도",
+        "detail7": "최고 대기열 우선 순위",
+        "detail8": "비공개 모델, 상업적 이용 가능",
+        "detail9": "초고해상도 지오메트리 정밀도",
+        "exclusive1": "무료 프로 정제(Pro Refine) <highlight>3</highlight> 회",
+        "exclusive2": "작업 기록 <highlight>영구</highlight> 저장",
+        "exclusive3": "모델 <highlight>무제한</highlight> 저장",
+        "exclusive4": "<highlight>무제한</highlight> 모델 다운로드",
+        "exclusive5": "모델 일괄 내보내기",
+        "exclusive6": "스켈레톤(뼈대) 포함 모델 내보내기",
+        "exclusive7": "모든 이미지 생성 모델 잠금 해제. 모든 이미지 생성 시 크레딧 할인",
+        "exclusive8": "더 많은 독점 기능 곧 제공 예정",
+        "exclusive9": "모든 이미지 생성 모델을 잠금 해제하고 생성 비용 80% 할인을 받으며, 매일 첫 20장은 무료로 이용하세요",
+        "type": "프리미엄"
+      },
+      "plan-pro": {
+        "detail1": "동시 작업 <highlight>10</highlight> 개",
+        "detail2": "멀티뷰 및 배치(Batch) 생성",
+        "detail3": "원클릭 부품 모델 생성",
+        "detail4": "부품 분할 및 완성",
+        "detail5": "스마트 로우폴리",
+        "detail6": "모델당 <highlight>3</highlight> 회 무료 재시도",
+        "detail7": "최고 대기열 우선 순위",
+        "detail8": "비공개 모델, 상업적 이용 가능",
+        "detail9": "초고해상도 지오메트리 정밀도",
+        "exclusive1": "무료 프로 정제(Pro Refine)",
+        "exclusive2": "작업 기록 <highlight>7일</highlight> 저장",
+        "exclusive3": "모델 <highlight>무제한</highlight> 개 저장",
+        "exclusive4": "<highlight>무제한</highlight> 모델 다운로드",
+        "exclusive5": "모델 일괄 내보내기",
+        "exclusive6": "스켈레톤(뼈대) 포함 모델 내보내기",
+        "exclusive7": "모든 이미지 생성 모델 잠금 해제",
+        "exclusive8": "더 많은 독점 기능 곧 제공 예정",
+        "exclusive9": "모든 이미지 생성 모델 잠금 해제",
+        "type": "프로페셔널"
+      },
+      "plan-starter": {
+        "detail1": "동시 작업 <highlight>3</highlight> 개",
+        "detail2": "멀티뷰 및 배치(Batch) 생성",
+        "detail3": "원클릭 부품 모델 생성",
+        "detail4": "부품 분할 및 완성",
+        "detail5": "스마트 로우폴리",
+        "detail6": "모델당 <highlight>1</highlight> 회 무료 재시도",
+        "detail7": "중간 대기열 우선 순위",
+        "detail8": "비공개 모델, 상업적 이용 가능",
+        "detail9": "초고해상도 지오메트리 정밀도",
+        "exclusive1": "무료 프로 정제(Pro Refine)",
+        "exclusive2": "작업 기록 <highlight>3일</highlight> 저장",
+        "exclusive3": "모델 <highlight>무제한</highlight> 개 저장",
+        "exclusive4": "<highlight>45</highlight> 회 모델 다운로드",
+        "exclusive5": "모델 일괄 내보내기",
+        "exclusive6": "스켈레톤(뼈대) 포함 모델 내보내기",
+        "exclusive7": "모든 이미지 생성 모델 잠금 해제",
+        "exclusive8": "더 많은 독점 기능 곧 제공 예정",
+        "exclusive9": "모든 이미지 생성 모델 잠금 해제",
+        "type": "스타터"
+      }
+    }
+  },
+  "retarget": {
+    "animation": {
+      "aquatic": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/aquatic/march.webp",
+          "label": "행진",
+          "tag": [
+          "기본"
+          ],
+          "type": "preset:aquatic:march"
+        }
+      ],
+      "biped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/afraid.avif",
+          "label": "두려움",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:afraid"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/agree.avif",
+          "label": "동의",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:agree"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_01.avif",
+          "label": "화남_01",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:angry_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_02.avif",
+          "label": "화남_02",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:angry_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/angry_03.avif",
+          "label": "화남_03",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:angry_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/basketball_shot.avif",
+          "label": "농구_슛",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:basketball_shot"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/bow.avif",
+          "label": "인사",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:bow"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_01.avif",
+          "label": "복싱_01",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:box_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_02.avif",
+          "label": "복싱_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:box_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/box_03.avif",
+          "label": "복싱_03",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:box_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cast_a_spell.avif",
+          "label": "주문_걸기",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:cast_a_spell"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cheer.avif",
+          "label": "응원",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:cheer"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/chop.avif",
+          "label": "베기",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:chop"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/clap.avif",
+          "label": "박수",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:clap"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/climb.avif",
+          "label": "오르기",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:climb"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_01.avif",
+          "label": "불평_01",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:complain_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/complain_02.avif",
+          "label": "불평_02",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:complain_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/crossover_dribble.avif",
+          "label": "크로스오버_드리블",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:crossover_dribble"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/cry.avif",
+          "label": "울음",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:cry"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_01.avif",
+          "label": "댄스_01",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dance_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_02.avif",
+          "label": "댄스_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dance_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_03.avif",
+          "label": "댄스_03",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dance_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_04.avif",
+          "label": "댄스_04",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dance_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_05.avif",
+          "label": "댄스_05",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dance_05"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dance_06.avif",
+          "label": "댄스_06",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dance_06"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_02.avif",
+          "label": "패배",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:defeat_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/defeat_03.avif",
+          "label": "패배_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:defeat_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/depressed.avif",
+          "label": "우울",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:depressed"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dig.avif",
+          "label": "파기",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:dig"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dive.avif",
+          "label": "다이브",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dive"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/dribble.avif",
+          "label": "드리블",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:dribble"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fall.avif",
+          "label": "넘어짐",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:fall"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fire.avif",
+          "label": "발사",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:fire"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_01.avif",
+          "label": "도망_01",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:flee_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flee_02.avif",
+          "label": "도망_02",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:flee_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/flip.avif",
+          "label": "공중제비",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:flip"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/fold_arms.avif",
+          "label": "팔짱_끼기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:fold_arms"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_catch.avif",
+          "label": "미식축구_캐치",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:football_catch"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_save.avif",
+          "label": "미식축구_세이브",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:football_save"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/football_pass.avif",
+          "label": "미식축구_패스",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:football_pass"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/freaky.avif",
+          "label": "기괴함",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:freaky"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frightened.avif",
+          "label": "겁먹음",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:frightened"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_01.avif",
+          "label": "앞차기_01",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:front_kick_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/front_kick_02.avif",
+          "label": "앞차기_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:front_kick_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_01.avif",
+          "label": "좌절_01",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:frustrated_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/frustrated_02.avif",
+          "label": "좌절_02",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:frustrated_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_01.avif",
+          "label": "인사_01",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:greet_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_02.avif",
+          "label": "인사_02",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:greet_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_03.avif",
+          "label": "인사_03",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:greet_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/greet_04.avif",
+          "label": "인사_04",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:greet_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/heart_pose.avif",
+          "label": "하트_포즈",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:heart_pose"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_01.avif",
+          "label": "바디_타격_01",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:hit_to_body_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_body_02.avif",
+          "label": "바디_타격_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:hit_to_body_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_head.avif",
+          "label": "머리_타격",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:hit_to_head"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_side.avif",
+          "label": "옆구리_타격",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:hit_to_side"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hit_to_stomach.avif",
+          "label": "복부_타격",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:hit_to_stomach"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/hug.avif",
+          "label": "포옹",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:hug"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/idle.avif",
+          "label": "대기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:idle"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_down.avif",
+          "label": "뛰어내리기",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:jump_down"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump.avif",
+          "label": "점프",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:jump"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_01.avif",
+          "label": "줄넘기_01",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:jump_rope_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/jump_rope_02.avif",
+          "label": "줄넘기_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:jump_rope_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_01.avif",
+          "label": "웃음_01",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:laugh_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/laugh_02.avif",
+          "label": "웃음_02",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:laugh_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/lift_heavy.avif",
+          "label": "무거운_것_들기",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:lift_heavy"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/look_around.avif",
+          "label": "둘러보기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:look_around"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_01.avif",
+          "label": "전화하기_01",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:make_a_call_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/make_a_call_02.avif",
+          "label": "전화하기_02",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:make_a_call_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/pitch_baseball.avif",
+          "label": "야구_투구",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:pitch_baseball"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_mobile_game.avif",
+          "label": "모바일_게임",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:play_mobile_game"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/play_video_game.avif",
+          "label": "비디오_게임",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:play_video_game"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/press-up.avif",
+          "label": "팔굽혀펴기",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:press-up"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run_upstairs.avif",
+          "label": "계단_뛰어오르기",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:run_upstairs"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/run.avif",
+          "label": "달리기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:run"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_01.avif",
+          "label": "무서워함_01",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:scared_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scared_02.avif",
+          "label": "무서워함_02",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:scared_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/scratch.avif",
+          "label": "긁기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:scratch"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shoot.avif",
+          "label": "사격",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:shoot"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/shovel.avif",
+          "label": "삽질",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:shovel"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_01.avif",
+          "label": "노래_01",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:sing_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_02.avif",
+          "label": "노래_02",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:sing_02"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_03.avif",
+          "label": "노래_03",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:sing_03"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sing_04.avif",
+          "label": "노래_04",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:sing_04"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sit.avif",
+          "label": "앉기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:sit"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/slash.avif",
+          "label": "베기",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:slash"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/sob.avif",
+          "label": "흐느낌",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:sob"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/standing_relax.avif",
+          "label": "서서_휴식",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:standing_relax"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/surf.avif",
+          "label": "서핑",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:surf"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swagger.avif",
+          "label": "으스대며_걷기",
+          "tag": [
+          "전체",
+          "감정"
+          ],
+          "type": "preset:biped:swagger"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/swim.avif",
+          "label": "수영",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:swim"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/turn.avif",
+          "label": "회전",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:turn"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/volleyball.avif",
+          "label": "배구",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:volleyball"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wait.avif",
+          "label": "대기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:wait"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/walk.avif",
+          "label": "걷기",
+          "tag": [
+          "전체",
+          "기본"
+          ],
+          "type": "preset:biped:walk"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/warm_up.avif",
+          "label": "준비_운동",
+          "tag": [
+          "전체",
+          "특정_장면"
+          ],
+          "type": "preset:biped:warm_up"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_01.avif",
+          "label": "손_흔들어_인사_01",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:wave_goodbye_01"
+        },
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/biped/wave_goodbye_02.avif",
+          "label": "손_흔들어_인사_02",
+          "tag": [
+          "전체",
+          "인터랙티브"
+          ],
+          "type": "preset:biped:wave_goodbye_02"
+        }
+      ],
+      "hexapod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/hexapod/walk.webp",
+          "label": "걷기",
+          "tag": [
+          "기본"
+          ],
+          "type": "preset:hexapod:walk"
+        }
+      ],
+      "octopod": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/octopod/walk.webp",
+          "label": "걷기",
+          "tag": [
+          "기본"
+          ],
+          "type": "preset:octopod:walk"
+        }
+      ],
+      "quadruped": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/quadruped/walk.webp",
+          "label": "걷기",
+          "tag": [
+          "기본"
+          ],
+          "type": "preset:quadruped:walk"
+        }
+      ],
+      "serpentine": [
+        {
+          "cover": "https://tripo-public.tripo3d.ai/studio_riging_data/serpentine/march.webp",
+          "label": "행진",
+          "tag": [
+          "기본"
+          ],
+          "type": "preset:serpentine:march"
+        }
+      ]
+    },
+    "tag": {
+      "aquatic": [
+        "기본"
+      ],
+      "biped": [
+        "전체",
+        "기본",
+        "인터랙티브",
+        "특정_장면",
+        "감정"
+      ],
+      "hexapod": [
+        "기본"
+      ],
+      "octopod": [
+        "기본"
+      ],
+      "quadruped": [
+        "기본"
+      ],
+      "serpentine": [
+        "기본"
+      ]
+    }
+  }
+}

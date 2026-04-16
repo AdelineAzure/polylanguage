@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "title": "화면 비율"
+  },
+  "empty": {
+    "description": "최고의 이미지 생성 모델로 3D 워크플로에 맞는 이미지를 만드세요",
+    "guide": "첫 이미지를 만들어보세요!",
+    "title": "첫 이미지를 만들어보세요!"
+  },
+  "guide": {
+    "step1_button": "다음",
+    "step1_desc": "이미지를 업로드하거나 프롬프트를 입력하거나, 더 나은 3D 효과를 위해 AI 템플릿을 선택하세요.",
+    "step1_title": "아이디어 입력",
+    "step2_button": "확인",
+    "step2_desc": "이미지 생성 모델마다 스타일과 결과가 다릅니다.",
+    "step2_title": "생성 모델 선택"
+  },
+  "gallery": {
+    "audit_reject": "생성에 실패했습니다. 입력 이미지가 모델 안전 기준을 충족하지 않습니다.",
+    "edit_image": "이미지 편집",
+    "generate_3d": "3D 생성",
+    "generation_failed": "생성에 실패했습니다. 크레딧은 자동으로 환불됩니다.",
+    "multi_views_to_3d": "다중 뷰 3D 생성",
+    "regenerate": "재생성"
+  },
+  "multi_view": {
+    "title": "멀티뷰 생성"
+  },
+  "number": {
+    "title": "이미지 수"
+  },
+  "prompt": {
+    "placeholder": "텍스트 또는 참고 이미지로 이미지를 생성하거나, 다양한 3D 워크플로용 템플릿을 사용하세요"
+  },
+  "resolution": {
+    "title": "해상도"
+  },
+  "submit": {
+    "generate": "이미지 생성"
+  },
+  "template": {
+    "description": "템플릿",
+    "more": "더 많은 템플릿",
+    "tag": {
+      "3d_printing": "3D 프린팅",
+      "game": "게임",
+      "style": "스타일화"
+    },
+    "template_description": {
+      "3d_enhance": "3D 스타일로 화면의 입체감을 높여 더 나은 3D 효과를 얻습니다\n권장 조합:\nNano Banana, 참고 이미지 사용",
+      "asset_extraction": "장면 속 요소를 분리해 3D 장면을 빠르게 구성합니다\n권장 조합:\nNano Banana 2, 참고 이미지 사용, 16:9, 스마트 메시",
+      "character_completion": "누락된 부분을 보완해 완전한 캐릭터를 복원합니다\n권장 조합:\nNano Banana, 참고 이미지 사용",
+      "figure": "사진을 피규어로 변환합니다\n권장 조합:\nNano Banana 2, 참고 이미지 사용, 고정밀 모델",
+      "head_extraction": "얼굴을 정밀하게 복원하는 데 사용됩니다\n권장 조합:\nNano Banana, 비율 1:1, 참고 이미지 사용",
+      "print_clay": "고대비 화이트 모델 스타일로 최적화해 3D 프린팅 정확도를 높입니다\n권장 조합:\nNano Banana 2, 이미지 입력, 고정밀 모델",
+      "t_pose": "캐릭터를 표준 T 포즈로 변환해 리깅과 애니메이션 제작을 쉽게 합니다\n권장 조합:\nNano Banana, 비율 1:1, 스마트 메시",
+      "variants": "같은 스타일의 파생 결과를 생성해 아이디어를 확장합니다\n권장 조합:\nNano Banana 2, 텍스트/이미지 참고"
+    },
+    "template_title": {
+      "3d_enhance": "3D 스타일화",
+      "asset_extraction": "장면 분리",
+      "character_completion": "캐릭터 복원",
+      "figure": "사진을 피규어로",
+      "head_extraction": "헤드 정밀화",
+      "print_clay": "프린트 클레이",
+      "t_pose": "T 포즈",
+      "variants": "동일 스타일 파생"
+    },
+    "title": "템플릿"
+  },
+  "title": "이미지 생성",
+  "version": {
+    "title": "생성 모델",
+    "upgrade": "업그레이드하면 매일 무료 이미지 생성 20회 제공",
+    "upgrade_advanced": "업그레이드하면 매일 무료 생성 20회 및 크레딧 최대 80% 할인",
+    "upgrade_basic": "업그레이드하여 최고급 모델을 잠금 해제하세요",
+    "upgrade_starter_pro": "업그레이드하여 크레딧 최대 80% 할인 혜택을 잠금 해제하세요"
+  }
+}

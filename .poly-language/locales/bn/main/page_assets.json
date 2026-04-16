@@ -1,0 +1,21 @@
+{
+  "confirm": {
+    "batch_delete": "",
+    "delete": ""
+  },
+  "empty": {
+    "description": ""
+  },
+  "image_empty": {
+    "action": "",
+    "description": ""
+  },
+  "label": {
+    "upload_description": ""
+  },
+  "tdk": {
+    "description": "",
+    "keywords": "",
+    "title": ""
+  }
+}

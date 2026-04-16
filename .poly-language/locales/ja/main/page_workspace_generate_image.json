@@ -1,0 +1,79 @@
+{
+  "dimensions": {
+    "title": "画像比率"
+  },
+  "empty": {
+    "description": "高品質な生成モデルで、3Dワークフロー向けの画像を作成",
+    "guide": "最初の画像を作成！",
+    "title": "最初の画像を作成！"
+  },
+  "guide": {
+    "step1_button": "次へ",
+    "step1_desc": "画像をアップロードし、プロンプトを入力するか、AIテンプレートを選んでより良い3D効果を得る。",
+    "step1_title": "アイデアを入力",
+    "step2_button": "OK",
+    "step2_desc": "生成モデルによって、スタイルや仕上がりが異なります。",
+    "step2_title": "生成モデルを選択"
+  },
+  "gallery": {
+    "audit_reject": "生成に失敗しました。入力画像がモデルの安全基準を満たしていません。",
+    "edit_image": "画像編集",
+    "generate_3d": "3D生成",
+    "generation_failed": "生成に失敗しました。クレジットは自動で返還されます。",
+    "multi_views_to_3d": "マルチビューから 3D",
+    "regenerate": "再生成"
+  },
+  "multi_view": {
+    "title": "マルチビュー生成"
+  },
+  "number": {
+    "title": "画像数"
+  },
+  "prompt": {
+    "placeholder": "テキストまたは参照画像から画像を生成、または各種3Dワークフロー向けテンプレートを使用"
+  },
+  "resolution": {
+    "title": "解像度"
+  },
+  "submit": {
+    "generate": "画像生成"
+  },
+  "template": {
+    "description": "テンプレート",
+    "more": "テンプレート一覧",
+    "tag": {
+      "3d_printing": "3Dプリント",
+      "game": "ゲーム",
+      "style": "スタイル"
+    },
+    "template_description": {
+      "3d_enhance": "3Dスタイルで立体感を強め、より良い3D効果を実現\nおすすめ：\nNano Banana、参照画像を使用",
+      "asset_extraction": "シーン内の要素を分離し、3Dシーンをすばやく構築\nおすすめ：\nNano Banana 2、参照画像を使用、16:9、スマメッシュ",
+      "character_completion": "欠けた部分を補完し、完全なキャラクターを復元\nおすすめ：\nNano Banana、参照画像を使用",
+      "figure": "写真をフィギュア風に変換\nおすすめ：\nNano Banana 2、参照画像を使用、高精細モデル",
+      "head_extraction": "顔の精密な復元に使用\nおすすめ：\nNano Banana、比率1:1、参照画像を使用",
+      "print_clay": "高コントラストな白モデル風に最適化し、3Dプリント精度を向上\nおすすめ：\nNano Banana 2、画像入力、高精細モデル",
+      "t_pose": "キャラクターを標準Tポーズに変換し、リギングやアニメ制作をしやすくする\nおすすめ：\nNano Banana、比率1:1、スマメッシュ",
+      "variants": "同じスタイルの派生案を生成し、アイデアを広げる\nおすすめ：\nNano Banana 2、テキスト/画像参照"
+    },
+    "template_title": {
+      "3d_enhance": "3Dスタイル化",
+      "asset_extraction": "シーン分解",
+      "character_completion": "キャラ補完",
+      "figure": "写真をフィギュア化",
+      "head_extraction": "頭部精密化",
+      "print_clay": "3Dプリント白モデル",
+      "t_pose": "Tポーズ",
+      "variants": "同スタイル派生"
+    },
+    "title": "テンプレート"
+  },
+  "title": "画像生成",
+  "version": {
+    "title": "生成モデル",
+    "upgrade": "アップグレードで毎日20回無料生成",
+    "upgrade_advanced": "アップグレードで毎日20回無料生成＋最大80%クレジット節約",
+    "upgrade_basic": "アップグレードで最上位モデルを解放",
+    "upgrade_starter_pro": "アップグレードで最大80%クレジット節約"
+  }
+}

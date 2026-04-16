@@ -1,0 +1,21 @@
+{
+  "confirm": {
+    "batch_delete": "Delete {count} assets? This action cannot be restored.",
+    "delete": "Deleted assets cannot be restored. Confirm deletion of selected assets?"
+  },
+  "empty": {
+    "description": "You have no assets at the moment"
+  },
+  "image_empty": {
+    "action": "Generate Image",
+    "description": "You have no image assets at the moment"
+  },
+  "label": {
+    "upload_description": "OBJ, FBX, STL, GLB\nSize ≤150MB"
+  },
+  "tdk": {
+    "description": "View all your created and collected 3D models in the best 3D model generator: free to edit and download as 3D assets for game, film, 3D printing, etc.",
+    "keywords": "3D asset management, AI-generated 3D models, 3D model library, untextured models, textured models, rigged models, asset storage, upgrade plan",
+    "title": "My Assets: view, manage all 3D models for edit and download | Tripo Studio"
+  }
+}

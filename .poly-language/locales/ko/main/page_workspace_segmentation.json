@@ -1,0 +1,18 @@
+{
+  "empty": {
+    "completion": {
+      "description": "분할된 모델을 자동으로 <highlight>보완</highlight>합니다.",
+      "title": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>파트 보완</highlight>을 시작하세요."
+    },
+    "segment": {
+      "description": "모델을 자동으로 <highlight>분할</highlight>하고 각 파트를 편집 가능하게 만듭니다.",
+      "title": "오른쪽 에셋에서 모델을 <highlight>선택</highlight>하거나 <highlight>업로드</highlight>하여 <highlight>파트 세그멘테이션</highlight>을 시작하세요."
+    }
+  },
+  "guide": "모델을 편집 가능한 파트로 분할하세요.",
+  "tdk": {
+    "description": "모든 3D 모델의 파트를 자동 감지 및 분할: 3D 제작, 편집, 텍스처링 및 리깅을 위한 세그먼트화. 그 어느 때보다 빠르고 깔끔합니다. - Tripo Studio",
+    "keywords": "tripo, ai 3d 모델 생성기, 3d 모델링, 최고의 세그멘테이션 모델, 3d 모델 분할",
+    "title": "3D 세그멘테이션 도구 - 빠르고 정확하며 확장 가능한 3D 세그먼트, AI 기반 | Tripo Studio"
+  }
+}

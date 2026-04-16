@@ -1,0 +1,72 @@
+{
+  "empty": {
+    "description": "",
+    "title": ""
+  },
+  "guide": "",
+  "label": {
+    "upload_batch_title": ""
+  },
+  "multi_view_tips": {
+    "title": ""
+  },
+  "no_image": {
+    "create_with_ai": "",
+    "hint": ""
+  },
+  "placeholder": {
+    "text_to_model": ""
+  },
+  "prompt": {
+    "image_list": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "text_list": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "smart_low_poly_upgrade_hint": "",
+  "smart_mesh_empty": {
+    "description": "",
+    "title": ""
+  },
+  "tdk": {
+    "description": "",
+    "keywords": "",
+    "title": ""
+  },
+  "texture_entry": {
+    "first_gen_tip1": "",
+    "first_gen_tip2": ""
+  },
+  "trial_activate_banner": "",
+  "trial_countdown": "",
+  "trial_ends_in": "",
+  "upload": {
+    "batch_image_description": "",
+    "image_description": ""
+  },
+  "version_announcement": {
+    "description": "",
+    "title": ""
+  },
+  "version": {
+    "v2_5": "",
+    "v3_0": "",
+    "v3_1": ""
+  }
+}
